@@ -101,7 +101,11 @@ export function searchProjects(order: Project[], raw: string): Project[] {
   const q = normalized(raw)
   if (!q) return raw.trim() ? [] : order
   const parts = searchWords(raw.toLowerCase())
-  const words = parts.filter((w) => w !== 'and' || parts.length === 1)
+  // A split project name is still one query. "Fiber-Gate" must not pick
+  // up a project with "Fiber" in its title and "gateway" in its description.
+  const hasExactName =
+    parts.length > 1 && order.some((p) => normalized(p.name) === q || normalized(p.name.split(' (')[0]) === q)
+  const words = hasExactName ? [q] : parts.filter((w) => w !== 'and' || parts.length === 1)
   const groups: Project[][] = [[], [], [], []]
   for (const p of order) {
     const name = normalized(p.name)

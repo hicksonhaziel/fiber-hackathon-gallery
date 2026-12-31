@@ -143,6 +143,9 @@ test('Search handles separated words, title variants, initials and short tokens'
   const ids = (query) => searchProjects(data, query).map((p) => p.id)
   assert.deepEqual(ids('pULSE desk'), ['pulsedesk', 'pulsedesk-quiet-ledger'])
   assert.deepEqual(ids('FIBERGATE'), ['fibergate-api-payments', 'fibergate-paid-links'])
+  assert.deepEqual(ids('Fiber-Gate'), ids('FIBERGATE'))
+  assert.deepEqual(ids('Fiber Gate'), ids('FIBERGATE'))
+  assert.deepEqual(ids('Show Up'), ids('ShowUp'))
   assert.deepEqual(ids('Clink!'), ['clink-quiz-game', 'clink-merchant-pos'])
   assert.deepEqual(ids('  sawer-Fiber '), [
     'sawerfiber-creator-tips',
