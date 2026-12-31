@@ -54,12 +54,30 @@ export function openWatch(p:Project) {
     const theme = document.documentElement.dataset.theme
     const id = /^\d+$/.test(w.id) ? w.id : ''
     if (!id) return
-    frame.sandbox.add('allow-scripts','allow-popups','allow-popups-to-escape-sandbox','allow-presentation')
-    frame.srcdoc = '<!doctype html><html lang="en"><head><meta name="viewport" content="width=device-width"><style>body{margin:0;font:16px system-ui;color-scheme:' +
-      (theme === 'dark' ? 'dark' : 'light') + '}blockquote{text-align:center;padding:24px}a{color:inherit}</style></head><body>' +
-      '<blockquote class="twitter-tweet" data-dnt="true" data-conversation="none" data-theme="' +
-      (theme === 'dark' ? 'dark' : 'light') + '"><a target="_blank" rel="noopener" href="https://x.com/i/status/' + id +
-      '">Watch on X</a></blockquote><script async src="https://platform.twitter.com/widgets.js"></script></body></html>'
+    // Keep the provider script's lifetime tied to this frame. The widget
+    // needs a non-opaque origin for its own cross-origin API requests.
+    const mode = theme === 'dark' ? 'dark' : 'light'
+    frame.srcdoc = `<!doctype html><html lang="en"><head>
+      <meta charset="utf-8"><meta name="viewport" content="width=device-width">
+      <meta name="twitter:dnt" content="on">
+      <style>:root{color-scheme:${mode}}body{margin:0;font:15px system-ui;background:transparent;color:${mode==='dark'?'#b9bac6':'#515463'}}p{text-align:center;margin:3rem 1rem}a{color:inherit}</style>
+      </head><body>
+      <p id="status" role="status">Loading X post…</p><div id="post"></div>
+      <script>
+        const message = document.querySelector('#status')
+        const fallback = () => { message.innerHTML = 'If the post is unavailable, <a rel="noopener noreferrer" target="_blank" href="https://x.com/i/status/${id}">open it on X</a>.' }
+        const timer = setTimeout(fallback, 10000)
+        const script = document.createElement('script')
+        script.src = 'https://platform.twitter.com/widgets.js'
+        script.async = true
+        script.onerror = fallback
+        script.onload = () => window.twttr.ready(api => {
+          api.widgets.createTweet('${id}',document.getElementById('post'),{
+            theme:'${mode}', dnt:true, conversation:'none', align:'center'
+          }).then(el => { clearTimeout(timer); if (el) message.remove(); else fallback() }, fallback)
+        })
+        document.head.append(script)
+      </script></body></html>`
   } else if (src) frame.src = src
   content.querySelector('#player')!.append(frame)
 }

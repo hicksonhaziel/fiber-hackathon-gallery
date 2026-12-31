@@ -12,6 +12,9 @@
     <meta property="og:title" content="Fiber Hackathon Gallery" />
     <meta property="og:description" content="Explore 240 project listings from the Fiber Network Product Hackathon. Unofficial community gallery. Not a ranking or winners list." />
     <meta property="og:image" content="/art/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Fiber Hackathon Gallery · 240 projects across 20 categories" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/svg+xml" href="/mark.svg" />
     <link rel="preload" href="/projects.json" as="fetch" crossorigin />
@@ -26,7 +29,7 @@
     <header>
       <div class="nav-shell">
         <nav class="wrap nav" aria-label="Gallery">
-          <a class="brand" href="/" aria-label="Fiber Hackathon Gallery home">
+          <a class="brand" href="/" aria-label="Fiber Gallery home">
             <img src="/mark.svg" alt="" width="38" height="38" />
             <span>Fiber<span class="brand-light"> Gallery</span></span>
           </a>
@@ -118,6 +121,6 @@
         <div id="dialog-content"></div>
       </div>
     </dialog>
-    <div class="toast" role="status" id="toast" hidden></div>
+    <button id="back-up" type="button" aria-label="Back to filters" title="Back to filters" hidden><i data-icon="up"></i></button>
   </body>
 </html>

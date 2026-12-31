@@ -259,3 +259,14 @@ async function start() {
 }
 get('#reload').addEventListener('click',()=>location.reload())
 void start()
+
+const back = get<HTMLButtonElement>('#back-up')
+const controls = get('#controls')
+const observer = new IntersectionObserver(([entry])=>{
+  back.hidden = entry.isIntersecting || entry.boundingClientRect.bottom > 0
+}, {rootMargin:'360px 0px 0px 0px'})
+observer.observe(controls)
+back.addEventListener('click',()=>{
+  controls.scrollIntoView({block:'start',behavior:motionOK()?'smooth':'instant'})
+  filter.focus({preventScroll:true})
+})

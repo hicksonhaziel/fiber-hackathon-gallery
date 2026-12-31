@@ -1442,6 +1442,10 @@
       {
         "label": "Project post on X",
         "url": "https://x.com/_joelad/status/2133631422308962577"
+      },
+      {
+        "label": "Builder on X",
+        "url": "https://x.com/_joelad"
       }
     ],
     "logoStyle": "onLight"
@@ -1489,6 +1493,14 @@
       {
         "label": "Project post on X",
         "url": "https://x.com/danielade_001/status/2134693490978123798"
+      },
+      {
+        "label": "Screenshots on GitHub",
+        "url": "https://github.com/LORDS-001/handover/blob/main/docs/screenshots/README.md"
+      },
+      {
+        "label": "Screenshots on Drive",
+        "url": "https://drive.google.com/drive/folders/16v8m00ruXTOD6mdg0AGcae1rlVK4VprU"
       }
     ]
   },
@@ -1725,7 +1737,12 @@
       "url": "https://youtu.be/JEQZ2fAI_B4",
       "id": "JEQZ2fAI_B4"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Project Telegram group",
+        "url": "https://t.me/+FpFa74ubID4xNzg0"
+      }
+    ]
   },
   {
     "id": "vouch-social-commerce",
@@ -1789,7 +1806,7 @@
     "websiteUrl": "https://doro-fiber.vercel.app/",
     "repositoryUrl": "https://github.com/nickthelegend/doro",
     "logo": "/logos/93.webp",
-    "logoSource": "https://raw.githubusercontent.com/krishnacodes9/doro/5db42c7a95faaa081a9531c58d86dd1241ebd282/packages/web/public/icon.svg",
+    "logoSource": "https://raw.githubusercontent.com/nickthelegend/doro/eb2fe718e35a69999f86eb3901084ca59aef9a13/packages/web/public/icon.svg",
     "watch": {
       "kind": "file",
       "platform": "Project",
@@ -2115,7 +2132,16 @@
       "url": "https://drive.google.com/file/d/1ctTDj73i0odsWHDtMR8Y4S5tT0tuH7BU/view",
       "id": "1ctTDj73i0odsWHDtMR8Y4S5tT0tuH7BU"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Two-player recording",
+        "url": "https://drive.google.com/file/d/1S6EjMV8uA3AvN-nrmHQIsQo-s0q9i9YF/view?usp=drivesdk"
+      },
+      {
+        "label": "Play BeatMe",
+        "url": "https://beatme-phone-mode.vercel.app/play"
+      }
+    ]
   },
   {
     "id": "clink-quiz-game",
@@ -2741,8 +2767,27 @@
     "repositoryUrl": "https://github.com/moa-mel/agie",
     "logo": null,
     "logoSource": null,
-    "watch": null,
-    "links": []
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/KYdNuCRtZEI",
+      "id": "KYdNuCRtZEI"
+    },
+    "links": [
+      {
+        "label": "Frontend on GitHub",
+        "url": "https://github.com/moa-mel/agie-frontend"
+      },
+      {
+        "label": "Backend on GitHub",
+        "url": "https://github.com/moa-mel/agie-backend"
+      },
+      {
+        "label": "Relayer on GitHub",
+        "url": "https://github.com/moa-mel/agie-relayer"
+      }
+    ],
+    "note": "The roundup links to the app. The video comes from the project README."
   },
   {
     "id": "kinloop",
@@ -3752,17 +3797,21 @@
     "category": "Merchant Payments and POS",
     "demoUrl": null,
     "websiteUrl": null,
-    "repositoryUrl": "https://github.com/Jumcee/droppay-zura",
+    "repositoryUrl": null,
     "logo": null,
     "logoSource": null,
-    "watch": {
-      "kind": "embed",
-      "platform": "X",
-      "url": "https://x.com/futhmah456/status/2134678023882658079",
-      "id": "2134678023882658079"
-    },
-    "links": [],
-    "note": "Additional video from the developer. No demo link in the roundup."
+    "watch": null,
+    "links": [
+      {
+        "label": "ZuraHack demo on X",
+        "url": "https://x.com/futhmah456/status/2134678023882658079"
+      },
+      {
+        "label": "ZuraHack repository",
+        "url": "https://github.com/Jumcee/droppay-zura"
+      }
+    ],
+    "note": "The roundup gives no link. These additional resources describe a Fiber storefront named DropPay at ZuraHack. Its connection to this submission is unconfirmed."
   },
   {
     "id": "fatropay",
@@ -3798,7 +3847,12 @@
       "url": "https://youtube.com/shorts/CMz3sqMQiM4",
       "id": "CMz3sqMQiM4"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Second video on YouTube",
+        "url": "https://youtube.com/shorts/L-Fjwh61h3A"
+      }
+    ]
   },
   {
     "id": "fiber-checkout-indonesian-cashier",

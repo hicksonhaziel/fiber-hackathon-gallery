@@ -1,5 +1,6 @@
 // The interface uses a small, purpose-drawn set. Brand marks are separate project assets.
 const paths = {
+  up: '<path d="M12 20V4m-7 7 7-7 7 7"/>',
   plus: '<path d="M5 12h14M12 5v14"/>',
   sun: '<circle cx="12" cy="12" r="4.25"/><path d="M12 1.8v2.25m0 15.9v2.25M1.8 12h2.25m15.9 0h2.25M4.8 4.8l1.6 1.6m11.2 11.2 1.6 1.6M4.8 19.2l1.6-1.6M17.6 6.4l1.6-1.6"/>',
   moon: '<path d="M20.8 14.9A9.1 9.1 0 0 1 8.9 3 9.35 9.35 0 1 0 20.8 14.9Z"/><path d="m17.4 3.3.55 2.17L20.1 6l-2.15.55-.55 2.15-.55-2.15L14.7 6l2.15-.53Z" fill="currentColor" stroke-width=".9"/>',
