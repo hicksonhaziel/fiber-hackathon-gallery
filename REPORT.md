@@ -50,11 +50,15 @@ Each of these entries has a null demoUrl. Supplementary resources are kept separ
 - **188** projects use click-to-load official players. These include 149 YouTube, 24 Google Drive, 6 X, 5 Vimeo, 3 Loom and 1 Wistia. A link to the original platform is available from the project details before loading a player and beside the open player.
 - **39** projects open on their original hosts. These include 21 video files, 17 demo pages and one folder. Direct files may download depending on the host.
 - **13** projects have no confirmed standalone demo to play. Six have no link in the post, three link to a product or code, two have inaccessible links and two have a potential mismatch.
-- **191** listings have a Visit site link. **192** have a project repository. Other links include walkthroughs, developer posts, video channels and guides.
-- **202** listings have a verified logo or wordmark. The other **38** cards use initials. Each logoSource field records its origin.
+- **192** listings have a Visit site link. **193** have a project repository. Other links include walkthroughs, developer posts, video channels and guides.
+- **215** listings have a logo or wordmark from the project. The other **25** cards use initials. Each logoSource field records its origin.
 - Reviewing the 74 original fallbacks added 36 marks. Eighteen come from submitted demos, 16 from project sites, one from Fatropay’s own video channel and one from the DiCoBa builder’s post. Transit’s demo revealed its [live site](https://transit-web-anj2.onrender.com/) and matching icon. Some demo marks have lower resolution than the original website assets.
 
 ### Follow-up on X
+
+A second review of the 38 remaining cards identified 13 additional marks. The [Clocked launch screenshot](https://x.com/pray_4motivatio/status/2134082014655422527) contains the wordmark. The developer’s next post links to the submitted YouTube demo. [Holla’s developer](https://x.com/RM_Shinigami/status/2133386184868930028) links to the repository containing the project’s favicon. The [Fiber Checkout creator](https://x.com/cryptoghost30_/status/2134271737294705112) links to the Indonesian cashier app that displays the two-tone name. The other ten marks came from the projects’ own sites, repositories or demo footage.
+
+The [BagiRata interactive demo](https://lembang78.github.io/bagirata-fiber/) uses simulated payments. Its source matches the developer’s repository. The [HackDzatai repository](https://github.com/dzatm/hackdzatai-payperread) matches the submitted video for PayPerRead (Reading Platform), which is separate from the other PayPerRead listing.
 
 The public X results, indexed posts and event posts reviewed for the six unlinked projects did not yield a confirmed hackathon demo. Signed-in X search was unavailable. The [DropPay post](https://x.com/futhmah456/status/2134678023882658079) credits ZuraHack. The gallery keeps that link as a separate resource with an unconfirmed connection. FiberGate’s paid-links demo belongs to the other listing.
 

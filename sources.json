@@ -606,9 +606,13 @@
       "https://youtu.be/8GvklZpgl1U",
       "https://github.com/Olalolo22/Clocked",
       "https://clocked-beige.vercel.app",
-      "https://www.youtube.com/@olamidesuleiman7423"
+      "https://www.youtube.com/@olamidesuleiman7423",
+      "https://x.com/pray_4motivatio/status/2134082014655422527",
+      "https://x.com/pray_4motivatio/status/2134082022016762202",
+      "https://pbs.twimg.com/media/HZ3IRfwWIAArYQy.jpg?name=orig"
     ],
-    "demoCheck": "Official YouTube embed"
+    "demoCheck": "Official YouTube embed",
+    "logoCheck": "Clocked wordmark from the creator’s launch screenshot on X. The adjacent Lucide clock is excluded."
   },
   {
     "id": "dakika",
@@ -1047,9 +1051,11 @@
       "https://github.com/mikemoulder/sealpay",
       "https://sealpay.pages.dev",
       "https://drive.google.com/file/d/1ryaXYI565aDoGDHYmyJrAsEtztWVIIui/view",
-      "https://drive.google.com/drive/folders/1T_NPOEiSKpoqaw6fWVf1oSPKqZJe84KU"
+      "https://drive.google.com/drive/folders/1T_NPOEiSKpoqaw6fWVf1oSPKqZJe84KU",
+      "https://sealpay.pages.dev/how-it-works"
     ],
-    "demoCheck": "Official Google Drive embed"
+    "demoCheck": "Official Google Drive embed",
+    "logoCheck": "SealPay wordmark in the walkthrough header"
   },
   {
     "id": "serio",
@@ -1430,9 +1436,14 @@
     "sources": [
       "https://talk.nervos.org/t/show-me-the-use-case-fiber-network-product-hackathon-roundup/11600#p-28800-group-payments-and-savings-12",
       "https://github.com/lembang78/bagirata-fiber/blob/main/video/bagirata-demo.mp4",
-      "https://github.com/lembang78/bagirata-fiber"
+      "https://github.com/lembang78/bagirata-fiber",
+      "https://lembang78.github.io/bagirata-fiber/",
+      "https://github.com/lembang78/bagirata-fiber/blob/0be50d2e7afdd22e920a91c3205c145ae88fd7bd/BagiRata-pitch-deck.pdf",
+      "https://raw.githubusercontent.com/lembang78/bagirata-fiber/0be50d2e7afdd22e920a91c3205c145ae88fd7bd/BagiRata-pitch-deck.pdf"
     ],
-    "demoCheck": "Opens on the original host"
+    "demoCheck": "Opens on the original host",
+    "logoCheck": "BagiRata wordmark from the project site, also verified in the team’s pitch deck",
+    "websiteCheck": "Same project and files as the developer’s GitHub repository. The web app simulates payments."
   },
   {
     "id": "circlecart",
@@ -2070,9 +2081,11 @@
       "https://github.com/aremys/holla",
       "https://x.com/RM_Shinigami/status/2133386184868930028",
       "https://claude.ai/artifact/WpB6xx4bkmd37P8MZoUzwG",
-      "https://x.com/RM_Shinigami/status/2133409963083206984"
+      "https://x.com/RM_Shinigami/status/2133409963083206984",
+      "https://github.com/aremys/holla/blob/bb0eee8efd83df4b129adf538bf8a752a455202d/lib/views.js#L20"
     ],
-    "demoCheck": "Official X embed"
+    "demoCheck": "Official X embed",
+    "logoCheck": "Inline Holla favicon in the repository linked from the creator’s X thread"
   },
   {
     "id": "overarm",
@@ -2102,9 +2115,13 @@
     "listing": 175,
     "sources": [
       "https://talk.nervos.org/t/show-me-the-use-case-fiber-network-product-hackathon-roundup/11600#p-28800-media-and-creator-economy-17",
-      "https://drive.google.com/file/d/1C7D62bmZFc_nN5hZJ0zevY3F3iDExDGf/view"
+      "https://drive.google.com/file/d/1C7D62bmZFc_nN5hZJ0zevY3F3iDExDGf/view",
+      "https://github.com/dzatm/hackdzatai-payperread/blob/d1d9a7f6b99766705e402757b9242cb9187cf92f/ui/index.html",
+      "https://github.com/dzatm/hackdzatai-payperread"
     ],
-    "demoCheck": "Official Google Drive embed"
+    "demoCheck": "Official Google Drive embed",
+    "logoCheck": "PayPerRead wordmark from the HackDzatai header, matched to the submitted Drive video",
+    "repositoryCheck": "The submitted video displays HackDzatai — PayPerRead. The repository matches the title, article catalog and Fiber hackathon."
   },
   {
     "id": "pennyread",
@@ -2136,7 +2153,8 @@
       "https://youtu.be/fz-aSCdUfDY",
       "https://www.youtube.com/@Mestarkris"
     ],
-    "demoCheck": "Official YouTube embed"
+    "demoCheck": "Official YouTube embed",
+    "logoCheck": "Sabi Tips mark from the title card in the submitted demo"
   },
   {
     "id": "sawerfiber-creator-tips",
@@ -2146,7 +2164,8 @@
       "https://youtu.be/VZRBTQV8Ww0",
       "https://www.youtube.com/@sandixhunter"
     ],
-    "demoCheck": "Official YouTube embed"
+    "demoCheck": "Official YouTube embed",
+    "logoCheck": "SawerFiber wordmark in the demo navigation bar"
   },
   {
     "id": "sawerfiber-non-custodial-streaming-tips",
@@ -2169,7 +2188,8 @@
       "https://youtu.be/J7bnchcCF40",
       "https://www.youtube.com/@ibcCerita"
     ],
-    "demoCheck": "Official YouTube embed"
+    "demoCheck": "Official YouTube embed",
+    "logoCheck": "SawerKu wordmark in the demo navigation bar"
   },
   {
     "id": "slotstream",
@@ -2311,7 +2331,8 @@
       "https://x.com/cryptoghost30_/status/2134271737294705112",
       "https://hadidzn.github.io/fiber-checkout-demo/"
     ],
-    "demoCheck": "Opens on the original host"
+    "demoCheck": "Opens on the original host",
+    "logoCheck": "Two-tone Fiber Checkout wordmark from the Indonesian cashier site linked by its creator on X"
   },
   {
     "id": "fiber-paylink",
@@ -2320,9 +2341,11 @@
       "https://talk.nervos.org/t/show-me-the-use-case-fiber-network-product-hackathon-roundup/11600#p-28800-merchant-payments-and-pos-18",
       "https://github.com/masboyalexandria/fiber-paylink/blob/main/demo/fiber-paylink-demo.mp4",
       "https://github.com/masboyalexandria/fiber-paylink",
-      "https://fiber-paylink.vercel.app"
+      "https://fiber-paylink.vercel.app",
+      "https://raw.githubusercontent.com/masboyalexandria/fiber-paylink/ab089a5fe121b0f9a59d69872439122670a6aea0/demo/title-card.png"
     ],
-    "demoCheck": "Opens on the original host"
+    "demoCheck": "Opens on the original host",
+    "logoCheck": "Fiber PayLink wordmark from the creator’s demo title card"
   },
   {
     "id": "fiberpay-hosted-checkout",
@@ -2331,9 +2354,12 @@
       "https://talk.nervos.org/t/show-me-the-use-case-fiber-network-product-hackathon-roundup/11600#p-28800-merchant-payments-and-pos-18",
       "https://raw.githubusercontent.com/Alfonova-Node/fiberpay/master/video/demo_fiberpay.mp4",
       "https://github.com/Alfonova-Node/fiberpay",
-      "https://fiberpay.alfonodes.cc.cd"
+      "https://fiberpay.alfonodes.cc.cd",
+      "https://github.com/Alfonova-Node/fiberpay/blob/b9b1eafe7d828ca3b92a7fe98f002d989bed8d88/static/index.html",
+      "https://raw.githubusercontent.com/Alfonova-Node/fiberpay/b9b1eafe7d828ca3b92a7fe98f002d989bed8d88/video/shots/01_dashboard.png"
     ],
-    "demoCheck": "Opens on the original host"
+    "demoCheck": "Opens on the original host",
+    "logoCheck": "Gradient brand tile from the hosted checkout project, checked against its dashboard screenshot"
   },
   {
     "id": "fiberpay-stablecoin-checkout",
@@ -2383,7 +2409,8 @@
       "https://warungpay.duckdns.org",
       "https://www.youtube.com/@hazardfrank2236"
     ],
-    "demoCheck": "Official YouTube embed"
+    "demoCheck": "Official YouTube embed",
+    "logoCheck": "Warung Pay nameplate in the app header"
   },
   {
     "id": "warungpay-qr-checkout-and-sales-ledger",
@@ -2404,7 +2431,8 @@
       "https://warungpay-demo.netlify.app/",
       "https://www.youtube.com/@KlipAing"
     ],
-    "demoCheck": "Official YouTube embed"
+    "demoCheck": "Official YouTube embed",
+    "logoCheck": "WarungPay wordmark on the project site for shops and cafés"
   },
   {
     "id": "adglance",

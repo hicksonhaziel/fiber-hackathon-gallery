@@ -1133,8 +1133,8 @@
     "demoUrl": "https://youtu.be/8GvklZpgl1U",
     "websiteUrl": "https://clocked-beige.vercel.app",
     "repositoryUrl": "https://github.com/Olalolo22/Clocked",
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/52.webp",
+    "logoSource": "https://x.com/pray_4motivatio/status/2134082014655422527",
     "watch": {
       "kind": "embed",
       "platform": "YouTube",
@@ -1142,6 +1142,10 @@
       "id": "8GvklZpgl1U"
     },
     "links": [
+      {
+        "label": "Launch thread on X",
+        "url": "https://x.com/pray_4motivatio/status/2134082014655422527"
+      },
       {
         "label": "Uploader on YouTube",
         "url": "https://www.youtube.com/@olamidesuleiman7423"
@@ -1985,8 +1989,8 @@
     "demoUrl": "https://drive.google.com/drive/folders/1T_NPOEiSKpoqaw6fWVf1oSPKqZJe84KU?utm_source=chatgpt.com",
     "websiteUrl": "https://sealpay.pages.dev",
     "repositoryUrl": "https://github.com/mikemoulder/sealpay",
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/88.webp",
+    "logoSource": "https://sealpay.pages.dev/how-it-works",
     "watch": {
       "kind": "embed",
       "platform": "Google Drive",
@@ -1994,6 +1998,10 @@
       "id": "1ryaXYI565aDoGDHYmyJrAsEtztWVIIui"
     },
     "links": [
+      {
+        "label": "How it works",
+        "url": "https://sealpay.pages.dev/how-it-works"
+      },
       {
         "label": "Demo folder",
         "url": "https://drive.google.com/drive/folders/1T_NPOEiSKpoqaw6fWVf1oSPKqZJe84KU"
@@ -2742,16 +2750,21 @@
     "description": "Split a shared bill and settle each friend’s portion over Fiber.",
     "category": "Group Payments and Savings",
     "demoUrl": "https://github.com/lembang78/bagirata-fiber/blob/main/video/bagirata-demo.mp4",
-    "websiteUrl": null,
+    "websiteUrl": "https://lembang78.github.io/bagirata-fiber/",
     "repositoryUrl": "https://github.com/lembang78/bagirata-fiber",
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/119.webp",
+    "logoSource": "https://lembang78.github.io/bagirata-fiber/",
     "watch": {
       "kind": "external",
       "platform": "GitHub",
       "url": "https://github.com/lembang78/bagirata-fiber/blob/main/video/bagirata-demo.mp4"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Pitch deck (PDF)",
+        "url": "https://github.com/lembang78/bagirata-fiber/blob/0be50d2e7afdd22e920a91c3205c145ae88fd7bd/BagiRata-pitch-deck.pdf"
+      }
+    ]
   },
   {
     "id": "circlecart",
@@ -3982,8 +3995,8 @@
     "demoUrl": "https://x.com/RM_Shinigami/status/2133386182935404755",
     "websiteUrl": "https://claude.ai/artifact/WpB6xx4bkmd37P8MZoUzwG",
     "repositoryUrl": "https://github.com/aremys/holla",
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/172.webp",
+    "logoSource": "https://github.com/aremys/holla/blob/bb0eee8efd83df4b129adf538bf8a752a455202d/lib/views.js#L20",
     "watch": {
       "kind": "embed",
       "platform": "X",
@@ -3991,6 +4004,10 @@
       "id": "2133386182935404755"
     },
     "links": [
+      {
+        "label": "Demo and code on X",
+        "url": "https://x.com/RM_Shinigami/status/2133386184868930028"
+      },
       {
         "label": "Project update on X",
         "url": "https://x.com/RM_Shinigami/status/2133409963083206984"
@@ -4044,9 +4061,9 @@
     "category": "Media and Creator Economy",
     "demoUrl": "https://drive.google.com/file/d/1C7D62bmZFc_nN5hZJ0zevY3F3iDExDGf/view",
     "websiteUrl": null,
-    "repositoryUrl": null,
-    "logo": null,
-    "logoSource": null,
+    "repositoryUrl": "https://github.com/dzatm/hackdzatai-payperread",
+    "logo": "/logos/175.webp",
+    "logoSource": "https://github.com/dzatm/hackdzatai-payperread/blob/d1d9a7f6b99766705e402757b9242cb9187cf92f/ui/index.html",
     "watch": {
       "kind": "embed",
       "platform": "Google Drive",
@@ -4104,8 +4121,8 @@
     "demoUrl": "https://youtu.be/fz-aSCdUfDY",
     "websiteUrl": null,
     "repositoryUrl": null,
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/178.webp",
+    "logoSource": "https://youtu.be/fz-aSCdUfDY",
     "watch": {
       "kind": "embed",
       "platform": "YouTube",
@@ -4127,8 +4144,8 @@
     "demoUrl": "https://youtu.be/VZRBTQV8Ww0",
     "websiteUrl": null,
     "repositoryUrl": null,
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/179.webp",
+    "logoSource": "https://youtu.be/VZRBTQV8Ww0",
     "watch": {
       "kind": "embed",
       "platform": "YouTube",
@@ -4173,8 +4190,8 @@
     "demoUrl": "https://youtu.be/J7bnchcCF40",
     "websiteUrl": null,
     "repositoryUrl": null,
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/181.webp",
+    "logoSource": "https://youtu.be/J7bnchcCF40",
     "watch": {
       "kind": "embed",
       "platform": "YouTube",
@@ -4456,8 +4473,8 @@
     "demoUrl": "https://github.com/hadidzn/fiber-checkout-demo/blob/main/fiber-checkout-demo-video.mp4",
     "websiteUrl": "https://hadidzn.github.io/fiber-checkout-demo/",
     "repositoryUrl": "https://github.com/hadidzn/fiber-checkout-demo",
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/194.webp",
+    "logoSource": "https://hadidzn.github.io/fiber-checkout-demo/",
     "watch": {
       "kind": "external",
       "platform": "GitHub",
@@ -4478,8 +4495,8 @@
     "demoUrl": "https://github.com/masboyalexandria/fiber-paylink/blob/main/demo/fiber-paylink-demo.mp4",
     "websiteUrl": "https://fiber-paylink.vercel.app",
     "repositoryUrl": "https://github.com/masboyalexandria/fiber-paylink",
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/195.webp",
+    "logoSource": "https://raw.githubusercontent.com/masboyalexandria/fiber-paylink/ab089a5fe121b0f9a59d69872439122670a6aea0/demo/title-card.png",
     "watch": {
       "kind": "external",
       "platform": "GitHub",
@@ -4495,8 +4512,8 @@
     "demoUrl": "https://raw.githubusercontent.com/Alfonova-Node/fiberpay/master/video/demo_fiberpay.mp4",
     "websiteUrl": null,
     "repositoryUrl": "https://github.com/Alfonova-Node/fiberpay",
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/196.webp",
+    "logoSource": "https://github.com/Alfonova-Node/fiberpay/blob/b9b1eafe7d828ca3b92a7fe98f002d989bed8d88/static/index.html",
     "watch": {
       "kind": "file",
       "platform": "GitHub",
@@ -4595,8 +4612,8 @@
     "demoUrl": "https://youtu.be/WTQmJIY1Y4o",
     "websiteUrl": "https://warungpay.duckdns.org",
     "repositoryUrl": "https://github.com/iBrainiac/warung-pay",
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/200.webp",
+    "logoSource": "https://warungpay.duckdns.org",
     "watch": {
       "kind": "embed",
       "platform": "YouTube",
@@ -4637,8 +4654,8 @@
     "demoUrl": "https://www.youtube.com/watch?v=rI7cejJvpL8",
     "websiteUrl": "https://warungpay-demo.netlify.app/",
     "repositoryUrl": null,
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/202.webp",
+    "logoSource": "https://warungpay-demo.netlify.app/",
     "watch": {
       "kind": "embed",
       "platform": "YouTube",
