@@ -289,6 +289,25 @@ try {
       document.querySelector('.share-field')?.value.endsWith('?project=araknet'),
   )
   await click('.close')
+  await visit('?project=synelavo')
+  assert.equal(await loc('iframe').count(), 0)
+  const synelavo = entries.find((p) => p.id === 'synelavo')
+  assert.ok(await loc('dialog a[href*="/drive/folders/"]').isVisible())
+  await page.route('https://drive.google.com/**', (route) =>
+    route.fulfill({ status: 200, contentType: 'text/html', body: '<p>Drive preview</p>' }),
+  )
+  await click('dialog [data-action=watch]')
+  assert.equal(
+    await loc('#player iframe').getAttribute('src'),
+    'https://drive.google.com/file/d/1FDfAVBfKti8xmGMA4BVetgjbCRyGonYL/preview',
+  )
+  assert.equal(await loc('.player-actions a').getAttribute('href'), synelavo.watch.url)
+  await click('.close')
+  assert.equal(await loc('iframe').count(), 0)
+  await visit('?project=unsigned')
+  assert.equal(await loc('dialog [data-action=watch]').count(), 0)
+  assert.ok(await loc('dialog a[href="https://vimeo.com/1242378881"]').isVisible())
+  await click('.close')
   await page.route('https://player.vimeo.com/**', (route) =>
     route.fulfill({ status: 401, contentType: 'text/html', body: 'Verification required' }),
   )

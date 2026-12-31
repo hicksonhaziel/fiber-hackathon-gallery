@@ -5,10 +5,10 @@
     "description": "Orchestrate trading agents and explore Fiber settlement for trading contests.",
     "category": "AI and Agents",
     "demoUrl": "https://vimeo.com/1256622855",
-    "websiteUrl": null,
-    "repositoryUrl": null,
-    "logo": null,
-    "logoSource": null,
+    "websiteUrl": "https://agentixverse.tech/",
+    "repositoryUrl": "https://github.com/agentixverse/Agentix",
+    "logo": "/logos/1.webp",
+    "logoSource": "https://github.com/agentixverse/Agentix/blob/1e51e46dd22506a5ebc209dbaf49c730e398e084/app/public/agentix-dark.svg",
     "watch": {
       "kind": "embed",
       "platform": "Vimeo",
@@ -17,8 +17,16 @@
     },
     "links": [
       {
+        "label": "Demo on X",
+        "url": "https://x.com/Agentixverse/status/2134144006237949966"
+      },
+      {
         "label": "Uploader on Vimeo",
         "url": "https://vimeo.com/kelvinpraise"
+      },
+      {
+        "label": "Propstream documentation",
+        "url": "https://github.com/agentixverse/Agentix/tree/main/threads/propstream"
       }
     ]
   },
@@ -80,12 +88,7 @@
       "url": "https://vimeo.com/1256613101",
       "id": "1256613101"
     },
-    "links": [
-      {
-        "label": "Uploader on Vimeo",
-        "url": "https://vimeo.com/user264566311"
-      }
-    ]
+    "links": []
   },
   {
     "id": "infinity-memories",
@@ -320,18 +323,18 @@
     "repositoryUrl": null,
     "logo": null,
     "logoSource": null,
-    "watch": {
-      "kind": "embed",
-      "platform": "Vimeo",
-      "url": "https://vimeo.com/1242378881",
-      "id": "1242378881"
-    },
+    "watch": null,
     "links": [
+      {
+        "label": "Original Vimeo link · unconfirmed",
+        "url": "https://vimeo.com/1242378881"
+      },
       {
         "label": "Uploader on Vimeo",
         "url": "https://vimeo.com/user226371117"
       }
-    ]
+    ],
+    "note": "The Vimeo title names Unsigned, but the 15-second recording shows an interview. We could not verify a product demo."
   },
   {
     "id": "xorv",
@@ -840,8 +843,8 @@
     "demoUrl": "https://youtu.be/58pm9VA6ghA",
     "websiteUrl": null,
     "repositoryUrl": null,
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/38.webp",
+    "logoSource": "https://youtu.be/58pm9VA6ghA",
     "watch": {
       "kind": "embed",
       "platform": "YouTube",
@@ -898,10 +901,10 @@
     "description": "Pay international freelancers over Fiber or Bitcoin Lightning.",
     "category": "Cross-border Payments",
     "demoUrl": "https://canva.link/lnuv5s0b9nwv96f?utm_source=chatgpt.com",
-    "websiteUrl": null,
-    "repositoryUrl": null,
-    "logo": null,
-    "logoSource": null,
+    "websiteUrl": "https://fiberpay.okeyamy.xyz/",
+    "repositoryUrl": "https://github.com/OkeyAmy/Fiberwork",
+    "logo": "/logos/41.webp",
+    "logoSource": "https://fiberpay.okeyamy.xyz/assets/brand/mark.svg",
     "watch": {
       "kind": "external",
       "platform": "Canva",
@@ -983,15 +986,16 @@
     "demoUrl": "https://drive.google.com/file/d/1jXCuib0wOKgQUvlYXQFIW-_tu2ZMnzYk/view",
     "websiteUrl": "https://kirimpuls-fiber.vercel.app/",
     "repositoryUrl": "https://github.com/Ipan8/kirimpuls-fiber",
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/45.webp",
+    "logoSource": "https://drive.google.com/file/d/1jXCuib0wOKgQUvlYXQFIW-_tu2ZMnzYk/view",
     "watch": {
       "kind": "embed",
       "platform": "Google Drive",
       "url": "https://drive.google.com/file/d/1jXCuib0wOKgQUvlYXQFIW-_tu2ZMnzYk/view",
       "id": "1jXCuib0wOKgQUvlYXQFIW-_tu2ZMnzYk"
     },
-    "links": []
+    "links": [],
+    "note": "The roundup lists KirimPuls. The app and demo use KirimPulsa."
   },
   {
     "id": "landed",
@@ -1357,20 +1361,24 @@
     "demoUrl": "https://drive.google.com/drive/folders/19O9uawG__a2WE1diRS9USbl7Dgo0Wxi1?utm_source=chatgpt.com",
     "websiteUrl": null,
     "repositoryUrl": null,
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/62.webp",
+    "logoSource": "https://drive.google.com/file/d/1FDfAVBfKti8xmGMA4BVetgjbCRyGonYL/view",
     "watch": {
-      "kind": "folder",
+      "kind": "embed",
       "platform": "Google Drive",
-      "url": "https://drive.google.com/drive/folders/19O9uawG__a2WE1diRS9USbl7Dgo0Wxi1"
+      "url": "https://drive.google.com/file/d/1FDfAVBfKti8xmGMA4BVetgjbCRyGonYL/view",
+      "id": "1FDfAVBfKti8xmGMA4BVetgjbCRyGonYL"
     },
     "links": [
       {
         "label": "Builder’s notes",
         "url": "https://github.com/Ajayfrizzy/CKB-Testnet-RPC-403-Guide"
+      },
+      {
+        "label": "Demo folder",
+        "url": "https://drive.google.com/drive/folders/19O9uawG__a2WE1diRS9USbl7Dgo0Wxi1"
       }
-    ],
-    "note": "Drive folder. No single public video could be confirmed."
+    ]
   },
   {
     "id": "talkmeter",
@@ -1935,8 +1943,8 @@
     "demoUrl": "https://youtu.be/0ZTDh4Xu69I",
     "websiteUrl": null,
     "repositoryUrl": null,
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/86.webp",
+    "logoSource": "https://youtu.be/0ZTDh4Xu69I",
     "watch": {
       "kind": "embed",
       "platform": "YouTube",
@@ -2445,8 +2453,8 @@
     "demoUrl": "https://a19q3.github.io/Aperture/demo.mp4",
     "websiteUrl": "https://a19q3.github.io/Aperture/",
     "repositoryUrl": "https://github.com/a19q3/Aperture",
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/106.webp",
+    "logoSource": "https://a19q3.github.io/Aperture/demo.mp4",
     "watch": {
       "kind": "file",
       "platform": "Project",
@@ -2679,8 +2687,8 @@
     "demoUrl": "https://youtu.be/FD5n62u2EZY",
     "websiteUrl": null,
     "repositoryUrl": null,
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/116.webp",
+    "logoSource": "https://youtu.be/FD5n62u2EZY",
     "watch": {
       "kind": "embed",
       "platform": "YouTube",
@@ -2714,6 +2722,10 @@
       {
         "label": "Uploader on YouTube",
         "url": "https://www.youtube.com/@kareemadesola6522"
+      },
+      {
+        "label": "Demo on GitHub",
+        "url": "https://github.com/kareemadesola/fiber-ajo/blob/main/docs/video/ajo-demo.mp4"
       }
     ]
   },
@@ -3855,8 +3867,8 @@
     "demoUrl": "https://github.com/Klowor2002/fibergate/releases/download/hackathon-submit-2026-12-17/fibergate-demo-v2.mp4",
     "websiteUrl": null,
     "repositoryUrl": "https://github.com/Klowor2002/fibergate",
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/166.webp",
+    "logoSource": "https://github.com/Klowor2002/fibergate/releases/download/hackathon-submit-2026-12-17/fibergate-demo-v2.mp4",
     "watch": {
       "kind": "file",
       "platform": "GitHub",
@@ -4213,8 +4225,8 @@
     "demoUrl": "https://drive.google.com/file/d/1G7V0mDoBsRje-blk0heLVtBuZnNxbK29/view",
     "websiteUrl": null,
     "repositoryUrl": null,
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/182.webp",
+    "logoSource": "https://drive.google.com/file/d/1G7V0mDoBsRje-blk0heLVtBuZnNxbK29/view",
     "watch": {
       "kind": "embed",
       "platform": "Google Drive",
@@ -4534,8 +4546,8 @@
     "demoUrl": "https://youtu.be/1tPiTHnuFi4",
     "websiteUrl": "https://mohamedrabea104.github.io/fiberpay-demo/",
     "repositoryUrl": "https://github.com/mohamedrabea104/fiberpay-demo",
-    "logo": null,
-    "logoSource": null,
+    "logo": "/logos/197.webp",
+    "logoSource": "https://youtu.be/1tPiTHnuFi4",
     "watch": {
       "kind": "embed",
       "platform": "YouTube",

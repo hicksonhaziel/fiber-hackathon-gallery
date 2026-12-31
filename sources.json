@@ -5,9 +5,16 @@
     "sources": [
       "https://talk.nervos.org/t/show-me-the-use-case-fiber-network-product-hackathon-roundup/11600#p-28800-ai-and-agents-3",
       "https://vimeo.com/1256622855",
-      "https://vimeo.com/kelvinpraise"
+      "https://vimeo.com/kelvinpraise",
+      "https://github.com/agentixverse/Agentix/blob/1e51e46dd22506a5ebc209dbaf49c730e398e084/app/public/agentix-dark.svg",
+      "https://x.com/Agentixverse/status/2134144006237949966",
+      "https://github.com/agentixverse",
+      "https://agentixverse.tech/",
+      "https://github.com/agentixverse/Agentix",
+      "https://github.com/agentixverse/Agentix/tree/main/threads/propstream"
     ],
-    "demoCheck": "Official Vimeo embed"
+    "demoCheck": "Official Vimeo player. The final screen displays the website. The project’s X demo and Propstream documentation describe trading contests with CKB settlement through Fiber.",
+    "logoCheck": "The Agentix emblem and agentixverse.tech appear together at 4:30 in the submitted Vimeo demo. The linked repository has the same domain, the Propstream Fiber integration and the matching emblem in app/public/agentix-dark.svg."
   },
   {
     "id": "araknet",
@@ -41,7 +48,7 @@
       "https://github.com/willy264/fiber-auction",
       "https://vimeo.com/user264566311"
     ],
-    "demoCheck": "Official Vimeo embed"
+    "demoCheck": "Verified the submitted Vimeo demo. The secondary uploader profile returned HTTP 410 and remains in the source log only."
   },
   {
     "id": "infinity-memories",
@@ -169,7 +176,7 @@
       "https://vimeo.com/1242378881",
       "https://vimeo.com/user226371117"
     ],
-    "demoCheck": "Official Vimeo embed"
+    "demoCheck": "The Vimeo title names Unsigned, but the 15-second recording shows an interview. We could not verify a product demo."
   },
   {
     "id": "xorv",
@@ -442,7 +449,8 @@
       "https://youtu.be/58pm9VA6ghA",
       "https://www.youtube.com/@sahilbhalerao1658"
     ],
-    "demoCheck": "Official YouTube embed"
+    "demoCheck": "Official YouTube embed",
+    "logoCheck": "Per Frame nameplate in the render console around 0:38, also visible in the opening shot."
   },
   {
     "id": "akeenahflow",
@@ -472,9 +480,14 @@
     "sources": [
       "https://talk.nervos.org/t/show-me-the-use-case-fiber-network-product-hackathon-roundup/11600#p-28800-cross-border-payments-7",
       "https://canva.link/lnuv5s0b9nwv96f?utm_source=chatgpt.com",
-      "https://canva.link/lnuv5s0b9nwv96f"
+      "https://canva.link/lnuv5s0b9nwv96f",
+      "https://fiberpay.okeyamy.xyz/assets/brand/mark.svg",
+      "https://fiberpay.okeyamy.xyz/",
+      "https://github.com/OkeyAmy/Fiberwork",
+      "https://github.com/OkeyAmy/Fiberwork/blob/main/packages/web/public/assets/brand/mark.svg"
     ],
-    "demoCheck": "Canva share resolves, playback needs a browser"
+    "demoCheck": "The submitted Canva video plays in a browser. The closing slide at 1:53 identifies the website. The repository documents freelancer payments and contains an identical brand asset.",
+    "logoCheck": "The Freelancer Remittances Canva demo shows the blue symbol at 0:00 and names fiberpay.okeyamy.xyz at 1:53. The site and the OkeyAmy/Fiberwork repository supply the same SVG."
   },
   {
     "id": "hanpun",
@@ -521,7 +534,8 @@
       "https://github.com/Ipan8/kirimpuls-fiber",
       "https://kirimpuls-fiber.vercel.app/"
     ],
-    "demoCheck": "Official Google Drive embed"
+    "demoCheck": "Official Google Drive embed",
+    "logoCheck": "The submitted demo at 0:04 and the linked app both show KirimPulsa. The card retains the original listing spelling, KirimPuls. The money emoji is excluded."
   },
   {
     "id": "landed",
@@ -727,9 +741,11 @@
       "https://talk.nervos.org/t/show-me-the-use-case-fiber-network-product-hackathon-roundup/11600#p-28800-education-and-expert-services-8",
       "https://drive.google.com/drive/folders/19O9uawG__a2WE1diRS9USbl7Dgo0Wxi1?utm_source=chatgpt.com",
       "https://drive.google.com/drive/folders/19O9uawG__a2WE1diRS9USbl7Dgo0Wxi1",
-      "https://github.com/Ajayfrizzy/CKB-Testnet-RPC-403-Guide"
+      "https://github.com/Ajayfrizzy/CKB-Testnet-RPC-403-Guide",
+      "https://drive.google.com/file/d/1FDfAVBfKti8xmGMA4BVetgjbCRyGonYL/view"
     ],
-    "demoCheck": "Folder with no verified individual file"
+    "demoCheck": "The submitted Google Drive folder contains Demo_Video.mp4. The 5-minute recording identifies Synelavo and demonstrates live consultations, bookings and payments. The original folder remains available.",
+    "logoCheck": "Teal interlocking symbol in the Synelavo film at 4:56. The same mark appears beside the name in the application header at 1:07."
   },
   {
     "id": "talkmeter",
@@ -1025,7 +1041,8 @@
       "https://youtu.be/0ZTDh4Xu69I",
       "https://www.youtube.com/@SaheedToheeb"
     ],
-    "demoCheck": "Official YouTube embed"
+    "demoCheck": "Official YouTube embed",
+    "logoCheck": "Pactlane wordmark at the top of the pact creation screen in the opening of the submitted demo."
   },
   {
     "id": "payduo",
@@ -1281,7 +1298,8 @@
       "https://github.com/a19q3/Aperture",
       "https://a19q3.github.io/Aperture/"
     ],
-    "demoCheck": "Opens on the original host"
+    "demoCheck": "Opens on the original host",
+    "logoCheck": "Aperture navigation wordmark at 0:12 in the project film. The separate Lucide shutter icon is excluded."
   },
   {
     "id": "auxduel",
@@ -1403,7 +1421,8 @@
       "https://youtu.be/FD5n62u2EZY",
       "https://www.youtube.com/@lords001"
     ],
-    "demoCheck": "Official YouTube embed"
+    "demoCheck": "Official YouTube embed",
+    "logoCheck": "SlipStream lime S badge in the deposit flow around 1:00 in the submitted YouTube demo."
   },
   {
     "id": "ajo-over-fiber",
@@ -1413,9 +1432,10 @@
       "https://youtu.be/F24AkdBLTyE",
       "https://github.com/kareemadesola/fiber-ajo",
       "https://ajo.5-222-130-207.sslip.io",
-      "https://www.youtube.com/@kareemadesola6522"
+      "https://www.youtube.com/@kareemadesola6522",
+      "https://github.com/kareemadesola/fiber-ajo/blob/main/docs/video/ajo-demo.mp4"
     ],
-    "demoCheck": "Official YouTube embed"
+    "demoCheck": "The project README pairs the submitted YouTube demo with a 1080p copy in the repository. The recording has a text title and a changing savings circle name."
   },
   {
     "id": "aldgate",
@@ -2008,7 +2028,8 @@
       "https://github.com/Klowor2002/fibergate/releases/download/hackathon-submit-2026-12-17/fibergate-demo-v2.mp4",
       "https://github.com/Klowor2002/fibergate"
     ],
-    "demoCheck": "Opens on the original host"
+    "demoCheck": "Opens on the original host",
+    "logoCheck": "FiberGate linked-circle symbol beside the name at 0:28 in the paid-links release demo. This source applies to the Paid Links entry only."
   },
   {
     "id": "fiberroom",
@@ -2198,7 +2219,8 @@
       "https://talk.nervos.org/t/show-me-the-use-case-fiber-network-product-hackathon-roundup/11600#p-28800-media-and-creator-economy-17",
       "https://drive.google.com/file/d/1G7V0mDoBsRje-blk0heLVtBuZnNxbK29/view"
     ],
-    "demoCheck": "Official Google Drive embed"
+    "demoCheck": "Official Google Drive embed",
+    "logoCheck": "Slotstream publisher dashboard logo at 0:36 and 1:00 in the submitted recording."
   },
   {
     "id": "tetes",
@@ -2371,7 +2393,8 @@
       "https://mohamedrabea104.github.io/fiberpay-demo/",
       "https://www.youtube.com/@CryptoTiTansBuilds"
     ],
-    "demoCheck": "Official YouTube embed"
+    "demoCheck": "Official YouTube embed",
+    "logoCheck": "FiberPay title card at 0:01 in the stablecoin project video by CryptoTiTans. The same name appears in the app header."
   },
   {
     "id": "fibertill",
