@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Fiber Hackathon Gallery</title>
+    <meta name="description" content="Browse projects from the December 2026 Fiber Network Product Hackathon. Find demos, websites and open-source code across 20 categories." />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#090a0e"/>
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Fiber Hackathon Gallery" />
+    <meta property="og:description" content="Explore 240 project listings from the Fiber Network Product Hackathon. Unofficial community gallery. Not a ranking or winners list." />
+    <meta property="og:image" content="/art/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/mark.svg" />
+    <link rel="preload" href="/projects.json" as="fetch" crossorigin />
+    <script>
+      try { if (localStorage.getItem('fhg:theme') === 'light') document.documentElement.dataset.theme = 'light' } catch {}
+    </script>
+    <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <a href="#search" class="skip">Skip to projects</a>
+    <header>
+      <div class="nav-shell">
+        <nav class="wrap nav" aria-label="Gallery">
+          <a class="brand" href="/" aria-label="Fiber Hackathon Gallery home">
+            <img src="/mark.svg" alt="" width="38" height="38" />
+            <span>Fiber<span class="brand-light"> Gallery</span></span>
+          </a>
+          <div class="nav-actions">
+            <button class="poster-button subtle" data-show-poster aria-haspopup="dialog">
+              <span class="preview"><img alt="" width="41" height="25" src="/art/poster-thumb.webp" /></span>
+              <span>Event poster</span>
+            </button>
+            <span class="rule"></span>
+            <a class="suggest" href="https://t.me/devhickson" target="_blank" rel="noopener noreferrer" title="Message @devhickson on Telegram">
+              <i data-icon="plus"></i><span>Add or fix your project</span>
+            </a>
+            <button id="theme" class="theme-button" type="button" aria-label="Switch to light mode">
+              <i data-icon="sun"></i><i data-icon="moon"></i>
+            </button>
+          </div>
+        </nav>
+      </div>
+      <div class="hero">
+        <div class="fibers" role="presentation" aria-hidden="true"></div>
+        <div class="wrap intro">
+          <h1>Fiber Hackathon<br /><span>Gallery</span></h1>
+          <p>Unofficial community gallery. <span>Not a ranking or winners list.</span></p>
+        </div>
+      </div>
+    </header>
+    <main class="wrap" id="gallery">
+      <div class="controls" id="controls">
+        <h2 class="count-label">Projects <span id="count" aria-hidden="true">240</span></h2>
+        <div class="searchbox">
+          <i data-icon="search"></i>
+          <input id="search" type="search" placeholder="Search projects..." autocomplete="off" spellcheck="false" aria-label="Search projects" aria-keyshortcuts="/" />
+          <kbd aria-hidden="true">/</kbd>
+          <button id="clear" type="button" aria-label="Clear search" hidden><i data-icon="close"></i></button>
+        </div>
+        <div class="category-control">
+          <button id="filter" class="control category-button" aria-haspopup="dialog" aria-expanded="false" aria-controls="categories">
+            <i data-icon="filter"></i><span id="current-category">All categories</span><i data-icon="chevron"></i>
+          </button>
+          <div id="category-backdrop" hidden></div>
+          <div id="categories" role="dialog" aria-labelledby="category-label" hidden>
+            <div class="popup-head">
+              <h3 id="category-label">Categories</h3>
+              <button id="category-close" class="plain-icon" aria-label="Close categories"><i data-icon="close"></i></button>
+            </div>
+            <div class="category-list" id="category-list"></div>
+          </div>
+        </div>
+        <button class="control shuffle" id="shuffle" type="button" title="Shuffle project order" aria-label="Shuffle projects">
+          <i data-icon="shuffle"></i><span>Shuffle</span>
+        </button>
+        <div class="view-switch" role="group" aria-label="View">
+          <button type="button" data-layout="grid" aria-label="Grid view" title="Grid view" aria-pressed="true"><i data-icon="grid"></i></button>
+          <button type="button" data-layout="list" aria-label="List view" title="List view" aria-pressed="false"><i data-icon="list"></i></button>
+        </div>
+      </div>
+      <p id="announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+      <div id="results" class="grid" role="list" aria-label="Projects" aria-busy="true"></div>
+      <div class="empty" id="empty" hidden>
+        <i data-icon="search"></i><h3>No projects found</h3>
+        <p>Try another name or category.</p>
+        <button type="button" id="reset" class="control">Clear filters</button>
+      </div>
+      <div class="empty" id="failed" hidden><h3>Unable to load the gallery</h3><p>Check your connection and try again.</p><button id="reload" type="button" class="control">Try again</button></div>
+      <noscript><p>Enable JavaScript to browse the gallery, or <a href="/projects.json">read the project directory</a>.</p></noscript>
+      <div id="pagination" class="pagination" hidden>
+        <p id="progress"></p>
+        <div class="meter"><span></span></div>
+        <div class="page-actions"><button id="more" class="control">Show more projects</button><button class="subtle" id="all">Show all</button></div>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <div class="credits">
+          <a href="https://talk.nervos.org/t/show-me-the-use-case-fiber-network-product-hackathon-roundup/11600" target="_blank" rel="noopener noreferrer">Nervos Talk roundup</a>
+          <a href="https://x.com/uledjend/status/2137995148277448839" target="_blank" rel="noopener noreferrer">@uledjend’s ecosystem map</a>
+          <button class="subtle" data-show-poster aria-haspopup="dialog">Event poster</button>
+          <a href="/projects.json" download="fiber-hackathon-projects.json">Download JSON</a>
+        </div>
+        <span class="made">Made by the Hasp team</span>
+      </div>
+    </footer>
+    <dialog class="dialog" id="overlay" aria-labelledby="dialog-title">
+      <div class="dialog-shell">
+        <div class="dialog-head">
+          <div class="dialog-title" id="dialog-intro"></div>
+          <button class="close plain-icon" aria-label="Close dialog" type="button" autofocus><i data-icon="close"></i></button>
+        </div>
+        <div id="dialog-content"></div>
+      </div>
+    </dialog>
+    <div class="toast" role="status" id="toast" hidden></div>
+  </body>
+</html>

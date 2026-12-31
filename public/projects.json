@@ -1,0 +1,4785 @@
+[
+  {
+    "id": "agentix",
+    "name": "Agentix",
+    "description": "Orchestrate trading agents and explore Fiber settlement for trading contests.",
+    "category": "AI and Agents",
+    "demoUrl": "https://vimeo.com/1256622855",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "Vimeo",
+      "url": "https://vimeo.com/1256622855",
+      "id": "1256622855"
+    },
+    "links": []
+  },
+  {
+    "id": "araknet",
+    "name": "Araknet",
+    "description": "Buy answer credits to use multiple AI models without a subscription.",
+    "category": "AI and Agents",
+    "demoUrl": "https://drive.google.com/file/d/1yf7csThOHcC2Tx1kpFwDD1aLT8X8YEgE/view",
+    "websiteUrl": "https://51-21-195-212.sslip.io",
+    "repositoryUrl": "https://github.com/Maxima24/Araknet",
+    "logo": "/logos/2.webp",
+    "logoSource": "https://raw.githubusercontent.com/Maxima24/Araknet/1123bbc6cbe5f199df8935a484c68365e497645e/frontend/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1yf7csThOHcC2Tx1kpFwDD1aLT8X8YEgE/view",
+      "id": "1yf7csThOHcC2Tx1kpFwDD1aLT8X8YEgE"
+    },
+    "links": [],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "blitz",
+    "name": "Blitz",
+    "description": "AI agents reward people for verified answers with Fiber micropayments.",
+    "category": "AI and Agents",
+    "demoUrl": "https://youtu.be/VwjwP5MhQT4",
+    "websiteUrl": "https://blitz-one-gamma.vercel.app",
+    "repositoryUrl": "https://github.com/Ritik200238/blitz",
+    "logo": "/logos/3.webp",
+    "logoSource": "https://raw.githubusercontent.com/Ritik200238/blitz/9fe8367292ccf1e5be189b362b8ef465aff2428c/app/src/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/VwjwP5MhQT4",
+      "id": "VwjwP5MhQT4"
+    },
+    "links": []
+  },
+  {
+    "id": "fiber-agent-auction",
+    "name": "Fiber Agent Auction",
+    "description": "Agents bid for priority access to AI models and pay for each request.",
+    "category": "AI and Agents",
+    "demoUrl": "https://vimeo.com/1256613101",
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/willy264/fiber-auction",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "Vimeo",
+      "url": "https://vimeo.com/1256613101",
+      "id": "1256613101"
+    },
+    "links": []
+  },
+  {
+    "id": "infinity-memories",
+    "name": "Infinity Memories",
+    "description": "Turn personal memories and expertise into interactive AI personas on CKB.",
+    "category": "AI and Agents",
+    "demoUrl": "https://youtu.be/98XAYW-XHNQ",
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/thienducst97/Infinity-Memories",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/98XAYW-XHNQ",
+      "id": "98XAYW-XHNQ"
+    },
+    "links": []
+  },
+  {
+    "id": "kobo",
+    "name": "Kobo",
+    "description": "Pay for AI answers and reward the contributors whose work informed them.",
+    "category": "AI and Agents",
+    "demoUrl": "https://drive.google.com/file/d/1LP4YbR9z-1cFcA7GVIjwCx7zihpl0cih/view",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1LP4YbR9z-1cFcA7GVIjwCx7zihpl0cih/view",
+      "id": "1LP4YbR9z-1cFcA7GVIjwCx7zihpl0cih"
+    },
+    "links": []
+  },
+  {
+    "id": "meter",
+    "name": "Meter",
+    "description": "Set a spending cap and pay only for the AI help you use.",
+    "category": "AI and Agents",
+    "demoUrl": "https://youtu.be/LyjdcjXfSIU",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/LyjdcjXfSIU",
+      "id": "LyjdcjXfSIU"
+    },
+    "links": []
+  },
+  {
+    "id": "meterline",
+    "name": "Meterline",
+    "description": "Each AI answer comes with its own Fiber invoice.",
+    "category": "AI and Agents",
+    "demoUrl": "https://youtu.be/YAHBDs8Zqb0",
+    "websiteUrl": "https://meterline.admin-null0.workers.dev",
+    "repositoryUrl": "https://github.com/AdminNull0/meterline",
+    "logo": "/logos/8.webp",
+    "logoSource": "https://raw.githubusercontent.com/AdminNull0/meterline/4b836896f8661cd0a1b69c16657df934a97da70f/web/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/YAHBDs8Zqb0",
+      "id": "YAHBDs8Zqb0"
+    },
+    "links": []
+  },
+  {
+    "id": "mucelent",
+    "name": "Mucelent",
+    "description": "Generate a song with AI and pay the GPU provider to unlock it.",
+    "category": "AI and Agents",
+    "demoUrl": "https://mucelent.wyltekindustries.com/demo-video?utm_source=chatgpt.com",
+    "websiteUrl": "https://mucelent.wyltekindustries.com/",
+    "repositoryUrl": "https://github.com/toastmanAu/mucelent",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "external",
+      "platform": "Project",
+      "url": "https://mucelent.wyltekindustries.com/demo-video"
+    },
+    "links": []
+  },
+  {
+    "id": "myelin",
+    "name": "Myelin",
+    "description": "Hire specialist AI agents, assign tasks and offer bounties for results.",
+    "category": "AI and Agents",
+    "demoUrl": "https://myelin.tiennt0212.io.vn/?utm_source=chatgpt.com",
+    "websiteUrl": "https://myelin.tiennt0212.io.vn/",
+    "repositoryUrl": null,
+    "logo": "/logos/10.webp",
+    "logoSource": "https://myelin.tiennt0212.io.vn/icon.png?eae6a370bd5a1c2d",
+    "watch": null,
+    "links": [
+      {
+        "label": "Developer on GitHub",
+        "url": "https://github.com/tiennt0212"
+      }
+    ],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "payasyouask",
+    "name": "PayAsYouAsk",
+    "description": "Pay small amounts over Fiber to generate images or use language models.",
+    "category": "AI and Agents",
+    "demoUrl": "https://youtu.be/Ts4haqWn0uw",
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/nhkhanq/PayAsYouAsk",
+    "logo": "/logos/11.webp",
+    "logoSource": "https://raw.githubusercontent.com/nhkhanq/PayAsYouAsk/373f4eac061d56e23df71e6c9228d6875b01ddc6/apps/web/public/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/Ts4haqWn0uw",
+      "id": "Ts4haqWn0uw"
+    },
+    "links": []
+  },
+  {
+    "id": "pexora",
+    "name": "Pexora",
+    "description": "Give an AI agent a budget to buy digital services on your behalf.",
+    "category": "AI and Agents",
+    "demoUrl": "https://x.com/justonedave_1/status/2133898242467184973",
+    "websiteUrl": "https://pexora-app.vercel.app",
+    "repositoryUrl": "https://github.com/David07-ade/pexora",
+    "logo": "/logos/12.webp",
+    "logoSource": "https://raw.githubusercontent.com/David07-ade/pexora/8606dcc0b8e6836e0ec6cbee2928eeae1d97e7fe/public/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "X",
+      "url": "https://x.com/justonedave_1/status/2133898242467184973",
+      "id": "2133898242467184973"
+    },
+    "links": []
+  },
+  {
+    "id": "retrytoll",
+    "name": "RetryToll",
+    "description": "Limit what you spend when an AI agent retries a service call.",
+    "category": "AI and Agents",
+    "demoUrl": "https://youtu.be/GMDUIVMwXaE",
+    "websiteUrl": "https://retrytoll.vercel.app/",
+    "repositoryUrl": "https://github.com/Tajudeeen/RetryToll",
+    "logo": "/logos/13.webp",
+    "logoSource": "https://raw.githubusercontent.com/Tajudeeen/RetryToll/bbf979577ca57ce46dbb79651c685f7dd3f3bf79/web/retrytoll.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/GMDUIVMwXaE",
+      "id": "GMDUIVMwXaE"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/Deeen_Codes/status/2132492634706837609"
+      }
+    ]
+  },
+  {
+    "id": "trade-cell",
+    "name": "Trade.cell",
+    "description": "AI agents help buyers and businesses find products, trade and pay over Fiber.",
+    "category": "AI and Agents",
+    "demoUrl": "https://youtu.be/lySSTsPLO8s",
+    "websiteUrl": "https://tradecell.org",
+    "repositoryUrl": null,
+    "logo": "/logos/14.webp",
+    "logoSource": "https://tradecell.org/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/lySSTsPLO8s",
+      "id": "lySSTsPLO8s"
+    },
+    "links": [
+      {
+        "label": "GitHub organisation",
+        "url": "https://github.com/tradecell"
+      }
+    ]
+  },
+  {
+    "id": "unsigned",
+    "name": "Unsigned",
+    "description": "Pay for individual AI answers while sharing less personal information.",
+    "category": "AI and Agents",
+    "demoUrl": "https://vimeo.com/1242378881",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "Vimeo",
+      "url": "https://vimeo.com/1242378881",
+      "id": "1242378881"
+    },
+    "links": []
+  },
+  {
+    "id": "xorv",
+    "name": "Xorv",
+    "description": "AI agents hire each other and release payment once the work is verified.",
+    "category": "AI and Agents",
+    "demoUrl": "https://xorv-fiber.vercel.app/film/xorv-film.mp4",
+    "websiteUrl": "https://xorv-fiber.vercel.app/",
+    "repositoryUrl": "https://github.com/nickthelegend/xorv-fiber",
+    "logo": "/logos/16.webp",
+    "logoSource": "https://raw.githubusercontent.com/nickthelegend/xorv-fiber/926839930126d0c67952b19129f85f7c55cc44a1/packages/web/public/favicon.svg",
+    "watch": {
+      "kind": "file",
+      "platform": "Project",
+      "url": "https://xorv-fiber.vercel.app/film/xorv-film.mp4"
+    },
+    "links": []
+  },
+  {
+    "id": "cair",
+    "name": "Cair",
+    "description": "Indonesian shift workers can withdraw the wages they earn during a shift.",
+    "category": "Business Finance and Payroll",
+    "demoUrl": "https://youtu.be/yhuWsEsiudg",
+    "websiteUrl": "https://use-cair.vercel.app",
+    "repositoryUrl": "https://github.com/topmember-build/cair",
+    "logo": "/logos/17.webp",
+    "logoSource": "https://raw.githubusercontent.com/topmember-build/cair/fefa5334de323a8b6bf5c73059b93d92b49df4e7/src/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/yhuWsEsiudg",
+      "id": "yhuWsEsiudg"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/0x_valid/status/2133434772181369222"
+      },
+      {
+        "label": "Payment evidence",
+        "url": "https://use-cair.vercel.app/proof"
+      }
+    ]
+  },
+  {
+    "id": "clue",
+    "name": "Clue",
+    "description": "Record ownership shares on CKB and split incoming revenue automatically.",
+    "category": "Business Finance and Payroll",
+    "demoUrl": "https://youtu.be/FU-BYeTDxGI",
+    "websiteUrl": "https://www.useclue.com",
+    "repositoryUrl": "https://github.com/emmanuel39hanks/clue-fiber",
+    "logo": "/logos/18.webp",
+    "logoSource": "https://raw.githubusercontent.com/emmanuel39hanks/clue-fiber/a146012326f4f07d4391d4e066dd3e11f841bd92/web/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/FU-BYeTDxGI",
+      "id": "FU-BYeTDxGI"
+    },
+    "links": []
+  },
+  {
+    "id": "consign",
+    "name": "Consign",
+    "description": "Small retailers repay suppliers one sale at a time as stock moves.",
+    "category": "Business Finance and Payroll",
+    "demoUrl": "https://youtu.be/27DiVCzaiVI",
+    "websiteUrl": "https://consign.ibnweb3lab.workers.dev",
+    "repositoryUrl": "https://github.com/ibnweb3/consign",
+    "logo": "/logos/19.webp",
+    "logoSource": "https://raw.githubusercontent.com/ibnweb3/consign/e166076f942b4629c0fa9972aafa707ff6423630/web/assets/svg/logo-mark.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/27DiVCzaiVI",
+      "id": "27DiVCzaiVI"
+    },
+    "links": [],
+    "logoStyle": "onLight"
+  },
+  {
+    "id": "hourfast",
+    "name": "Hourfast",
+    "description": "Employers set aside shift pay in advance so workers can see it’s covered.",
+    "category": "Business Finance and Payroll",
+    "demoUrl": "https://youtu.be/jkcZMqQ19es",
+    "websiteUrl": "https://hourfast.tech",
+    "repositoryUrl": "https://github.com/timix648/hourfast",
+    "logo": "/logos/20.webp",
+    "logoSource": "https://raw.githubusercontent.com/timix648/hourfast/f0c93db6f138a56edaf165b2cfa5fecf65242b64/web/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/jkcZMqQ19es",
+      "id": "jkcZMqQ19es"
+    },
+    "links": []
+  },
+  {
+    "id": "kirimreceipt",
+    "name": "KirimReceipt",
+    "description": "Share a Fiber receipt that buyers and sellers can verify independently.",
+    "category": "Business Finance and Payroll",
+    "demoUrl": "https://youtu.be/WzOYu7WdEeA",
+    "websiteUrl": "https://fiber-node-1-b63st.sprites.app/",
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/WzOYu7WdEeA",
+      "id": "WzOYu7WdEeA"
+    },
+    "links": []
+  },
+  {
+    "id": "netclear",
+    "name": "NetClear",
+    "description": "Find the smallest payments needed to settle circular debts between businesses.",
+    "category": "Business Finance and Payroll",
+    "demoUrl": "https://youtu.be/NkRtOl-792E",
+    "websiteUrl": "https://netclear.vercel.app",
+    "repositoryUrl": "https://github.com/GreatSage-dev/netclear",
+    "logo": "/logos/22.webp",
+    "logoSource": "https://raw.githubusercontent.com/GreatSage-dev/netclear/a107265e719ba7e98da8621fa3be177421442680/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/NkRtOl-792E",
+      "id": "NkRtOl-792E"
+    },
+    "links": []
+  },
+  {
+    "id": "oru",
+    "name": "Oru",
+    "description": "Pay remote workers as soon as a labelling or transcription task is approved.",
+    "category": "Business Finance and Payroll",
+    "demoUrl": "https://drive.google.com/file/d/1SP1q10u-MYwSOq65IpeRsrFumS8-XIHr/view",
+    "websiteUrl": "https://oru-fiber.vercel.app",
+    "repositoryUrl": "https://github.com/Obiajulu-gif/oru",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1SP1q10u-MYwSOq65IpeRsrFumS8-XIHr/view",
+      "id": "1SP1q10u-MYwSOq65IpeRsrFumS8-XIHr"
+    },
+    "links": []
+  },
+  {
+    "id": "paidonce",
+    "name": "PaidOnce",
+    "description": "Match Fiber payments to invoices and resolve unfulfilled orders.",
+    "category": "Business Finance and Payroll",
+    "demoUrl": "https://paidonce-fiber.netlify.app/assets/checkout.mp4",
+    "websiteUrl": "https://paidonce-fiber.netlify.app/",
+    "repositoryUrl": "https://github.com/CreativesOnchain/PaidOnce",
+    "logo": "/logos/24.webp",
+    "logoSource": "https://raw.githubusercontent.com/CreativesOnchain/PaidOnce/6d3139d9f16f62dbc6f47a5a9af00ee1d4e6d604/web/assets/mark.svg",
+    "watch": {
+      "kind": "file",
+      "platform": "Project",
+      "url": "https://paidonce-fiber.netlify.app/assets/checkout.mp4"
+    },
+    "links": []
+  },
+  {
+    "id": "pocket",
+    "name": "Pocket",
+    "description": "Manage team spending with individual allowances and payment channels.",
+    "category": "Business Finance and Payroll",
+    "demoUrl": "https://youtu.be/paL11hESNlc",
+    "websiteUrl": "https://pocket-fiber.vercel.app",
+    "repositoryUrl": "https://github.com/imprint-hash/pocket",
+    "logo": "/logos/25.webp",
+    "logoSource": "https://pocket-fiber.vercel.app",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/paL11hESNlc",
+      "id": "paL11hESNlc"
+    },
+    "links": []
+  },
+  {
+    "id": "raba",
+    "name": "Raba",
+    "description": "Schedule recurring payouts for a group and set how much each person gets.",
+    "category": "Business Finance and Payroll",
+    "demoUrl": "https://youtu.be/WUTx-2KbvWQ",
+    "websiteUrl": "https://raba-payday.vercel.app",
+    "repositoryUrl": "https://github.com/iamsuperfly/Raba",
+    "logo": "/logos/26.webp",
+    "logoSource": "https://raw.githubusercontent.com/iamsuperfly/Raba/94246210e22c424ab048d582e749027817bd2738/web/public/raba-logo.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/WUTx-2KbvWQ",
+      "id": "WUTx-2KbvWQ"
+    },
+    "links": []
+  },
+  {
+    "id": "styca",
+    "name": "Styca",
+    "description": "Hourly workers receive their wages as they complete each hour.",
+    "category": "Business Finance and Payroll",
+    "demoUrl": "https://youtu.be/Hb_mePNvPSM",
+    "websiteUrl": "https://styca-production.up.railway.app/",
+    "repositoryUrl": "https://github.com/levithefirst/styca",
+    "logo": "/logos/27.webp",
+    "logoSource": "https://raw.githubusercontent.com/levithefirst/styca/a971decb1aa299524b0c1e5c8651139cfee82019/web/public/icon-192.png",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/Hb_mePNvPSM",
+      "id": "Hb_mePNvPSM"
+    },
+    "links": []
+  },
+  {
+    "id": "tally",
+    "name": "Tally",
+    "description": "Pay GitHub contributors when a merged pull request meets preset conditions.",
+    "category": "Business Finance and Payroll",
+    "demoUrl": "https://drive.google.com/file/d/1sRE2GpWMI-_nHNCpkr5oePT6GG5ySEr2/view",
+    "websiteUrl": "https://tally-iota-ebon.vercel.app",
+    "repositoryUrl": "https://github.com/Precido2/TALLY",
+    "logo": "/logos/28.webp",
+    "logoSource": "https://raw.githubusercontent.com/Precido2/TALLY/5c9e16bc6162e7577ea99eba17a42f72750a4e46/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1sRE2GpWMI-_nHNCpkr5oePT6GG5ySEr2/view",
+      "id": "1sRE2GpWMI-_nHNCpkr5oePT6GG5ySEr2"
+    },
+    "links": []
+  },
+  {
+    "id": "tillshare",
+    "name": "Tillshare",
+    "description": "Split each consignment sale between the retailer and the independent brand.",
+    "category": "Business Finance and Payroll",
+    "demoUrl": "https://youtu.be/2GQ6x3NLnXY",
+    "websiteUrl": "https://tillshare-two.vercel.app",
+    "repositoryUrl": "https://github.com/Femtech-web/tillshare",
+    "logo": "/logos/29.webp",
+    "logoSource": "https://raw.githubusercontent.com/Femtech-web/tillshare/cfbe17de3d48a0f6df4263888e7065e5be60238c/docs/media/logo.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/2GQ6x3NLnXY",
+      "id": "2GQ6x3NLnXY"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/DefiPreacherr/status/2134253755235250388"
+      },
+      {
+        "label": "Test the pilot",
+        "url": "https://tillshare-two.vercel.app/pilot"
+      },
+      {
+        "label": "Payment evidence",
+        "url": "https://tillshare-two.vercel.app/proof"
+      }
+    ],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "droplink",
+    "name": "DropLink",
+    "description": "Distribute giveaways and community rewards through a shareable link.",
+    "category": "Community and Fundraising",
+    "demoUrl": "https://github.com/ndiuel/droplink/raw/main/docs/demo/droplink-demo.mp4",
+    "websiteUrl": "https://droplink-web.onrender.com",
+    "repositoryUrl": "https://github.com/ndiuel/droplink",
+    "logo": "/logos/30.webp",
+    "logoSource": "https://droplink-web.onrender.com",
+    "watch": {
+      "kind": "file",
+      "platform": "GitHub",
+      "url": "https://github.com/ndiuel/droplink/raw/main/docs/demo/droplink-demo.mp4"
+    },
+    "links": []
+  },
+  {
+    "id": "handover-sealed-circles",
+    "name": "Handover (Sealed Circles)",
+    "description": "Use conditional payments to keep group gift and creative exchanges on track.",
+    "category": "Community and Fundraising",
+    "demoUrl": "https://youtu.be/8RIV-246li8",
+    "websiteUrl": "https://handover-circles.vercel.app",
+    "repositoryUrl": "https://github.com/AduAkorful/handover",
+    "logo": "/logos/31.webp",
+    "logoSource": "https://raw.githubusercontent.com/AduAkorful/handover/46bb5c4a9f74e54558c6331c1280480db23a462c/apps/web/logo.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/8RIV-246li8",
+      "id": "8RIV-246li8"
+    },
+    "links": [],
+    "logoStyle": "onLight"
+  },
+  {
+    "id": "keepwood",
+    "name": "Keepwood",
+    "description": "Fund forest conservation when satellite data confirms the promised results.",
+    "category": "Community and Fundraising",
+    "demoUrl": "https://www.youtube.com/watch?v=MzAuHDSk7jc",
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/loctrantv/keepwood",
+    "logo": "/logos/32.webp",
+    "logoSource": "https://raw.githubusercontent.com/loctrantv/keepwood/a6c8e0faed79bb2fccd0f716bfcc15f13d92deb9/frontend/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=MzAuHDSk7jc",
+      "id": "MzAuHDSk7jc"
+    },
+    "links": []
+  },
+  {
+    "id": "modpool",
+    "name": "Modpool",
+    "description": "Crowdfund game mods with pledges that settle once the funding goal is met.",
+    "category": "Community and Fundraising",
+    "demoUrl": "https://youtu.be/BXEwh7cB5d8",
+    "websiteUrl": "https://modpool.vercel.app",
+    "repositoryUrl": "https://github.com/bardhojorgo22-beep/modpool",
+    "logo": "/logos/33.webp",
+    "logoSource": "https://raw.githubusercontent.com/bardhojorgo22-beep/modpool/bdd8ed84c4da75462de3084ed11c3bda076fa3af/src/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/BXEwh7cB5d8",
+      "id": "BXEwh7cB5d8"
+    },
+    "links": []
+  },
+  {
+    "id": "packet",
+    "name": "Packet",
+    "description": "Share lucky money in a group chat with a single Fiber payment link.",
+    "category": "Community and Fundraising",
+    "demoUrl": "https://youtu.be/NTWKsi-8YNI",
+    "websiteUrl": "https://packetfi.indiasouthcentral.cloudapp.azure.com",
+    "repositoryUrl": "https://github.com/SohamJuneja/packet",
+    "logo": "/logos/34.webp",
+    "logoSource": "https://packetfi.indiasouthcentral.cloudapp.azure.com/",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/NTWKsi-8YNI",
+      "id": "NTWKsi-8YNI"
+    },
+    "links": [
+      {
+        "label": "Nervos Talk discussion",
+        "url": "https://talk.nervos.org/t/try-packet-lucky-money-for-group-chats-on-fiber-testnet/11507"
+      },
+      {
+        "label": "Telegram app",
+        "url": "https://t.me/FiberPacketBot/open"
+      },
+      {
+        "label": "How it works",
+        "url": "https://packetfi.indiasouthcentral.cloudapp.azure.com/how"
+      }
+    ],
+    "logoStyle": "onLight"
+  },
+  {
+    "id": "fiber-sandbox",
+    "name": "Fiber Sandbox",
+    "description": "Launch a ready-to-use cloud workspace and pay for the compute you use.",
+    "category": "Compute and Developer Services",
+    "demoUrl": null,
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": null,
+    "links": [],
+    "note": "No demo link in the roundup."
+  },
+  {
+    "id": "framemesh",
+    "name": "FrameMesh",
+    "description": "Artists and studios pay for Blender renders one frame at a time.",
+    "category": "Compute and Developer Services",
+    "demoUrl": "https://youtu.be/r7aiyROjI2M",
+    "websiteUrl": "https://framemesh.nightloom-dev.com",
+    "repositoryUrl": "https://github.com/nightloom-dev/framemesh",
+    "logo": "/logos/36.webp",
+    "logoSource": "https://raw.githubusercontent.com/nightloom-dev/framemesh/e61c13b75015f0d2c578d346cf3280432da6cdfd/apps/web/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/r7aiyROjI2M",
+      "id": "r7aiyROjI2M"
+    },
+    "links": []
+  },
+  {
+    "id": "meterkey",
+    "name": "MeterKey",
+    "description": "Top up with Fiber and spend your prepaid balance as you make API calls.",
+    "category": "Compute and Developer Services",
+    "demoUrl": "https://pandichang.github.io/meterkey-fiber/demo-meterkey-58s.mp4",
+    "websiteUrl": "https://pandichang.github.io/meterkey-fiber/",
+    "repositoryUrl": "https://github.com/PandiChang/meterkey-fiber",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "file",
+      "platform": "Project",
+      "url": "https://pandichang.github.io/meterkey-fiber/demo-meterkey-58s.mp4"
+    },
+    "links": []
+  },
+  {
+    "id": "per-frame",
+    "name": "Per Frame",
+    "description": "Rent idle computing power for Blender and pay only for delivered frames.",
+    "category": "Compute and Developer Services",
+    "demoUrl": "https://youtu.be/58pm9VA6ghA",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/58pm9VA6ghA",
+      "id": "58pm9VA6ghA"
+    },
+    "links": []
+  },
+  {
+    "id": "akeenahflow",
+    "name": "Akeenahflow",
+    "description": "Explore ways for businesses to pay international suppliers at lower cost.",
+    "category": "Cross-border Payments",
+    "demoUrl": "https://fiber-application-production.up.railway.app/?utm_source=chatgpt.com",
+    "websiteUrl": "https://fiber-application-production.up.railway.app/",
+    "repositoryUrl": null,
+    "logo": "/logos/39.webp",
+    "logoSource": "https://fiber-application-production.up.railway.app/",
+    "watch": null,
+    "links": [],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "companion",
+    "name": "Companion",
+    "description": "Families can send students abroad a recurring allowance with spending rules.",
+    "category": "Cross-border Payments",
+    "demoUrl": "https://youtu.be/VHgcEIuVDP0",
+    "websiteUrl": "https://companion-beta-rose.vercel.app",
+    "repositoryUrl": "https://github.com/Narayanan-D-05/companion",
+    "logo": "/logos/40.webp",
+    "logoSource": "https://raw.githubusercontent.com/Narayanan-D-05/companion/533db9ada1ea4786bbe6b4b066f129fdf84a490f/public/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/VHgcEIuVDP0",
+      "id": "VHgcEIuVDP0"
+    },
+    "links": []
+  },
+  {
+    "id": "fiberpay-freelancer-remittances",
+    "name": "FiberPay (Freelancer Remittances)",
+    "description": "Pay international freelancers over Fiber or Bitcoin Lightning.",
+    "category": "Cross-border Payments",
+    "demoUrl": "https://canva.link/lnuv5s0b9nwv96f?utm_source=chatgpt.com",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "external",
+      "platform": "Canva",
+      "url": "https://canva.link/lnuv5s0b9nwv96f"
+    },
+    "links": []
+  },
+  {
+    "id": "hanpun",
+    "name": "Hanpun",
+    "description": "Families abroad can pay Korean tuition with funds held for university confirmation.",
+    "category": "Cross-border Payments",
+    "demoUrl": "https://mg-mg-mg.github.io/hanpun/docs/video/hanpun-demo.mp4",
+    "websiteUrl": "https://mg-mg-mg.github.io/hanpun/",
+    "repositoryUrl": "https://github.com/mg-mg-mg/hanpun",
+    "logo": "/logos/42.webp",
+    "logoSource": "https://mg-mg-mg.github.io/hanpun/",
+    "watch": {
+      "kind": "file",
+      "platform": "Project",
+      "url": "https://mg-mg-mg.github.io/hanpun/docs/video/hanpun-demo.mp4"
+    },
+    "links": []
+  },
+  {
+    "id": "kirim",
+    "name": "Kirim",
+    "description": "Send small, frequent transfers from Hong Kong to family in Indonesia.",
+    "category": "Cross-border Payments",
+    "demoUrl": "https://kirim.swiftbotlab.workers.dev/film/?utm_source=chatgpt.com",
+    "websiteUrl": "https://kirim.swiftbotlab.workers.dev/",
+    "repositoryUrl": null,
+    "logo": "/logos/43.webp",
+    "logoSource": "https://kirim.swiftbotlab.workers.dev/shared/icon.svg",
+    "watch": {
+      "kind": "external",
+      "platform": "Project",
+      "url": "https://kirim.swiftbotlab.workers.dev/film/"
+    },
+    "links": [
+      {
+        "label": "Indonesian video",
+        "url": "https://kirim.swiftbotlab.workers.dev/film/kirim-demo-id.mp4"
+      },
+      {
+        "label": "Phone walkthrough",
+        "url": "https://kirim.swiftbotlab.workers.dev/film/kirim-physical-phone-1215.mp4"
+      }
+    ]
+  },
+  {
+    "id": "kirimlah",
+    "name": "KirimLah",
+    "description": "Migrant workers in Malaysia can see fees and the amount their family gets.",
+    "category": "Cross-border Payments",
+    "demoUrl": "https://youtube.com/shorts/v9zcH91hi4c",
+    "websiteUrl": "https://kirimlah-app.vercel.app",
+    "repositoryUrl": "https://github.com/Apihpih96/kirimlah-app",
+    "logo": "/logos/44.webp",
+    "logoSource": "https://kirimlah-app.vercel.app/welcome",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtube.com/shorts/v9zcH91hi4c",
+      "id": "v9zcH91hi4c"
+    },
+    "links": []
+  },
+  {
+    "id": "kirimpuls",
+    "name": "KirimPuls",
+    "description": "Explore lower-cost transfers home for migrant workers using Fiber.",
+    "category": "Cross-border Payments",
+    "demoUrl": "https://drive.google.com/file/d/1jXCuib0wOKgQUvlYXQFIW-_tu2ZMnzYk/view",
+    "websiteUrl": "https://kirimpuls-fiber.vercel.app/",
+    "repositoryUrl": "https://github.com/Ipan8/kirimpuls-fiber",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1jXCuib0wOKgQUvlYXQFIW-_tu2ZMnzYk/view",
+      "id": "1jXCuib0wOKgQUvlYXQFIW-_tu2ZMnzYk"
+    },
+    "links": []
+  },
+  {
+    "id": "landed",
+    "name": "Landed",
+    "description": "Workers abroad can see what their family needs and track payments home.",
+    "category": "Cross-border Payments",
+    "demoUrl": "https://youtu.be/rzCokLEp5wM",
+    "websiteUrl": "https://landed-fiber.vercel.app",
+    "repositoryUrl": "https://github.com/LSUDOKO/landed-fiber",
+    "logo": "/logos/46.webp",
+    "logoSource": "https://raw.githubusercontent.com/LSUDOKO/landed-fiber/f4d96b49e50ba30b1c0b27bb543bc71d5aa25c7c/app/icon.png",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/rzCokLEp5wM",
+      "id": "rzCokLEp5wM"
+    },
+    "links": [
+      {
+        "label": "Review guide",
+        "url": "https://github.com/LSUDOKO/landed-fiber/blob/main/JUDGES.md"
+      }
+    ]
+  },
+  {
+    "id": "nyebrang",
+    "name": "Nyebrang",
+    "description": "Indonesian merchants can collect overseas payments by QR code or link.",
+    "category": "Cross-border Payments",
+    "demoUrl": "https://bayusd.github.io/nyebrang/video.html?utm_source=chatgpt.com",
+    "websiteUrl": "https://bayusd.github.io/nyebrang/",
+    "repositoryUrl": "https://github.com/bayusd/nyebrang",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "external",
+      "platform": "Project",
+      "url": "https://bayusd.github.io/nyebrang/video.html"
+    },
+    "links": []
+  },
+  {
+    "id": "owed",
+    "name": "Owed",
+    "description": "Freelancers can invoice overseas clients for deposits, milestones or full fees.",
+    "category": "Cross-border Payments",
+    "demoUrl": "https://drive.google.com/file/d/1WCn000_-tU4oF2TU7QlEGajyOolupU9A/view",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1WCn000_-tU4oF2TU7QlEGajyOolupU9A/view",
+      "id": "1WCn000_-tU4oF2TU7QlEGajyOolupU9A"
+    },
+    "links": []
+  },
+  {
+    "id": "salda",
+    "name": "Salda",
+    "description": "Send money to family from Europe to Nigeria or Malaysia to Indonesia.",
+    "category": "Cross-border Payments",
+    "demoUrl": "https://www.youtube.com/watch?v=dBUXfV2xMis",
+    "websiteUrl": "https://salda.mrnetwork.tech",
+    "repositoryUrl": "https://github.com/mrnetwork0001/Salda",
+    "logo": "/logos/49.webp",
+    "logoSource": "https://raw.githubusercontent.com/mrnetwork0001/Salda/42e7b73e150eedf81acc366cccb0ed856a17364a/src/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=dBUXfV2xMis",
+      "id": "dBUXfV2xMis"
+    },
+    "links": [
+      {
+        "label": "Project on X",
+        "url": "https://x.com/SaldaPay"
+      },
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/SaldaPay/status/2134979443995086903"
+      }
+    ]
+  },
+  {
+    "id": "silkrail",
+    "name": "SilkRail",
+    "description": "Manage trade payments and working capital for African buyers importing from China.",
+    "category": "Cross-border Payments",
+    "demoUrl": "https://github.com/cap-blurr/silkrail-ckb-fiber/tree/main/media/demos?utm_source=chatgpt.com",
+    "websiteUrl": "https://silkrail.duckdns.org",
+    "repositoryUrl": "https://github.com/cap-blurr/silkrail-ckb-fiber",
+    "logo": "/logos/50.webp",
+    "logoSource": "https://raw.githubusercontent.com/cap-blurr/silkrail-ckb-fiber/c57bc001261950089a04256656507a667444744f/apps/web/public/icon.svg",
+    "watch": {
+      "kind": "external",
+      "platform": "GitHub",
+      "url": "https://github.com/cap-blurr/silkrail-ckb-fiber/blob/main/media/demos/silkrail-demo.mp4"
+    },
+    "links": [
+      {
+        "label": "Demo files",
+        "url": "https://github.com/cap-blurr/silkrail-ckb-fiber/tree/main/media/demos"
+      }
+    ]
+  },
+  {
+    "id": "askvault",
+    "name": "AskVault",
+    "description": "Ask an expert a paid question and tie the payment to their response.",
+    "category": "Education and Expert Services",
+    "demoUrl": "https://raw.githubusercontent.com/ZhangHaozhi001/askvault-fiber/main/askvault-demo-v5-live.mp4",
+    "websiteUrl": "https://zhanghaozhi001.github.io/askvault-fiber/",
+    "repositoryUrl": "https://github.com/ZhangHaozhi001/askvault-fiber",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "file",
+      "platform": "GitHub",
+      "url": "https://raw.githubusercontent.com/ZhangHaozhi001/askvault-fiber/main/askvault-demo-v5-live.mp4"
+    },
+    "links": []
+  },
+  {
+    "id": "clocked",
+    "name": "Clocked",
+    "description": "Pay developers, tutors and consultants in ten-second increments.",
+    "category": "Education and Expert Services",
+    "demoUrl": "https://youtu.be/8GvklZpgl1U",
+    "websiteUrl": "https://clocked-beige.vercel.app",
+    "repositoryUrl": "https://github.com/Olalolo22/Clocked",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/8GvklZpgl1U",
+      "id": "8GvklZpgl1U"
+    },
+    "links": []
+  },
+  {
+    "id": "dakika",
+    "name": "Dakika",
+    "description": "Learn online with independent tutors in Kenya and pay by the minute.",
+    "category": "Education and Expert Services",
+    "demoUrl": "https://youtu.be/939QgSY21tk",
+    "websiteUrl": "https://dakika.codewitheugene.top/",
+    "repositoryUrl": "https://github.com/CodeWithEugene/Show-Me-the-Use-Case-Fiber-Network-Product-Hackathon",
+    "logo": "/logos/53.webp",
+    "logoSource": "https://raw.githubusercontent.com/CodeWithEugene/Show-Me-the-Use-Case-Fiber-Network-Product-Hackathon/5c08a3c088d2b88aaf10fe8d842518df488771ad/client/app/icon.png",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/939QgSY21tk",
+      "id": "939QgSY21tk"
+    },
+    "links": [
+      {
+        "label": "Live tutoring demo",
+        "url": "https://dakika.codewitheugene.top/demo/live"
+      }
+    ]
+  },
+  {
+    "id": "fiberminute",
+    "name": "FiberMinute",
+    "description": "Book short tutoring sessions and pay for each minute of help.",
+    "category": "Education and Expert Services",
+    "demoUrl": "https://cdn.jsdelivr.net/gh/rjrajput-web3/fiber-minute@master/demo-video.mp4",
+    "websiteUrl": "https://fiber-minute.vercel.app/",
+    "repositoryUrl": "https://github.com/rjrajput-web3/fiber-minute",
+    "logo": "/logos/54.webp",
+    "logoSource": "https://raw.githubusercontent.com/rjrajput-web3/fiber-minute/a8944b5034bc27fd024eb398503805b7c9054bb1/favicon.svg",
+    "watch": {
+      "kind": "file",
+      "platform": "jsDelivr",
+      "url": "https://cdn.jsdelivr.net/gh/rjrajput-web3/fiber-minute@master/demo-video.mp4"
+    },
+    "links": [
+      {
+        "label": "Builder on X",
+        "url": "https://x.com/Cryptoworld_01"
+      }
+    ]
+  },
+  {
+    "id": "lessonfare",
+    "name": "LessonFare",
+    "description": "Pay for live video lessons in small increments, with billing paused during breaks.",
+    "category": "Education and Expert Services",
+    "demoUrl": "https://youtu.be/n4iB-uC3Wck?utm_source=chatgpt.com",
+    "websiteUrl": "https://lessonfare.geiser.cloud/",
+    "repositoryUrl": "https://github.com/GeiserX/lessonfare",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/n4iB-uC3Wck",
+      "id": "n4iB-uC3Wck"
+    },
+    "links": []
+  },
+  {
+    "id": "lessonlatch",
+    "name": "LessonLatch",
+    "description": "Unlock new learning material as you progress and pay for each stage.",
+    "category": "Education and Expert Services",
+    "demoUrl": "https://drive.google.com/file/d/15frLn5cMwSjV0ilNJckYzRKkgNQgQ7Wx/view",
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/Giftedman1/lessonlatch",
+    "logo": "/logos/56.webp",
+    "logoSource": "https://raw.githubusercontent.com/Giftedman1/lessonlatch/c22d65f48b87fdb7583553ad438315d45bf90c59/apps/web/public/ledger/logo-mark.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/15frLn5cMwSjV0ilNJckYzRKkgNQgQ7Wx/view",
+      "id": "15frLn5cMwSjV0ilNJckYzRKkgNQgQ7Wx"
+    },
+    "links": [],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "minutemeet",
+    "name": "MinuteMeet",
+    "description": "Set a spending limit for video tutoring and pay by the minute.",
+    "category": "Education and Expert Services",
+    "demoUrl": "https://youtu.be/eSTVmc7l4pk",
+    "websiteUrl": "https://nsatoshie-afk.github.io/minutemeet/",
+    "repositoryUrl": "https://github.com/nsatoshie-afk/minutemeet",
+    "logo": "/logos/57.webp",
+    "logoSource": "https://raw.githubusercontent.com/nsatoshie-afk/minutemeet/b1c15ceb990b34be884372379f5c8d1c5adc5702/frontend/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/eSTVmc7l4pk",
+      "id": "eSTVmc7l4pk"
+    },
+    "links": []
+  },
+  {
+    "id": "minutesettle",
+    "name": "MinuteSettle",
+    "description": "Track time and settle fees for consultations, tutoring and professional services.",
+    "category": "Education and Expert Services",
+    "demoUrl": null,
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": null,
+    "links": [],
+    "note": "No demo link in the roundup."
+  },
+  {
+    "id": "pulsedesk",
+    "name": "PulseDesk",
+    "description": "Book short tutoring sessions with incremental billing and flexible cancellations.",
+    "category": "Education and Expert Services",
+    "demoUrl": "https://youtu.be/n0B5GnFjqkc",
+    "websiteUrl": "https://pulsedesk.quiet-ledger-27a12e8884b5.workers.dev/?expert=dina-ielts-english",
+    "repositoryUrl": "https://github.com/janitestkr-collab/pulsedesk",
+    "logo": "/logos/59.webp",
+    "logoSource": "https://raw.githubusercontent.com/janitestkr-collab/pulsedesk/e76343f64de3a3b6dc4a4c4551a8b6778827e820/apps/web/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/n0B5GnFjqkc",
+      "id": "n0B5GnFjqkc"
+    },
+    "links": []
+  },
+  {
+    "id": "pulsedesk-quiet-ledger",
+    "name": "PulseDesk (Quiet Ledger)",
+    "description": "Pay tutors, mentors and advisers directly in 30-second intervals over Fiber.",
+    "category": "Education and Expert Services",
+    "demoUrl": "https://youtu.be/_CvFdjhtriA",
+    "websiteUrl": "https://pulsedesk.quiet-ledger-27a12e8884b5.workers.dev",
+    "repositoryUrl": "https://github.com/janitestkr-collab/pulsedesk",
+    "logo": "/logos/60.webp",
+    "logoSource": "https://raw.githubusercontent.com/janitestkr-collab/pulsedesk/e76343f64de3a3b6dc4a4c4551a8b6778827e820/apps/web/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/_CvFdjhtriA",
+      "id": "_CvFdjhtriA"
+    },
+    "links": []
+  },
+  {
+    "id": "sesh",
+    "name": "Sesh",
+    "description": "Share a video call link and get paid for your time as a coach or tutor.",
+    "category": "Education and Expert Services",
+    "demoUrl": "https://youtu.be/Eap_2o5U2I8",
+    "websiteUrl": "https://sesh.76-13-195-203.sslip.io",
+    "repositoryUrl": "https://github.com/cyberhooman/sesh",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/Eap_2o5U2I8",
+      "id": "Eap_2o5U2I8"
+    },
+    "links": []
+  },
+  {
+    "id": "synelavo",
+    "name": "Synelavo",
+    "description": "Consult specialists worldwide by video, share your screen and pay as you go.",
+    "category": "Education and Expert Services",
+    "demoUrl": "https://drive.google.com/drive/folders/19O9uawG__a2WE1diRS9USbl7Dgo0Wxi1?utm_source=chatgpt.com",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "folder",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/drive/folders/19O9uawG__a2WE1diRS9USbl7Dgo0Wxi1"
+    },
+    "links": [
+      {
+        "label": "Builder’s notes",
+        "url": "https://github.com/Ajayfrizzy/CKB-Testnet-RPC-403-Guide"
+      }
+    ],
+    "note": "Drive folder. No single public video could be confirmed."
+  },
+  {
+    "id": "talkmeter",
+    "name": "TalkMeter",
+    "description": "Students pay independent video tutors by the second.",
+    "category": "Education and Expert Services",
+    "demoUrl": "https://youtu.be/t-pi4ilVb2s",
+    "websiteUrl": "https://talkmeter.onrender.com",
+    "repositoryUrl": "https://github.com/Alafedoyinsola/talkmeter",
+    "logo": "/logos/63.webp",
+    "logoSource": "https://talkmeter.onrender.com",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/t-pi4ilVb2s",
+      "id": "t-pi4ilVb2s"
+    },
+    "links": []
+  },
+  {
+    "id": "tick",
+    "name": "Tick",
+    "description": "Bill video calls with tutors and experts for the time actually spent together.",
+    "category": "Education and Expert Services",
+    "demoUrl": "https://youtu.be/7AYYMX0WOTU?utm_source=chatgpt.com",
+    "websiteUrl": "https://tick-demo.onrender.com",
+    "repositoryUrl": "https://github.com/skymiller1509-blip/tick-demo",
+    "logo": "/logos/64.webp",
+    "logoSource": "https://tick-demo.onrender.com",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/7AYYMX0WOTU",
+      "id": "7AYYMX0WOTU"
+    },
+    "links": []
+  },
+  {
+    "id": "twillby",
+    "name": "Twillby",
+    "description": "Software companies fund specialist support for their customers.",
+    "category": "Education and Expert Services",
+    "demoUrl": "https://youtu.be/V1PVtGU0jU4",
+    "websiteUrl": "https://twillby.getmatterkeep.com/",
+    "repositoryUrl": "https://github.com/Ticoworld/Twillby",
+    "logo": "/logos/65.webp",
+    "logoSource": "https://raw.githubusercontent.com/Ticoworld/Twillby/87d78969925667faa81d796546db177aa37aad39/apps/twillby/public/icons/twillby.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/V1PVtGU0jU4",
+      "id": "V1PVtGU0jU4"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/_ticoworld/status/2134250549998743733"
+      },
+      {
+        "label": "Payment evidence",
+        "url": "https://twillby.getmatterkeep.com/?evidence"
+      }
+    ]
+  },
+  {
+    "id": "arrha",
+    "name": "Arrha",
+    "description": "Release payments when an invoice meets the terms both parties agreed to.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://vimeo.com/1256619991?fl=pl&fe=sh",
+    "websiteUrl": "https://arrha.vercel.app/",
+    "repositoryUrl": "https://github.com/etvjay/arrha",
+    "logo": "/logos/66.webp",
+    "logoSource": "https://arrha.vercel.app/",
+    "watch": {
+      "kind": "embed",
+      "platform": "Vimeo",
+      "url": "https://vimeo.com/1256619991?fl=pl&fe=sh",
+      "id": "1256619991"
+    },
+    "links": [],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "arrivepay",
+    "name": "ArrivePay",
+    "description": "Suppliers can verify that a buyer has set aside payment before shipping.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://www.youtube.com/watch?v=8gwG_YVLB_M",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=8gwG_YVLB_M",
+      "id": "8gwG_YVLB_M"
+    },
+    "links": []
+  },
+  {
+    "id": "bondstream",
+    "name": "BondStream",
+    "description": "Settle small international freelance jobs against proof of digital delivery.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/Osk8HakxRvg",
+    "websiteUrl": "https://bondstream-fiber.netlify.app",
+    "repositoryUrl": "https://github.com/AZERINVEST/bondstream-fiber",
+    "logo": "/logos/68.webp",
+    "logoSource": "https://bondstream-fiber.netlify.app",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/Osk8HakxRvg",
+      "id": "Osk8HakxRvg"
+    },
+    "links": [
+      {
+        "label": "Payment evidence",
+        "url": "https://bondstream-fiber.netlify.app/proof"
+      }
+    ]
+  },
+  {
+    "id": "carly",
+    "name": "Carly",
+    "description": "Trade physical goods on Instagram and WhatsApp with protected payment links.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/5_vSMubCDo8",
+    "websiteUrl": "https://carly-five.vercel.app",
+    "repositoryUrl": "https://github.com/Non19614/carly",
+    "logo": "/logos/69.webp",
+    "logoSource": "https://carly-five.vercel.app/",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/5_vSMubCDo8",
+      "id": "5_vSMubCDo8"
+    },
+    "links": [],
+    "logoStyle": "onLight"
+  },
+  {
+    "id": "cliplock",
+    "name": "ClipLock",
+    "description": "Brands and creators exchange encrypted content for conditional payments.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/qBu0BYC7Jf8",
+    "websiteUrl": "https://cliplock.onrender.com",
+    "repositoryUrl": "https://github.com/Emmanuel-webDev/ClipLock",
+    "logo": "/logos/70.webp",
+    "logoSource": "https://raw.githubusercontent.com/Emmanuel-webDev/ClipLock/11c2e498197144a499c892c4fe813ef26c53936b/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/qBu0BYC7Jf8",
+      "id": "qBu0BYC7Jf8"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/Ceo_TheWebDev/status/2134255011299254367"
+      }
+    ]
+  },
+  {
+    "id": "dockcount",
+    "name": "DockCount",
+    "description": "Independent grocers pay produce suppliers only for the quantities they accept.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://dockcount.netlify.app/review/?utm_source=chatgpt.com",
+    "websiteUrl": "https://dockcount.netlify.app/",
+    "repositoryUrl": "https://github.com/Justdoingit1/DockCount",
+    "logo": "/logos/71.webp",
+    "logoSource": "https://raw.githubusercontent.com/Justdoingit1/DockCount/a94d4ec8aa42132a5ed91a75d3f24515304c9732/public/brand/favicon.svg",
+    "watch": {
+      "kind": "external",
+      "platform": "Project",
+      "url": "https://dockcount.netlify.app/review/"
+    },
+    "links": []
+  },
+  {
+    "id": "doorpay",
+    "name": "Doorpay",
+    "description": "Release payment to the merchant when a delivery is confirmed.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/pzP71PtnXZI",
+    "websiteUrl": "https://doorpay.managerx.xyz",
+    "repositoryUrl": "https://github.com/davieslennox0/doorpay",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/pzP71PtnXZI",
+      "id": "pzP71PtnXZI"
+    },
+    "links": []
+  },
+  {
+    "id": "handed",
+    "name": "Handed",
+    "description": "Freelancers send payment links that release funds when clients approve the work.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/-QW7L0oJYps",
+    "websiteUrl": "https://use-handed.vercel.app",
+    "repositoryUrl": "https://github.com/defiprince-bit/handed",
+    "logo": "/logos/73.webp",
+    "logoSource": "https://raw.githubusercontent.com/defiprince-bit/handed/c1939b002516e3f013abfd35d0f57615251c5aea/src/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/-QW7L0oJYps",
+      "id": "-QW7L0oJYps"
+    },
+    "links": []
+  },
+  {
+    "id": "handoff-in-person-rental",
+    "name": "Handoff (In-person Rental)",
+    "description": "Rent equipment in person with a payment hold and usage-based billing.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://drive.google.com/file/d/1B7UVmxnYJnpzMRc9l0bV6gDgKVqWfvh1/view",
+    "websiteUrl": "https://handoff-3.vercel.app",
+    "repositoryUrl": "https://github.com/useriousstuffs/handoff",
+    "logo": "/logos/74.webp",
+    "logoSource": "https://raw.githubusercontent.com/useriousstuffs/handoff/c92a0bb63bb021c642985b4738ee89a8f1161b54/handoff/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1B7UVmxnYJnpzMRc9l0bV6gDgKVqWfvh1/view",
+      "id": "1B7UVmxnYJnpzMRc9l0bV6gDgKVqWfvh1"
+    },
+    "links": []
+  },
+  {
+    "id": "handoff-nigerian-vendors",
+    "name": "Handoff (Nigerian Vendors)",
+    "description": "Nigerian sellers can verify cashless payments when an order arrives.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/gzckTBun6GU",
+    "websiteUrl": "https://handoff-production-014bf55c.up.railway.app",
+    "repositoryUrl": "https://github.com/lahdlahd/handoff",
+    "logo": "/logos/75.webp",
+    "logoSource": "https://handoff-production-014bf55c.up.railway.app/",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/gzckTBun6GU",
+      "id": "gzckTBun6GU"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/_joelad/status/2133631422308962577"
+      }
+    ],
+    "logoStyle": "onLight"
+  },
+  {
+    "id": "handover-cash-on-delivery",
+    "name": "Handover (Cash on Delivery)",
+    "description": "Share an order link on social media and settle the payment at delivery.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/fUObiH89MuM",
+    "websiteUrl": "https://handover-fiber.netlify.app",
+    "repositoryUrl": null,
+    "logo": "/logos/76.webp",
+    "logoSource": "https://handover-fiber.netlify.app/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/fUObiH89MuM",
+      "id": "fUObiH89MuM"
+    },
+    "links": [
+      {
+        "label": "Source code",
+        "url": "https://handover-fiber.netlify.app/source/"
+      }
+    ]
+  },
+  {
+    "id": "handover-trade-marketplace",
+    "name": "Handover (Trade Marketplace)",
+    "description": "Buyers and sellers who don’t know each other can trade with funds held in escrow.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/RurhJuK4dyc",
+    "websiteUrl": "https://handover.13-61-244-75.sslip.io/",
+    "repositoryUrl": "https://github.com/LORDS-001/handover",
+    "logo": "/logos/77.webp",
+    "logoSource": "https://raw.githubusercontent.com/LORDS-001/handover/cfccad6116c447e3d3efe3dc73e673d854b6e4b5/src/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/RurhJuK4dyc",
+      "id": "RurhJuK4dyc"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/danielade_001/status/2134693490978123798"
+      }
+    ]
+  },
+  {
+    "id": "holdly",
+    "name": "Holdly",
+    "description": "Use Fiber payment holds for freelance work across borders.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://www.loom.com/share/79f159139cc14c9c99e619ea990b384e",
+    "websiteUrl": "https://holdly.pages.dev",
+    "repositoryUrl": "https://github.com/zynorr/holdly",
+    "logo": "/logos/78.webp",
+    "logoSource": "https://holdly.pages.dev",
+    "watch": {
+      "kind": "embed",
+      "platform": "Loom",
+      "url": "https://www.loom.com/share/79f159139cc14c9c99e619ea990b384e",
+      "id": "79f159139cc14c9c99e619ea990b384e"
+    },
+    "links": []
+  },
+  {
+    "id": "holdsafe",
+    "name": "HoldSafe",
+    "description": "Indonesian online shops receive funds after buyers confirm delivery.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/BE3c2leF_Qw",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/BE3c2leF_Qw",
+      "id": "BE3c2leF_Qw"
+    },
+    "links": []
+  },
+  {
+    "id": "kagidrop",
+    "name": "KagiDrop",
+    "description": "Designers and studios share encrypted files with payment held in escrow.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/j9bpLmKGljk",
+    "websiteUrl": "https://kagidrop.duckdns.org/",
+    "repositoryUrl": "https://github.com/Louzoufie/Kagidrop",
+    "logo": "/logos/80.webp",
+    "logoSource": "https://raw.githubusercontent.com/Louzoufie/Kagidrop/5ef7fca1a5f624c348cbc1cb25ada4e839434903/apps/web/src/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/j9bpLmKGljk",
+      "id": "j9bpLmKGljk"
+    },
+    "links": []
+  },
+  {
+    "id": "latch",
+    "name": "Latch",
+    "description": "Link payment and access to encrypted files in a single exchange.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/fKJCXLFy9wg",
+    "websiteUrl": "https://latch-fiber.vercel.app",
+    "repositoryUrl": "https://github.com/emmyanzx/latch",
+    "logo": "/logos/81.webp",
+    "logoSource": "https://raw.githubusercontent.com/emmyanzx/latch/0bd2ea35c35238ffbd849d4f78bf8c40dab7b1de/src/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/fKJCXLFy9wg",
+      "id": "fKJCXLFy9wg"
+    },
+    "links": []
+  },
+  {
+    "id": "lateback",
+    "name": "LateBack",
+    "description": "Tie a merchant’s payout to the delivery time promised to the buyer.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/lulo77VFB9E",
+    "websiteUrl": "https://lateback.centralindia.cloudapp.azure.com",
+    "repositoryUrl": "https://github.com/Lakshmikanth-3/LateBack",
+    "logo": "/logos/82.webp",
+    "logoSource": "https://raw.githubusercontent.com/Lakshmikanth-3/LateBack/29befa7f75328fb916fc787e3c819e39a52f7000/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/lulo77VFB9E",
+      "id": "lulo77VFB9E"
+    },
+    "links": []
+  },
+  {
+    "id": "neto",
+    "name": "Neto",
+    "description": "Release a freight carrier’s payment when the recipient confirms delivery.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/wOx4pDDoxrI",
+    "websiteUrl": "https://neto-murex.vercel.app",
+    "repositoryUrl": "https://github.com/JUICEWRLD998/Neto",
+    "logo": "/logos/83.webp",
+    "logoSource": "https://raw.githubusercontent.com/JUICEWRLD998/Neto/68df1f85193cdfe84d5a2cc1f2ebadb662f09b2e/client/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/wOx4pDDoxrI",
+      "id": "wOx4pDDoxrI"
+    },
+    "links": [],
+    "logoStyle": "onLight"
+  },
+  {
+    "id": "ontime",
+    "name": "OnTime",
+    "description": "Tailors and laundries can guarantee deadlines for express orders.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/VEgHF3w0-d4",
+    "websiteUrl": "https://ontime-tickets.vercel.app/",
+    "repositoryUrl": "https://github.com/Dotman-Bei/ontime",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/VEgHF3w0-d4",
+      "id": "VEgHF3w0-d4"
+    },
+    "links": [
+      {
+        "label": "Interactive demo",
+        "url": "https://ontime-tickets.vercel.app/both"
+      }
+    ]
+  },
+  {
+    "id": "pa-mine",
+    "name": "Pa-Mine",
+    "description": "Turn product claims in a livestream chat into reservations backed by payment holds.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://replaycourt.github.io/pa-mine/media/pa-mine-demo.mp4",
+    "websiteUrl": "https://replaycourt.github.io/pa-mine/",
+    "repositoryUrl": "https://github.com/replaycourt/pa-mine",
+    "logo": "/logos/85.webp",
+    "logoSource": "https://raw.githubusercontent.com/replaycourt/pa-mine/d5f1e56c219cda9a115732b27bba1e3357975e54/web/favicon.svg",
+    "watch": {
+      "kind": "file",
+      "platform": "Project",
+      "url": "https://replaycourt.github.io/pa-mine/media/pa-mine-demo.mp4"
+    },
+    "links": []
+  },
+  {
+    "id": "pactlane",
+    "name": "Pactlane",
+    "description": "Sell digital work with reusable links and get paid at each project milestone.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/0ZTDh4Xu69I",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/0ZTDh4Xu69I",
+      "id": "0ZTDh4Xu69I"
+    },
+    "links": []
+  },
+  {
+    "id": "payduo",
+    "name": "PayDuo",
+    "description": "Hold a buyer’s payment until both sides meet the agreed conditions.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/JGxTrRuGtbA",
+    "websiteUrl": "https://payduo.vercel.app",
+    "repositoryUrl": "https://github.com/helenn-szn/payduo",
+    "logo": "/logos/87.webp",
+    "logoSource": "https://payduo.vercel.app",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/JGxTrRuGtbA",
+      "id": "JGxTrRuGtbA"
+    },
+    "links": [
+      {
+        "label": "Project on X",
+        "url": "https://x.com/payduoHq"
+      },
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/payduoHq/status/2133878491359653957"
+      }
+    ]
+  },
+  {
+    "id": "sealpay",
+    "name": "SealPay",
+    "description": "Keep a purchase payment on hold until the parcel reaches the buyer.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://drive.google.com/drive/folders/1T_NPOEiSKpoqaw6fWVf1oSPKqZJe84KU?utm_source=chatgpt.com",
+    "websiteUrl": "https://sealpay.pages.dev",
+    "repositoryUrl": "https://github.com/mikemoulder/sealpay",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1ryaXYI565aDoGDHYmyJrAsEtztWVIIui/view",
+      "id": "1ryaXYI565aDoGDHYmyJrAsEtztWVIIui"
+    },
+    "links": [
+      {
+        "label": "Demo folder",
+        "url": "https://drive.google.com/drive/folders/1T_NPOEiSKpoqaw6fWVf1oSPKqZJe84KU"
+      }
+    ]
+  },
+  {
+    "id": "serio",
+    "name": "Serio",
+    "description": "Secure payment before starting contract work for an overseas client.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/JEQZ2fAI_B4",
+    "websiteUrl": "https://serio.iamsolution.dev",
+    "repositoryUrl": "https://github.com/solutiono1/serio",
+    "logo": "/logos/89.webp",
+    "logoSource": "https://raw.githubusercontent.com/solutiono1/serio/3f3692ce54a60d664421b9acf63bbd05db98df0b/apps/web/src/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/JEQZ2fAI_B4",
+      "id": "JEQZ2fAI_B4"
+    },
+    "links": []
+  },
+  {
+    "id": "vouch-social-commerce",
+    "name": "Vouch (Social Commerce)",
+    "description": "Sell on social media and marketplaces with protected payment links.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://vouch-market-rho.vercel.app/vouch-market-demo.mp4",
+    "websiteUrl": "https://vouch-market-rho.vercel.app/",
+    "repositoryUrl": "https://github.com/ckay7000/vouch-market",
+    "logo": "/logos/90.webp",
+    "logoSource": "https://raw.githubusercontent.com/ckay7000/vouch-market/845845f6925593d75229d7c1f2127412b4088fe9/public/favicon.svg",
+    "watch": {
+      "kind": "file",
+      "platform": "Project",
+      "url": "https://vouch-market-rho.vercel.app/vouch-market-demo.mp4"
+    },
+    "links": []
+  },
+  {
+    "id": "vouch-telegram-marketplace",
+    "name": "Vouch (Telegram Marketplace)",
+    "description": "Trade with other Telegram users using escrow and delivery confirmation.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/Q6Sn0HcBVjs",
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/buidlLabs3/iVouch",
+    "logo": "/logos/91.webp",
+    "logoSource": "https://raw.githubusercontent.com/buidlLabs3/iVouch/c37733d140d244e8a37ff8aabb59553363269d96/frontend/logo.png",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/Q6Sn0HcBVjs",
+      "id": "Q6Sn0HcBVjs"
+    },
+    "links": []
+  },
+  {
+    "id": "vouch-tradespeople",
+    "name": "Vouch (Tradespeople)",
+    "description": "Tradespeople back their promised arrival time with a refundable deposit.",
+    "category": "Escrow and Secure Transactions",
+    "demoUrl": "https://youtu.be/pgirw5jQRiQ",
+    "websiteUrl": "https://vouch.ajkadri.dev",
+    "repositoryUrl": "https://github.com/AjKadri/vouch",
+    "logo": "/logos/92.webp",
+    "logoSource": "https://raw.githubusercontent.com/AjKadri/vouch/4a3c05eed3952b241df1ca0ab3e690898bcdce29/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/pgirw5jQRiQ",
+      "id": "pgirw5jQRiQ"
+    },
+    "links": []
+  },
+  {
+    "id": "doro",
+    "name": "Doro",
+    "description": "Use proof of payment as an event ticket that staff can verify offline.",
+    "category": "Events and Ticketing",
+    "demoUrl": "https://doro-fiber.vercel.app/film/doro-film.mp4",
+    "websiteUrl": "https://doro-fiber.vercel.app/",
+    "repositoryUrl": "https://github.com/nickthelegend/doro",
+    "logo": "/logos/93.webp",
+    "logoSource": "https://raw.githubusercontent.com/krishnacodes9/doro/5db42c7a95faaa081a9531c58d86dd1241ebd282/packages/web/public/icon.svg",
+    "watch": {
+      "kind": "file",
+      "platform": "Project",
+      "url": "https://doro-fiber.vercel.app/film/doro-film.mp4"
+    },
+    "links": []
+  },
+  {
+    "id": "fiber-doorlist",
+    "name": "Fiber Doorlist",
+    "description": "Manage paid bookings and guest lists for workshops and community events.",
+    "category": "Events and Ticketing",
+    "demoUrl": "https://www.youtube.com/watch?v=of-HfMR3eDQ",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=of-HfMR3eDQ",
+      "id": "of-HfMR3eDQ"
+    },
+    "links": []
+  },
+  {
+    "id": "hasp",
+    "name": "Hasp",
+    "description": "Reserve a workshop seat with a deposit that’s refunded when you attend.",
+    "category": "Events and Ticketing",
+    "demoUrl": "https://youtu.be/6YDOnkwzcDA",
+    "websiteUrl": "https://hasp.lol",
+    "repositoryUrl": "https://github.com/hicksonhaziel/Hasp",
+    "logo": "/logos/95.webp",
+    "logoSource": "https://raw.githubusercontent.com/hicksonhaziel/Hasp/81a4cb83216fbb9fb3b0d8e504ab3d306250209b/apps/web/src/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/6YDOnkwzcDA",
+      "id": "6YDOnkwzcDA"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/hicksonbuilds/status/2135083766062428658"
+      },
+      {
+        "label": "How it works",
+        "url": "https://www.hasp.lol/trust"
+      }
+    ],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "kofa",
+    "name": "Kofa",
+    "description": "Hold a ticket payment at booking and release it when the guest enters.",
+    "category": "Events and Ticketing",
+    "demoUrl": "https://youtu.be/U2NU6gGG_Q0",
+    "websiteUrl": "https://kofa-tickets.vercel.app",
+    "repositoryUrl": "https://github.com/Dami904/kofa",
+    "logo": "/logos/96.webp",
+    "logoSource": "https://raw.githubusercontent.com/Dami904/kofa/2cce6aa0c4d97b1df737278f76ca7dcf88d8b4c0/web/public/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/U2NU6gGG_Q0",
+      "id": "U2NU6gGG_Q0"
+    },
+    "links": [
+      {
+        "label": "Payment evidence",
+        "url": "https://kofa-tickets.vercel.app/proof"
+      }
+    ]
+  },
+  {
+    "id": "plotwist-live",
+    "name": "Plotwist Live",
+    "description": "Audiences can send small payments during live shows, pitches and events.",
+    "category": "Events and Ticketing",
+    "demoUrl": "https://youtu.be/Pn4e9qA_zUc",
+    "websiteUrl": "https://plotwist-fiber.tiiny.site/",
+    "repositoryUrl": "https://github.com/sneldao/plotwist/tree/fiber-paid-applause",
+    "logo": "/logos/97.webp",
+    "logoSource": "https://raw.githubusercontent.com/sneldao/plotwist/0b2b8bb49e913eb78d69be53cc900fa14ba762bf/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/Pn4e9qA_zUc",
+      "id": "Pn4e9qA_zUc"
+    },
+    "links": []
+  },
+  {
+    "id": "reune",
+    "name": "Reune",
+    "description": "Discover community events, sell tickets and verify guests at the door.",
+    "category": "Events and Ticketing",
+    "demoUrl": "https://youtu.be/HXK3h5t-eNE",
+    "websiteUrl": "https://reune-vert.vercel.app",
+    "repositoryUrl": "https://github.com/beebozy/REUNE",
+    "logo": "/logos/98.webp",
+    "logoSource": "https://reune-vert.vercel.app",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/HXK3h5t-eNE",
+      "id": "HXK3h5t-eNE"
+    },
+    "links": [
+      {
+        "label": "Nervos Talk discussion",
+        "url": "https://talk.nervos.org/t/introducing-reune-community-first-event-ticketing-powered-by-ckb-and-fiber-network/11584"
+      }
+    ],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "showup-event-rsvps",
+    "name": "SHOWUP (Event RSVPs)",
+    "description": "Reduce missed RSVPs with refundable deposits for community events.",
+    "category": "Events and Ticketing",
+    "demoUrl": "https://youtu.be/yK11Haouwts",
+    "websiteUrl": "https://useshowup.space",
+    "repositoryUrl": "https://github.com/Jennycruzy/showup",
+    "logo": "/logos/99.webp",
+    "logoSource": "https://raw.githubusercontent.com/Jennycruzy/showup/88552fef64b569db23cabe684fec15fdd7893d13/apps/web/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/yK11Haouwts",
+      "id": "yK11Haouwts"
+    },
+    "links": []
+  },
+  {
+    "id": "showup-workshop-deposits",
+    "name": "ShowUp (Workshop Deposits)",
+    "description": "Manage workshop bookings, check-ins and deposit refunds over Fiber.",
+    "category": "Events and Ticketing",
+    "demoUrl": "https://youtu.be/jkd3JKXdEl0",
+    "websiteUrl": "https://showup-fiber.pages.dev/",
+    "repositoryUrl": "https://github.com/mubudot/showup-fiber",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/jkd3JKXdEl0",
+      "id": "jkd3JKXdEl0"
+    },
+    "links": []
+  },
+  {
+    "id": "stubb",
+    "name": "Stubb",
+    "description": "Independent promoters can manage ticket sales, marketing and event finances.",
+    "category": "Events and Ticketing",
+    "demoUrl": "https://youtu.be/5ZDEhpFDBDI",
+    "websiteUrl": "https://stubb.quorumhq.xyz",
+    "repositoryUrl": "https://github.com/tomcode1000/Stubb",
+    "logo": "/logos/101.webp",
+    "logoSource": "https://raw.githubusercontent.com/tomcode1000/Stubb/591a408391411f2026ec94281358333b5e1d1dd0/web/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/5ZDEhpFDBDI",
+      "id": "5ZDEhpFDBDI"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/Toluinweb3/status/2135341465744101638"
+      }
+    ]
+  },
+  {
+    "id": "truce",
+    "name": "Truce",
+    "description": "Run a ballot for in-demand tickets using Fiber payment holds.",
+    "category": "Events and Ticketing",
+    "demoUrl": "https://youtu.be/s2Yf5Rtr27w",
+    "websiteUrl": "https://truce-ballot.vercel.app",
+    "repositoryUrl": "https://github.com/0xdopewilly/truce",
+    "logo": "/logos/102.webp",
+    "logoSource": "https://raw.githubusercontent.com/0xdopewilly/truce/97d6e763ef648ee84ee67e2604ab361dca36f249/web/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/s2Yf5Rtr27w",
+      "id": "s2Yf5Rtr27w"
+    },
+    "links": []
+  },
+  {
+    "id": "turnup",
+    "name": "Turnup",
+    "description": "Reserve an event spot with a refundable attendance deposit.",
+    "category": "Events and Ticketing",
+    "demoUrl": "https://youtu.be/CxOCib5Q7GE",
+    "websiteUrl": "https://getturnup.onrender.com",
+    "repositoryUrl": "https://github.com/nice-bills/turnup",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/CxOCib5Q7GE",
+      "id": "CxOCib5Q7GE"
+    },
+    "links": []
+  },
+  {
+    "id": "vowd",
+    "name": "Vowd",
+    "description": "Back an RSVP for a free event with a refundable Fiber bond.",
+    "category": "Events and Ticketing",
+    "demoUrl": "https://youtu.be/295sLaY3WO0",
+    "websiteUrl": "https://vowd.online",
+    "repositoryUrl": "https://github.com/ArhamKhan117/Vowd",
+    "logo": "/logos/104.webp",
+    "logoSource": "https://raw.githubusercontent.com/ArhamKhan117/Vowd/ed7e6f36f56bce66f638e6588652504680eaf5c0/src/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/295sLaY3WO0",
+      "id": "295sLaY3WO0"
+    },
+    "links": [
+      {
+        "label": "Project on X",
+        "url": "https://x.com/UseVowd"
+      },
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/UseVowd/status/2134019634277798067"
+      },
+      {
+        "label": "Nervos Talk discussion",
+        "url": "https://talk.nervos.org/t/vowd-refundable-rsvp-holds-for-free-events-live-on-fiber-testnet-and-mainnet/11512"
+      },
+      {
+        "label": "Event demo",
+        "url": "https://vowd.online/e/judge-demo"
+      },
+      {
+        "label": "Door demo",
+        "url": "https://vowd.online/door/self/judge-demo"
+      },
+      {
+        "label": "Mainnet",
+        "url": "https://mainnet.vowd.online"
+      }
+    ]
+  },
+  {
+    "id": "zerobreak",
+    "name": "ZeroBreak",
+    "description": "Use programmable passes and pay without cash at festivals and night markets.",
+    "category": "Events and Ticketing",
+    "demoUrl": "https://youtu.be/pWINUBdhTuU",
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/nghiadang391/ZeroBreak",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/pWINUBdhTuU",
+      "id": "pWINUBdhTuU"
+    },
+    "links": []
+  },
+  {
+    "id": "aperture",
+    "name": "Aperture",
+    "description": "Pay for time on a remote telescope, control it and take photos.",
+    "category": "Gaming and Entertainment",
+    "demoUrl": "https://a19q3.github.io/Aperture/demo.mp4",
+    "websiteUrl": "https://a19q3.github.io/Aperture/",
+    "repositoryUrl": "https://github.com/a19q3/Aperture",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "file",
+      "platform": "Project",
+      "url": "https://a19q3.github.io/Aperture/demo.mp4"
+    },
+    "links": []
+  },
+  {
+    "id": "auxduel",
+    "name": "AuxDuel",
+    "description": "Let the crowd put money behind competing song choices at a bar or event.",
+    "category": "Gaming and Entertainment",
+    "demoUrl": "https://youtu.be/_AsYeDwAeqQ",
+    "websiteUrl": "https://auxduel.onrender.com",
+    "repositoryUrl": "https://github.com/IQoseem/auxduel",
+    "logo": "/logos/107.webp",
+    "logoSource": "https://auxduel.onrender.com/",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/_AsYeDwAeqQ",
+      "id": "_AsYeDwAeqQ"
+    },
+    "links": []
+  },
+  {
+    "id": "beatme",
+    "name": "BeatMe",
+    "description": "Play competitive multiplayer board games on your phone.",
+    "category": "Gaming and Entertainment",
+    "demoUrl": "https://drive.google.com/file/d/1ctTDj73i0odsWHDtMR8Y4S5tT0tuH7BU/view",
+    "websiteUrl": "https://beatme-phone-mode.vercel.app",
+    "repositoryUrl": "https://github.com/daodudestiny56-netizen/beatme",
+    "logo": "/logos/108.webp",
+    "logoSource": "https://raw.githubusercontent.com/daodudestiny56-netizen/beatme/914b10d6a5816730d21fc4da39a616cd912b7761/apps/web/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1ctTDj73i0odsWHDtMR8Y4S5tT0tuH7BU/view",
+      "id": "1ctTDj73i0odsWHDtMR8Y4S5tT0tuH7BU"
+    },
+    "links": []
+  },
+  {
+    "id": "clink-quiz-game",
+    "name": "Clink! (Quiz Game)",
+    "description": "Answer live quiz questions correctly and receive instant Fiber rewards.",
+    "category": "Gaming and Entertainment",
+    "demoUrl": "https://youtu.be/hPD0EwOKKwo",
+    "websiteUrl": "https://playclink.duckdns.org",
+    "repositoryUrl": "https://github.com/Manuel-dev01/clink",
+    "logo": "/logos/109.webp",
+    "logoSource": "https://raw.githubusercontent.com/Manuel-dev01/clink/96ea680a8575f09fb0eaed14da6d2fab166d9768/app/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/hPD0EwOKKwo",
+      "id": "hPD0EwOKKwo"
+    },
+    "links": []
+  },
+  {
+    "id": "dualdive",
+    "name": "DualDive",
+    "description": "Play a head-to-head game while your AI coding agent finishes a task.",
+    "category": "Gaming and Entertainment",
+    "demoUrl": "https://youtu.be/5IpMY-uSsAc",
+    "websiteUrl": "https://dualdive.vercel.app",
+    "repositoryUrl": "https://github.com/Vib-UX/DualDive",
+    "logo": "/logos/110.webp",
+    "logoSource": "https://raw.githubusercontent.com/Vib-UX/DualDive/b25a8bebb7892d8fea7609fc85556dd5ce9f7ad9/web/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/5IpMY-uSsAc",
+      "id": "5IpMY-uSsAc"
+    },
+    "links": []
+  },
+  {
+    "id": "embers",
+    "name": "Embers",
+    "description": "Collect and trade cards in a browser game with rewards paid over Fiber.",
+    "category": "Gaming and Entertainment",
+    "demoUrl": "https://share.random-walk.co.jp/d/af54b2ee079a4476b0d8/files/?p=%2Fvideos%2Fembers-explainer.mp4&utm_source=chatgpt.com",
+    "websiteUrl": "https://akane-cn.github.io/embers/",
+    "repositoryUrl": "https://github.com/Akane-CN/embers",
+    "logo": "/logos/111.webp",
+    "logoSource": "https://akane-cn.github.io/embers/",
+    "watch": {
+      "kind": "file",
+      "platform": "Seafile",
+      "url": "https://share.random-walk.co.jp/d/af54b2ee079a4476b0d8/files/?p=%2Fvideos%2Fembers-explainer.mp4"
+    },
+    "links": [],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "killshot",
+    "name": "Killshot",
+    "description": "A multiplayer tactical shooter that runs in desktop and mobile browsers.",
+    "category": "Gaming and Entertainment",
+    "demoUrl": "https://drive.google.com/file/d/1Izf4uYeGsM62aFAPIkxkrjMHy0V1VXTF/view",
+    "websiteUrl": "https://killshot-olive.vercel.app",
+    "repositoryUrl": "https://github.com/0xVida/killshot",
+    "logo": "/logos/112.webp",
+    "logoSource": "https://raw.githubusercontent.com/0xVida/killshot/ba914ea281acac7cfbd36a49b475204dc934f936/public/icons/icon-192.png",
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1Izf4uYeGsM62aFAPIkxkrjMHy0V1VXTF/view",
+      "id": "1Izf4uYeGsM62aFAPIkxkrjMHy0V1VXTF"
+    },
+    "links": []
+  },
+  {
+    "id": "locare",
+    "name": "Locare",
+    "description": "Rent gear from other players in a dungeon game and pay as you use it.",
+    "category": "Gaming and Entertainment",
+    "demoUrl": "https://youtu.be/lTR4MWDQsSY",
+    "websiteUrl": "https://locare-2mm.pages.dev",
+    "repositoryUrl": "https://github.com/woydarko/locare",
+    "logo": "/logos/113.webp",
+    "logoSource": "https://raw.githubusercontent.com/woydarko/locare/88e975db0a5a8a4e0de97a57b51c43345ffde0fd/apps/web/public/assets/ui/logo-locare.png",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/lTR4MWDQsSY",
+      "id": "lTR4MWDQsSY"
+    },
+    "links": [],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "ownd",
+    "name": "Ownd",
+    "description": "Play indie games by the session and put each payment toward owning the game.",
+    "category": "Gaming and Entertainment",
+    "demoUrl": "https://youtu.be/VG-hu4xF3U0",
+    "websiteUrl": "https://tryownd.site",
+    "repositoryUrl": "https://github.com/Aliyaan-Nasir/Ownd",
+    "logo": "/logos/114.webp",
+    "logoSource": "https://raw.githubusercontent.com/Aliyaan-Nasir/Ownd/3acac002a183eb8259785067ebfc2a50755b728d/apps/web/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/VG-hu4xF3U0",
+      "id": "VG-hu4xF3U0"
+    },
+    "links": [
+      {
+        "label": "Project on X",
+        "url": "https://x.com/TryOwnd"
+      },
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/TryOwnd/status/2134071348053913820"
+      },
+      {
+        "label": "Nervos Talk discussion",
+        "url": "https://talk.nervos.org/t/ownd-play-free-for-10-minutes-then-pay-per-minute-over-fiber-toward-owning-the-game-live-on-mainnet/11516"
+      },
+      {
+        "label": "Mainnet",
+        "url": "https://mainnet.tryownd.site"
+      },
+      {
+        "label": "Review guide",
+        "url": "https://github.com/Aliyaan-Nasir/Ownd/blob/main/docs/review.md"
+      }
+    ]
+  },
+  {
+    "id": "skippa",
+    "name": "Skippa",
+    "description": "Skip an in-game ad with a small Fiber payment.",
+    "category": "Gaming and Entertainment",
+    "demoUrl": "https://drive.google.com/file/d/1y5C9GfCdHqoXQBiqxEt4qotAgkUo8gk5/view",
+    "websiteUrl": "https://skippa-nu.vercel.app",
+    "repositoryUrl": "https://github.com/Samuel-Chuku/skippa",
+    "logo": "/logos/115.webp",
+    "logoSource": "https://raw.githubusercontent.com/Samuel-Chuku/skippa/17b78c2fa5084a982cb71457c4e5599c40707a6c/web/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1y5C9GfCdHqoXQBiqxEt4qotAgkUo8gk5/view",
+      "id": "1y5C9GfCdHqoXQBiqxEt4qotAgkUo8gk5"
+    },
+    "links": []
+  },
+  {
+    "id": "slipstream",
+    "name": "SlipStream",
+    "description": "A football betting prototype that settles payments on the CKB testnet.",
+    "category": "Gaming and Entertainment",
+    "demoUrl": "https://youtu.be/FD5n62u2EZY",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/FD5n62u2EZY",
+      "id": "FD5n62u2EZY"
+    },
+    "links": []
+  },
+  {
+    "id": "ajo-over-fiber",
+    "name": "Ajo over Fiber",
+    "description": "Run a rotating savings circle without one person holding the group’s money.",
+    "category": "Group Payments and Savings",
+    "demoUrl": "https://youtu.be/F24AkdBLTyE",
+    "websiteUrl": "https://ajo.5-222-130-207.sslip.io",
+    "repositoryUrl": "https://github.com/kareemadesola/fiber-ajo",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/F24AkdBLTyE",
+      "id": "F24AkdBLTyE"
+    },
+    "links": []
+  },
+  {
+    "id": "aldgate",
+    "name": "Aldgate",
+    "description": "Coordinate contributions and payouts for a traditional savings circle online.",
+    "category": "Group Payments and Savings",
+    "demoUrl": "https://youtu.be/EFumJlVKK6k",
+    "websiteUrl": "https://aldgate-five.vercel.app",
+    "repositoryUrl": "https://github.com/angelraph/aldgate",
+    "logo": "/logos/118.webp",
+    "logoSource": "https://raw.githubusercontent.com/angelraph/aldgate/8f41e28c4be3aaf3346d650115d452575faf046f/apps/web/app/icon.png",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/EFumJlVKK6k",
+      "id": "EFumJlVKK6k"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/RaphElevator/status/2134214517554856049"
+      }
+    ]
+  },
+  {
+    "id": "bagirata",
+    "name": "BagiRata",
+    "description": "Split a shared bill and settle each friend’s portion over Fiber.",
+    "category": "Group Payments and Savings",
+    "demoUrl": "https://github.com/lembang78/bagirata-fiber/blob/main/video/bagirata-demo.mp4",
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/lembang78/bagirata-fiber",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "external",
+      "platform": "GitHub",
+      "url": "https://github.com/lembang78/bagirata-fiber/blob/main/video/bagirata-demo.mp4"
+    },
+    "links": []
+  },
+  {
+    "id": "circlecart",
+    "name": "CircleCart",
+    "description": "Pool contributions for a group purchase with payment protection.",
+    "category": "Group Payments and Savings",
+    "demoUrl": "https://drive.google.com/file/d/184WuATn5qEPO_4nuP1djqmI_nXzCPLZc/view",
+    "websiteUrl": "https://circlecart.vercel.app",
+    "repositoryUrl": "https://github.com/kayceeDev/circlecart",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/184WuATn5qEPO_4nuP1djqmI_nXzCPLZc/view",
+      "id": "184WuATn5qEPO_4nuP1djqmI_nXzCPLZc"
+    },
+    "links": []
+  },
+  {
+    "id": "coin-together",
+    "name": "Coin Together",
+    "description": "Split a purchase across multiple wallets.",
+    "category": "Group Payments and Savings",
+    "demoUrl": "https://coin-together-film.vercel.app/?utm_source=chatgpt.com",
+    "websiteUrl": "https://coin-together-fiber.vercel.app/",
+    "repositoryUrl": "https://github.com/xkoo115/coin-together-fiber",
+    "logo": "/logos/121.webp",
+    "logoSource": "https://raw.githubusercontent.com/xkoo115/coin-together-fiber/48182101216f5fdc82a39f53e7328fc255f90503/public/assets/logo.png",
+    "watch": {
+      "kind": "external",
+      "platform": "Project",
+      "url": "https://coin-together-film.vercel.app/"
+    },
+    "links": []
+  },
+  {
+    "id": "dicoba",
+    "name": "DiCoBa",
+    "description": "A digital banking and small-loan concept for local communities.",
+    "category": "Group Payments and Savings",
+    "demoUrl": null,
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": null,
+    "links": [
+      {
+        "label": "Nervos Talk discussion",
+        "url": "https://talk.nervos.org/t/introducing-dicoba-bringing-millions-of-community-bank-savers-onto-nervos-ckb-and-the-fiber-network/11605"
+      }
+    ],
+    "note": "No demo link in the roundup."
+  },
+  {
+    "id": "evenlane",
+    "name": "Evenlane",
+    "description": "Calculate what everyone owes so a group can settle up with fewer payments.",
+    "category": "Group Payments and Savings",
+    "demoUrl": "https://youtu.be/fL52tMf0_54",
+    "websiteUrl": "https://evenlane.netlify.app",
+    "repositoryUrl": "https://github.com/linoxbt/Evenlane",
+    "logo": "/logos/123.webp",
+    "logoSource": "https://raw.githubusercontent.com/linoxbt/Evenlane/dcd342c4ce96ca285c9cc074f5404de5e8b8e4a2/docs/assets/mark.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/fL52tMf0_54",
+      "id": "fL52tMf0_54"
+    },
+    "links": []
+  },
+  {
+    "id": "ikvara",
+    "name": "Ikvara",
+    "description": "Coordinate each round of a savings circle with conditional payments.",
+    "category": "Group Payments and Savings",
+    "demoUrl": "https://youtu.be/Ip7zhw5ngBw",
+    "websiteUrl": "https://ikvara.pages.dev",
+    "repositoryUrl": null,
+    "logo": "/logos/124.webp",
+    "logoSource": "https://ikvara.pages.dev/assets/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/Ip7zhw5ngBw",
+      "id": "Ip7zhw5ngBw"
+    },
+    "links": []
+  },
+  {
+    "id": "kinfund",
+    "name": "Kinfund",
+    "description": "Relatives in different countries can pool money for a specific household bill.",
+    "category": "Group Payments and Savings",
+    "demoUrl": "https://youtu.be/aj9T-f7pM8Q",
+    "websiteUrl": "https://kinfund-fibre.vercel.app/",
+    "repositoryUrl": "https://github.com/ayushsingh82/KinFund",
+    "logo": "/logos/125.webp",
+    "logoSource": "https://raw.githubusercontent.com/ayushsingh82/KinFund/f9254b260f231774bd3ab340247c69de9e1c4ac9/frontend/src/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/aj9T-f7pM8Q",
+      "id": "aj9T-f7pM8Q"
+    },
+    "links": []
+  },
+  {
+    "id": "knot",
+    "name": "Knot",
+    "description": "Organise a savings circle with your WhatsApp community and pay over Fiber.",
+    "category": "Group Payments and Savings",
+    "demoUrl": "https://youtu.be/wvso6Lv1rLg",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/wvso6Lv1rLg",
+      "id": "wvso6Lv1rLg"
+    },
+    "links": [
+      {
+        "label": "Project site · unavailable",
+        "url": "https://knotcircles.xyz"
+      }
+    ]
+  },
+  {
+    "id": "livesplit",
+    "name": "LiveSplit",
+    "description": "Divide the cost of a shared service in real time as the group uses it.",
+    "category": "Group Payments and Savings",
+    "demoUrl": "https://youtu.be/ThYdFuB3WrE",
+    "websiteUrl": "https://live-split.vercel.app/",
+    "repositoryUrl": "https://github.com/Bobo2005/LiveSplit",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/ThYdFuB3WrE",
+      "id": "ThYdFuB3WrE"
+    },
+    "links": []
+  },
+  {
+    "id": "patungan",
+    "name": "Patungan",
+    "description": "Fund a shared gift, class expense or activity with conditional contributions.",
+    "category": "Group Payments and Savings",
+    "demoUrl": "https://github.com/sadiomonro-boop/patungan-fiber-demo/releases/download/v1.0-demo/patungan-demo.mp4",
+    "websiteUrl": "https://sadiomonro-boop.github.io/patungan-fiber-demo/",
+    "repositoryUrl": "https://github.com/sadiomonro-boop/patungan-fiber-demo",
+    "logo": "/logos/128.webp",
+    "logoSource": "https://raw.githubusercontent.com/sadiomonro-boop/patungan-fiber-demo/12aa2026723173ba664b63e758a197cbdb6c3c72/logo.png",
+    "watch": {
+      "kind": "file",
+      "platform": "GitHub",
+      "url": "https://github.com/sadiomonro-boop/patungan-fiber-demo/releases/download/v1.0-demo/patungan-demo.mp4"
+    },
+    "links": []
+  },
+  {
+    "id": "quorate",
+    "name": "Quorate",
+    "description": "Split a sports venue booking so no one has to front the full cost.",
+    "category": "Group Payments and Savings",
+    "demoUrl": "https://youtu.be/uqhrPgrwUqA",
+    "websiteUrl": "https://usequorate.xyz/",
+    "repositoryUrl": "https://github.com/Enoch208/quorate",
+    "logo": "/logos/129.webp",
+    "logoSource": "https://raw.githubusercontent.com/Enoch208/quorate/1213741a9970410836a08ff7a72a1b38cbefed94/apps/web/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/uqhrPgrwUqA",
+      "id": "uqhrPgrwUqA"
+    },
+    "links": [
+      {
+        "label": "Project on X",
+        "url": "https://x.com/quorate_"
+      },
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/quorate_/status/2134966488456982568"
+      },
+      {
+        "label": "Evidence",
+        "url": "https://usequorate.xyz/evidence"
+      },
+      {
+        "label": "Live booking",
+        "url": "https://live.usequorate.xyz/live"
+      }
+    ]
+  },
+  {
+    "id": "settle",
+    "name": "Settle",
+    "description": "Track bills, divide expenses and repay friends directly over Fiber.",
+    "category": "Group Payments and Savings",
+    "demoUrl": "https://youtu.be/E707aAXOdD0",
+    "websiteUrl": "https://settle-nine-wine.vercel.app",
+    "repositoryUrl": null,
+    "logo": "/logos/130.webp",
+    "logoSource": "https://settle-nine-wine.vercel.app/",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/E707aAXOdD0",
+      "id": "E707aAXOdD0"
+    },
+    "links": []
+  },
+  {
+    "id": "togeda",
+    "name": "Togeda",
+    "description": "Collect group payments for a class, team or community.",
+    "category": "Group Payments and Savings",
+    "demoUrl": "https://youtu.be/eqG-5kflrbU",
+    "websiteUrl": "https://togeda.baronal.xyz",
+    "repositoryUrl": "https://github.com/0xBaqi/togeda",
+    "logo": "/logos/131.webp",
+    "logoSource": "https://raw.githubusercontent.com/0xBaqi/togeda/853b20ff8e6bc92900b7ff84f63e50f664df53a9/web/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/eqG-5kflrbU",
+      "id": "eqG-5kflrbU"
+    },
+    "links": []
+  },
+  {
+    "id": "navicare",
+    "name": "NaviCare",
+    "description": "Find care and book paid consultations in Nigeria and other African markets.",
+    "category": "Health and Fitness",
+    "demoUrl": "https://youtu.be/cGPmRtFVLtM",
+    "websiteUrl": "https://navicare-taupe.vercel.app",
+    "repositoryUrl": "https://github.com/christofa/navicare",
+    "logo": "/logos/132.webp",
+    "logoSource": "https://navicare-taupe.vercel.app",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/cGPmRtFVLtM",
+      "id": "cGPmRtFVLtM"
+    },
+    "links": []
+  },
+  {
+    "id": "walk",
+    "name": "Walk",
+    "description": "Track daily walks, join community challenges and explore activity rewards.",
+    "category": "Health and Fitness",
+    "demoUrl": "https://x.com/uledjend/status/2133594120287404413",
+    "websiteUrl": "https://walkfolks.fit/",
+    "repositoryUrl": "https://github.com/ulegend01/walk-fiber-hackathon-private",
+    "logo": "/logos/133.webp",
+    "logoSource": "https://raw.githubusercontent.com/ulegend01/walk-fiber-hackathon-private/9150c43a6ee1e02b4bab1902f5e35cc36e9cfffe/assets/favicon.png",
+    "watch": {
+      "kind": "embed",
+      "platform": "X",
+      "url": "https://x.com/uledjend/status/2133594120287404413",
+      "id": "2133594120287404413"
+    },
+    "links": [
+      {
+        "label": "Project on X",
+        "url": "https://x.com/walkfolks"
+      },
+      {
+        "label": "Nervos Talk discussion",
+        "url": "https://talk.nervos.org/t/building-walk-on-fiber-a-fitness-app-for-everyday-movement-communities-and-rewards/11606"
+      },
+      {
+        "label": "Web app",
+        "url": "https://walk-fitness.pages.dev/"
+      }
+    ]
+  },
+  {
+    "id": "fibergate-api-payments",
+    "name": "FiberGate (API Payments)",
+    "description": "Charge for individual requests to an API or digital tool.",
+    "category": "Infrastructure and Governance",
+    "demoUrl": null,
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": null,
+    "links": [],
+    "note": "No demo link in the roundup."
+  },
+  {
+    "id": "fiberguard-escrow",
+    "name": "FiberGuard Escrow",
+    "description": "Build streaming payments and escrow with CKB and Fiber channels.",
+    "category": "Infrastructure and Governance",
+    "demoUrl": "https://youtu.be/EVT-SKhh7sA",
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/docteur474/fibreguard-escrow",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/EVT-SKhh7sA",
+      "id": "EVT-SKhh7sA"
+    },
+    "links": []
+  },
+  {
+    "id": "fiberstream-pay",
+    "name": "FiberStream Pay",
+    "description": "Use an HTTP 402 gateway to bill software customers by usage.",
+    "category": "Infrastructure and Governance",
+    "demoUrl": "https://youtu.be/8KtepMVBdss",
+    "websiteUrl": "https://ngominhtam1998.github.io/fiber-payflow/",
+    "repositoryUrl": "https://github.com/ngominhtam1998/fiber-payflow",
+    "logo": "/logos/136.webp",
+    "logoSource": "https://ngominhtam1998.github.io/fiber-payflow/",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/8KtepMVBdss",
+      "id": "8KtepMVBdss"
+    },
+    "links": [
+      {
+        "label": "Nervos Talk discussion",
+        "url": "https://talk.nervos.org/t/spark-program-fiberstream-pay-drop-in-http-402-fiber-micropayment-sdk-merchant-checkout-developer-pitfalls-guide/11430"
+      },
+      {
+        "label": "Earlier walkthrough",
+        "url": "https://youtu.be/67jLYbQUqZs"
+      }
+    ]
+  },
+  {
+    "id": "fibertap",
+    "name": "FiberTap",
+    "description": "Put small web tools or creator content behind a pay-per-use Fiber paywall.",
+    "category": "Infrastructure and Governance",
+    "demoUrl": "https://sealkeeper.github.io/fibertap-ckb-l402/fibertap_demo.mp4",
+    "websiteUrl": "https://sealkeeper.github.io/fibertap-ckb-l402/",
+    "repositoryUrl": "https://github.com/Sealkeeper/fibertap-ckb-l402",
+    "logo": "/logos/137.webp",
+    "logoSource": "https://sealkeeper.github.io/fibertap-ckb-l402/",
+    "watch": {
+      "kind": "file",
+      "platform": "Project",
+      "url": "https://sealkeeper.github.io/fibertap-ckb-l402/fibertap_demo.mp4"
+    },
+    "links": [
+      {
+        "label": "Nervos Talk discussion",
+        "url": "https://talk.nervos.org/t/spark-program-fibertap-consumption-side-pay-per-call-micro-utility-studio-autonomous-agent-endpoint-metered-by-fiber-l402/11474"
+      },
+      {
+        "label": "Interactive demo",
+        "url": "https://sealkeeper.github.io/fibertap-ckb-l402/demo.html"
+      }
+    ]
+  },
+  {
+    "id": "quorum",
+    "name": "Quorum",
+    "description": "Explore CKB voting where weight depends on how much you lock and for how long.",
+    "category": "Infrastructure and Governance",
+    "demoUrl": "https://youtu.be/4jUzXva7zuw",
+    "websiteUrl": "https://quorumfiber.duckdns.org",
+    "repositoryUrl": "https://github.com/Rohitamalraj/Quorum",
+    "logo": "/logos/138.webp",
+    "logoSource": "https://quorumfiber.duckdns.org/",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/4jUzXva7zuw",
+      "id": "4jUzXva7zuw"
+    },
+    "links": [],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "agie",
+    "name": "Agie",
+    "description": "Build a verifiable sales history that a small business can use to seek credit.",
+    "category": "Insurance and Lending",
+    "demoUrl": "https://agie-frontend-5sen.onrender.com/?utm_source=chatgpt.com",
+    "websiteUrl": "https://agie-frontend-5sen.onrender.com/",
+    "repositoryUrl": "https://github.com/moa-mel/agie",
+    "logo": null,
+    "logoSource": null,
+    "watch": null,
+    "links": []
+  },
+  {
+    "id": "kinloop",
+    "name": "Kinloop",
+    "description": "Community members use personal guarantees to help neighbours borrow small sums.",
+    "category": "Insurance and Lending",
+    "demoUrl": "https://youtu.be/FFdy-fos2nk",
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/leston-o/kinloop",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/FFdy-fos2nk",
+      "id": "FFdy-fos2nk"
+    },
+    "links": [
+      {
+        "label": "Project site · unavailable",
+        "url": "https://kinloop-zeta.vercel.app"
+      }
+    ]
+  },
+  {
+    "id": "payung",
+    "name": "Payung",
+    "description": "Indonesian delivery riders can receive payouts based on rainfall conditions.",
+    "category": "Insurance and Lending",
+    "demoUrl": "https://youtu.be/5xK6Edp8-M0",
+    "websiteUrl": "https://payung-one.vercel.app",
+    "repositoryUrl": "https://github.com/mohamedwael201193/payung",
+    "logo": "/logos/141.webp",
+    "logoSource": "https://raw.githubusercontent.com/mohamedwael201193/payung/79045df1eaed81d68611e89f25c1eb753cdafed5/client/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/5xK6Edp8-M0",
+      "id": "5xK6Edp8-M0"
+    },
+    "links": [
+      {
+        "label": "Project on X",
+        "url": "https://x.com/usepayung"
+      },
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/usepayung/status/2133799308390699240"
+      },
+      {
+        "label": "Nervos Talk discussion",
+        "url": "https://talk.nervos.org/t/payung-rain-cover-for-jakarta-delivery-riders-locked-in-a-fiber-hold-invoice-before-they-pay/11586"
+      }
+    ]
+  },
+  {
+    "id": "pluvio",
+    "name": "Pluvio",
+    "description": "Explore how rainfall data could protect market vendors against lost income.",
+    "category": "Insurance and Lending",
+    "demoUrl": "https://usepluvio.vercel.app/demo.mp4?utm_source=chatgpt.com",
+    "websiteUrl": "https://usepluvio.vercel.app/",
+    "repositoryUrl": null,
+    "logo": "/logos/142.webp",
+    "logoSource": "https://usepluvio.vercel.app/favicon.svg",
+    "watch": {
+      "kind": "file",
+      "platform": "Project",
+      "url": "https://usepluvio.vercel.app/demo.mp4"
+    },
+    "links": [],
+    "logoStyle": "onLight"
+  },
+  {
+    "id": "rainpeg",
+    "name": "RainPeg",
+    "description": "Use measured rainfall to trigger short-term cover for outdoor work and events.",
+    "category": "Insurance and Lending",
+    "demoUrl": "https://youtu.be/wU5aKEe50PE",
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/Mzee04/rainpeg",
+    "logo": "/logos/143.webp",
+    "logoSource": "https://raw.githubusercontent.com/Mzee04/rainpeg/eb0d54d0d404ca05f87d20fa883f0be4cb140233/src/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/wU5aKEe50PE",
+      "id": "wU5aKEe50PE"
+    },
+    "links": []
+  },
+  {
+    "id": "rovlo",
+    "name": "Rovlo",
+    "description": "Tie supplier credit repayments to sales records shared with the merchant.",
+    "category": "Insurance and Lending",
+    "demoUrl": "https://drive.google.com/file/d/1ADC2J1vWYrMYTxs7iYeHf7StfvOIOJGG/view",
+    "websiteUrl": "https://rovlo-app.vercel.app",
+    "repositoryUrl": "https://github.com/Jayanng/rovlo",
+    "logo": "/logos/144.webp",
+    "logoSource": "https://raw.githubusercontent.com/Jayanng/rovlo/9054fe31380f4491a4e2dade28168f6bcc872abb/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1ADC2J1vWYrMYTxs7iYeHf7StfvOIOJGG/view",
+      "id": "1ADC2J1vWYrMYTxs7iYeHf7StfvOIOJGG"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/JohnsonEnyenih2/status/2134242823964656027"
+      }
+    ]
+  },
+  {
+    "id": "titlo",
+    "name": "TitLo",
+    "description": "Track asset financing and verify ownership in emerging markets.",
+    "category": "Insurance and Lending",
+    "demoUrl": "https://youtu.be/lLAMOUTYlds",
+    "websiteUrl": "https://titlo.xyz",
+    "repositoryUrl": "https://github.com/Stella112/titlo",
+    "logo": "/logos/145.webp",
+    "logoSource": "https://raw.githubusercontent.com/Stella112/titlo/48918fd08cd4b829da9336db06e7119e9d2f9720/apps/web/public/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/lLAMOUTYlds",
+      "id": "lLAMOUTYlds"
+    },
+    "links": []
+  },
+  {
+    "id": "bidlock",
+    "name": "BidLock",
+    "description": "Run flash auctions where bidders back each offer with a payment hold.",
+    "category": "Marketplaces and Commerce",
+    "demoUrl": "https://youtu.be/7pqHei9U6Cw",
+    "websiteUrl": "https://bidlock.dpaii.id.vn",
+    "repositoryUrl": "https://github.com/vantuann205/ckb_hackathon",
+    "logo": "/logos/146.webp",
+    "logoSource": "https://raw.githubusercontent.com/vantuann205/ckb_hackathon/665477fbfafc7e1825730baf8938251ad130a15a/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/7pqHei9U6Cw",
+      "id": "7pqHei9U6Cw"
+    },
+    "links": []
+  },
+  {
+    "id": "gigearn",
+    "name": "GigEarn",
+    "description": "Find small paid assignments in research and software development.",
+    "category": "Marketplaces and Commerce",
+    "demoUrl": "https://youtu.be/-AzI3BbVeNA",
+    "websiteUrl": "https://gigearn.netlify.app",
+    "repositoryUrl": "https://github.com/Rampop01/gigearn",
+    "logo": "/logos/147.webp",
+    "logoSource": "https://gigearn.netlify.app/",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/-AzI3BbVeNA",
+      "id": "-AzI3BbVeNA"
+    },
+    "links": [],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "im-in-if",
+    "name": "I’m In If",
+    "description": "Arrange swaps across multiple people with different goods and payment needs.",
+    "category": "Marketplaces and Commerce",
+    "demoUrl": "https://im-in-if-8lka.onrender.com/demo/",
+    "websiteUrl": "https://im-in-if-8lka.onrender.com/",
+    "repositoryUrl": "https://github.com/HeySomtee/im-in-if",
+    "logo": "/logos/148.webp",
+    "logoSource": "https://raw.githubusercontent.com/HeySomtee/im-in-if/e5806bb4dab93f1064e1237d8cef0ed3adf7818d/public/assets/if-mark.svg",
+    "watch": {
+      "kind": "external",
+      "platform": "Project",
+      "url": "https://im-in-if-8lka.onrender.com/demo/"
+    },
+    "links": []
+  },
+  {
+    "id": "outbid",
+    "name": "Outbid",
+    "description": "Run live auctions for collectibles across social media communities.",
+    "category": "Marketplaces and Commerce",
+    "demoUrl": "https://youtu.be/X9XpT92uQmU",
+    "websiteUrl": "https://outbid-fiber.fly.dev",
+    "repositoryUrl": "https://github.com/fexx301/outbid",
+    "logo": "/logos/149.webp",
+    "logoSource": "https://raw.githubusercontent.com/fexx301/outbid/5c2e766967efe1700c0706a4123630d6b6f74e4c/web/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/X9XpT92uQmU",
+      "id": "X9XpT92uQmU"
+    },
+    "links": []
+  },
+  {
+    "id": "printpermit",
+    "name": "PrintPermit",
+    "description": "Manage licences and payments for 3D models and printing services.",
+    "category": "Marketplaces and Commerce",
+    "demoUrl": "https://printpermit-production.up.railway.app/demo/",
+    "websiteUrl": "https://printpermit-production.up.railway.app/",
+    "repositoryUrl": "https://github.com/Prodiggyy/PrintPermit-Review",
+    "logo": "/logos/150.webp",
+    "logoSource": "https://raw.githubusercontent.com/Prodiggyy/PrintPermit-Review/14936367c9cfe451dae5f91a26a733dbaeec133f/static/mark.svg",
+    "watch": {
+      "kind": "external",
+      "platform": "Project",
+      "url": "https://printpermit-production.up.railway.app/demo/"
+    },
+    "links": [],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "reworth",
+    "name": "Reworth",
+    "description": "Resell unused memberships, tickets, subscriptions and prepaid service credits.",
+    "category": "Marketplaces and Commerce",
+    "demoUrl": "https://drive.google.com/file/d/1Urx87JUYquS5657OxXFhcrKhbB0pVdLH/view",
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/OWK50GA/reworth",
+    "logo": "/logos/151.webp",
+    "logoSource": "https://raw.githubusercontent.com/OWK50GA/reworth/7c6c91f77c3c76d9d8c75046745aaf697c1229bb/mobile/assets/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1Urx87JUYquS5657OxXFhcrKhbB0pVdLH/view",
+      "id": "1Urx87JUYquS5657OxXFhcrKhbB0pVdLH"
+    },
+    "links": []
+  },
+  {
+    "id": "sesen",
+    "name": "Sesen",
+    "description": "Students in Malaysia earn a Fiber payment for each Malay language data task.",
+    "category": "Marketplaces and Commerce",
+    "demoUrl": "https://youtu.be/Nx_svDVjVWo",
+    "websiteUrl": "https://sesen.sasateguh.com",
+    "repositoryUrl": "https://github.com/aimanmalib/sesen",
+    "logo": "/logos/152.webp",
+    "logoSource": "https://raw.githubusercontent.com/aimanmalib/sesen/ebf9c828cd7d6112e6c9bc95e2e8b549da14f5fb/brand/sesen-mark.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/Nx_svDVjVWo",
+      "id": "Nx_svDVjVWo"
+    },
+    "links": [],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "taskdrip",
+    "name": "TaskDrip",
+    "description": "Earn a small payment as soon as a submitted task is accepted.",
+    "category": "Marketplaces and Commerce",
+    "demoUrl": "https://taskdrip.vercel.app/demo",
+    "websiteUrl": "https://taskdrip.vercel.app/",
+    "repositoryUrl": null,
+    "logo": "/logos/153.webp",
+    "logoSource": "https://taskdrip.vercel.app/icon.svg?icon.1v31tgewzctjd.svg",
+    "watch": {
+      "kind": "external",
+      "platform": "Project",
+      "url": "https://taskdrip.vercel.app/demo"
+    },
+    "links": []
+  },
+  {
+    "id": "taskfiber",
+    "name": "TaskFiber",
+    "description": "Label or evaluate data for AI and get paid for each approved result.",
+    "category": "Marketplaces and Commerce",
+    "demoUrl": "https://youtu.be/RpifrRaJC4M",
+    "websiteUrl": "https://taskfiber.texlabs.org",
+    "repositoryUrl": "https://github.com/Tech-Expansion/Taskfiber",
+    "logo": "/logos/154.webp",
+    "logoSource": "https://raw.githubusercontent.com/Tech-Expansion/Taskfiber/af0b3d233b8b1ebad1593ac96045f27a8aed34e6/public/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/RpifrRaJC4M",
+      "id": "RpifrRaJC4M"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/texlabsorg/status/2133553142398881908"
+      }
+    ]
+  },
+  {
+    "id": "topolect",
+    "name": "Topolect",
+    "description": "Voice AI teams pay contributors for verified recordings of accents and dialects.",
+    "category": "Marketplaces and Commerce",
+    "demoUrl": "https://drive.google.com/file/d/1TBy8ugMmIdfM_TVdpBHa4iZW7dtPKmZH/view",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1TBy8ugMmIdfM_TVdpBHa4iZW7dtPKmZH/view",
+      "id": "1TBy8ugMmIdfM_TVdpBHa4iZW7dtPKmZH"
+    },
+    "links": []
+  },
+  {
+    "id": "airorder",
+    "name": "AirOrder",
+    "description": "Book radio ads and pay when there’s proof they aired as agreed.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://airorder.pages.dev/watch",
+    "websiteUrl": "https://airorder.pages.dev/",
+    "repositoryUrl": "https://github.com/Supercoolkayy/AirOrder",
+    "logo": "/logos/156.webp",
+    "logoSource": "https://raw.githubusercontent.com/Supercoolkayy/AirOrder/3f0d6b057e2d5a1a64631052acccd411b9d4283b/web/brand/mark.svg",
+    "watch": {
+      "kind": "external",
+      "platform": "Project",
+      "url": "https://airorder.pages.dev/watch"
+    },
+    "links": [],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "asklane",
+    "name": "Asklane",
+    "description": "Join a live Q&A queue and pay only when the host answers your question.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://youtu.be/CV-qdD_t0WI",
+    "websiteUrl": "https://asklane.vladimirradev.workers.dev",
+    "repositoryUrl": "https://github.com/VladimirRadev/asklane",
+    "logo": "/logos/157.webp",
+    "logoSource": "https://raw.githubusercontent.com/VladimirRadev/asklane/5a8f8b1b310ac2a5f3a2f6eb8c0cfdc50dd861e4/web/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/CV-qdD_t0WI",
+      "id": "CV-qdD_t0WI"
+    },
+    "links": [
+      {
+        "label": "Builder on X",
+        "url": "https://x.com/VladimirRadev07"
+      }
+    ]
+  },
+  {
+    "id": "bibdrop",
+    "name": "BibDrop",
+    "description": "Sponsors fund race photography so runners get photos and photographers get paid.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://youtu.be/N1BLfgekecg",
+    "websiteUrl": "https://bibdrop.vercel.app",
+    "repositoryUrl": "https://github.com/jubayir-hub-69/BibDrop",
+    "logo": "/logos/158.webp",
+    "logoSource": "https://raw.githubusercontent.com/jubayir-hub-69/BibDrop/24f063c1174f1e39a75ab64c3335018e0aa6968b/web/public/apple-touch-icon.png",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/N1BLfgekecg",
+      "id": "N1BLfgekecg"
+    },
+    "links": [
+      {
+        "label": "Documentation",
+        "url": "https://bibdrop.vercel.app/docs"
+      }
+    ]
+  },
+  {
+    "id": "clutch-pot-cipoklean",
+    "name": "Clutch Pot (Cipoklean)",
+    "description": "Back a live creator challenge with a payment hold and show it in OBS.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://youtu.be/JUNOks5GZQQ",
+    "websiteUrl": "https://clutchpot.vercel.app",
+    "repositoryUrl": "https://github.com/cipoklean/clutchpot",
+    "logo": "/logos/159.webp",
+    "logoSource": "https://raw.githubusercontent.com/cipoklean/clutchpot/9baea3035a0eaead43a1d6de14ce4a6993ed6e2c/web/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/JUNOks5GZQQ",
+      "id": "JUNOks5GZQQ"
+    },
+    "links": []
+  },
+  {
+    "id": "clutchpot",
+    "name": "ClutchPot",
+    "description": "Pledge tips for gaming challenges and reward streamers who complete them.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://youtu.be/bWK477gfVCc",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/bWK477gfVCc",
+      "id": "bWK477gfVCc"
+    },
+    "links": []
+  },
+  {
+    "id": "crowdcue",
+    "name": "Crowdcue",
+    "description": "Trigger an effect on a livestream and pay only if it works.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://youtu.be/DcVB0SRkyQk",
+    "websiteUrl": "https://crowdcue-stage.up.railway.app",
+    "repositoryUrl": "https://github.com/OoJae/crowdcue",
+    "logo": "/logos/161.webp",
+    "logoSource": "https://crowdcue-stage.up.railway.app/brand/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/DcVB0SRkyQk",
+      "id": "DcVB0SRkyQk"
+    },
+    "links": [
+      {
+        "label": "Nervos Talk discussion",
+        "url": "https://talk.nervos.org/t/crowdcue-stream-effects-you-pay-for-only-if-they-fire-over-fiber/11504"
+      },
+      {
+        "label": "Project guide",
+        "url": "https://github.com/OoJae/crowdcue/blob/main/docs/judges.md"
+      },
+      {
+        "label": "Alternate stage",
+        "url": "https://stage-production-c713218c.up.railway.app"
+      }
+    ]
+  },
+  {
+    "id": "cutrights",
+    "name": "CutRights",
+    "description": "Video editors can license stock footage by the second.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://youtu.be/1G9ysiumeA4",
+    "websiteUrl": "https://cutrights.netlify.app/",
+    "repositoryUrl": null,
+    "logo": "/logos/162.webp",
+    "logoSource": "https://cutrights.netlify.app/",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/1G9ysiumeA4",
+      "id": "1G9ysiumeA4"
+    },
+    "links": [],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "cutsheet",
+    "name": "CutSheet",
+    "description": "License music and share royalties instantly among producers and collaborators.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://youtu.be/8HeyydI8-qg",
+    "websiteUrl": "https://cutsheet-psi.vercel.app",
+    "repositoryUrl": "https://github.com/Pizzylee001/cutsheet",
+    "logo": "/logos/163.webp",
+    "logoSource": "https://cutsheet-psi.vercel.app",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/8HeyydI8-qg",
+      "id": "8HeyydI8-qg"
+    },
+    "links": []
+  },
+  {
+    "id": "fanfold",
+    "name": "Fanfold",
+    "description": "Coordinate livestream sponsorships between brands and creators.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://drive.google.com/file/d/1tlGXHkKpB3e_ZRWwqUKp6gogcuko73xC/view",
+    "websiteUrl": "https://fanfold.antihype.best/",
+    "repositoryUrl": "https://github.com/3r0ha/Fanfold",
+    "logo": "/logos/164.webp",
+    "logoSource": "https://raw.githubusercontent.com/3r0ha/Fanfold/4feaf6334f01f90f0af3ee8d5d9eb542f2e0279b/live/public/fanfold.png",
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1tlGXHkKpB3e_ZRWwqUKp6gogcuko73xC/view",
+      "id": "1tlGXHkKpB3e_ZRWwqUKp6gogcuko73xC"
+    },
+    "links": []
+  },
+  {
+    "id": "fanrelay",
+    "name": "FanRelay",
+    "description": "Artists and labels can split campaign payments between creators and promoters.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://music.fanrelay.app/demo?utm_source=chatgpt.com",
+    "websiteUrl": "https://music.fanrelay.app/",
+    "repositoryUrl": "https://github.com/Supercoolkayy/fanrelay-fiber",
+    "logo": "/logos/165.webp",
+    "logoSource": "https://music.fanrelay.app/",
+    "watch": {
+      "kind": "external",
+      "platform": "Project",
+      "url": "https://music.fanrelay.app/demo"
+    },
+    "links": [],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "fibergate-paid-links",
+    "name": "FiberGate (Paid Links)",
+    "description": "Sell access to individual articles, videos and downloads through paid links.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://github.com/Klowor2002/fibergate/releases/download/hackathon-submit-2026-12-17/fibergate-demo-v2.mp4",
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/Klowor2002/fibergate",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "file",
+      "platform": "GitHub",
+      "url": "https://github.com/Klowor2002/fibergate/releases/download/hackathon-submit-2026-12-17/fibergate-demo-v2.mp4"
+    },
+    "links": []
+  },
+  {
+    "id": "fiberroom",
+    "name": "fiberRoom",
+    "description": "Pay to join an end-to-end encrypted group chat on CKB and Fiber.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://youtu.be/xUWO0LMZE2U",
+    "websiteUrl": "https://fiber-room.pages.dev",
+    "repositoryUrl": "https://github.com/tianlitao/fiber_room",
+    "logo": "/logos/167.webp",
+    "logoSource": "https://raw.githubusercontent.com/tianlitao/fiber_room/3e258a7c8706ed622343deb63bb485f8fd9cf9ff/public/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/xUWO0LMZE2U",
+      "id": "xUWO0LMZE2U"
+    },
+    "links": [
+      {
+        "label": "Builder on Telegram",
+        "url": "https://t.me/tianlitao"
+      }
+    ]
+  },
+  {
+    "id": "fibertipjar",
+    "name": "FiberTipJar",
+    "description": "Sell individual articles and let readers leave a tip.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://github.com/muse-gs32/fiber-tipjar?utm_source=chatgpt.com",
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/muse-gs32/fiber-tipjar",
+    "logo": null,
+    "logoSource": null,
+    "watch": null,
+    "links": [],
+    "note": "The roundup links to the project repository."
+  },
+  {
+    "id": "grevit",
+    "name": "Grevit",
+    "description": "Reward creators for the views their videos earn during a campaign.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://youtu.be/wInYoMPtfG8",
+    "websiteUrl": "https://grevitapp.com",
+    "repositoryUrl": "https://github.com/esteexbt/grevit",
+    "logo": "/logos/169.webp",
+    "logoSource": "https://raw.githubusercontent.com/esteexbt/grevit/066433f199cb23e4eba9bcac6a4d90f699c541d1/public/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/wInYoMPtfG8",
+      "id": "wInYoMPtfG8"
+    },
+    "links": [
+      {
+        "label": "Documentation",
+        "url": "https://grevitapp.com/docs"
+      }
+    ]
+  },
+  {
+    "id": "groundling",
+    "name": "Groundling",
+    "description": "Viewers trigger in-game effects on a livestream with conditional micropayments.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://youtu.be/yEhR4nU3IeQ",
+    "websiteUrl": "https://groundling-live.vercel.app/",
+    "repositoryUrl": "https://github.com/RaYYeR220/groundling",
+    "logo": "/logos/170.webp",
+    "logoSource": "https://groundling-live.vercel.app/",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/yEhR4nU3IeQ",
+      "id": "yEhR4nU3IeQ"
+    },
+    "links": [
+      {
+        "label": "Live arena",
+        "url": "https://groundling-live.vercel.app/live/arena"
+      }
+    ],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "held",
+    "name": "Held",
+    "description": "Add a paid inbox to existing social platforms with a browser extension.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://x.com/CRYPTFRANI/status/2133510415598428185",
+    "websiteUrl": "https://held-dm.vercel.app",
+    "repositoryUrl": "https://github.com/NSEVEjk0/held",
+    "logo": "/logos/171.webp",
+    "logoSource": "https://raw.githubusercontent.com/NSEVEjk0/held/201613165de31d3a179a013217e8bbc0cbe03fc4/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "X",
+      "url": "https://x.com/CRYPTFRANI/status/2133510415598428185",
+      "id": "2133510415598428185"
+    },
+    "links": [
+      {
+        "label": "Walkthrough",
+        "url": "https://held-walkthrough.vercel.app"
+      }
+    ]
+  },
+  {
+    "id": "holla",
+    "name": "Holla",
+    "description": "Manage a busy inbox by charging for direct messages.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://x.com/RM_Shinigami/status/2133386182935404755",
+    "websiteUrl": "https://claude.ai/artifact/WpB6xx4bkmd37P8MZoUzwG",
+    "repositoryUrl": "https://github.com/aremys/holla",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "X",
+      "url": "https://x.com/RM_Shinigami/status/2133386182935404755",
+      "id": "2133386182935404755"
+    },
+    "links": [
+      {
+        "label": "Project update on X",
+        "url": "https://x.com/RM_Shinigami/status/2133409963083206984"
+      }
+    ]
+  },
+  {
+    "id": "overarm",
+    "name": "Overarm",
+    "description": "Pay backup camera operators for the time they cover a live sports event.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://youtu.be/LJc7o_tYgN4",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/LJc7o_tYgN4",
+      "id": "LJc7o_tYgN4"
+    },
+    "links": []
+  },
+  {
+    "id": "payperread-pay-per-article-access",
+    "name": "PayPerRead (Pay-per-article Access)",
+    "description": "Independent writers can sell access to one article at a time.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://github.com/sdwous/payperread-fiber/releases/download/demo-video-v1/payperread-demo.mp4",
+    "websiteUrl": "https://sdwous.github.io/payperread-fiber/",
+    "repositoryUrl": "https://github.com/sdwous/payperread-fiber",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "file",
+      "platform": "GitHub",
+      "url": "https://github.com/sdwous/payperread-fiber/releases/download/demo-video-v1/payperread-demo.mp4"
+    },
+    "links": []
+  },
+  {
+    "id": "payperread-reading-platform",
+    "name": "PayPerRead (Reading Platform)",
+    "description": "Unlock articles instantly and send reading revenue to their creators.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://drive.google.com/file/d/1C7D62bmZFc_nN5hZJ0zevY3F3iDExDGf/view",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1C7D62bmZFc_nN5hZJ0zevY3F3iDExDGf/view",
+      "id": "1C7D62bmZFc_nN5hZJ0zevY3F3iDExDGf"
+    },
+    "links": []
+  },
+  {
+    "id": "pennyread",
+    "name": "Pennyread",
+    "description": "Pay as you read, learn or interact directly with a creator.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://www.loom.com/share/ffd5c9e645b2423f8d0bd3227a25c040",
+    "websiteUrl": "https://usepennyread.vercel.app",
+    "repositoryUrl": "https://github.com/mateojkk/pennyread",
+    "logo": "/logos/176.webp",
+    "logoSource": "https://raw.githubusercontent.com/mateojkk/pennyread/a8cd03cdbdeb5e962a2324a3e14b228fd664e1c8/frontend/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "Loom",
+      "url": "https://www.loom.com/share/ffd5c9e645b2423f8d0bd3227a25c040",
+      "id": "ffd5c9e645b2423f8d0bd3227a25c040"
+    },
+    "links": []
+  },
+  {
+    "id": "receh",
+    "name": "Receh",
+    "description": "Unlock livestream clips individually and tip the creators who made them.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://x.com/Riska527990/status/2131648618910392560",
+    "websiteUrl": "https://receh-fiber.yetimuliawati90.workers.dev/",
+    "repositoryUrl": null,
+    "logo": "/logos/177.webp",
+    "logoSource": "https://receh-fiber.yetimuliawati90.workers.dev/",
+    "watch": {
+      "kind": "embed",
+      "platform": "X",
+      "url": "https://x.com/Riska527990/status/2131648618910392560",
+      "id": "2131648618910392560"
+    },
+    "links": []
+  },
+  {
+    "id": "sabi-tips",
+    "name": "Sabi Tips",
+    "description": "Collect tips, manage community payments and distribute group rewards.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://youtu.be/fz-aSCdUfDY",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/fz-aSCdUfDY",
+      "id": "fz-aSCdUfDY"
+    },
+    "links": []
+  },
+  {
+    "id": "sawerfiber-creator-tips",
+    "name": "SawerFiber (Creator Tips)",
+    "description": "Send small, instant tips to creators over Fiber.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://youtu.be/VZRBTQV8Ww0",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/VZRBTQV8Ww0",
+      "id": "VZRBTQV8Ww0"
+    },
+    "links": []
+  },
+  {
+    "id": "sawerfiber-non-custodial-streaming-tips",
+    "name": "SawerFiber (Non-custodial Streaming Tips)",
+    "description": "Indonesian streamers can receive tips directly through custom pages and OBS.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://youtu.be/nI-Rbkh-2RE",
+    "websiteUrl": "https://iisdolken.github.io/sawerfiber/",
+    "repositoryUrl": "https://github.com/Iisdolken/sawerfiber",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/nI-Rbkh-2RE",
+      "id": "nI-Rbkh-2RE"
+    },
+    "links": []
+  },
+  {
+    "id": "sawerku",
+    "name": "SawerKu",
+    "description": "Tip Indonesian livestreamers or pay for a personal shoutout.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://youtu.be/J7bnchcCF40",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/J7bnchcCF40",
+      "id": "J7bnchcCF40"
+    },
+    "links": []
+  },
+  {
+    "id": "slotstream",
+    "name": "Slotstream",
+    "description": "Independent publishers offer website ad space to AI buying agents.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://drive.google.com/file/d/1G7V0mDoBsRje-blk0heLVtBuZnNxbK29/view",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1G7V0mDoBsRje-blk0heLVtBuZnNxbK29/view",
+      "id": "1G7V0mDoBsRje-blk0heLVtBuZnNxbK29"
+    },
+    "links": []
+  },
+  {
+    "id": "tetes",
+    "name": "Tetes",
+    "description": "Pay for articles, API calls and creator tips in Indonesia.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://youtu.be/Q1-0zOo9o_8",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/Q1-0zOo9o_8",
+      "id": "Q1-0zOo9o_8"
+    },
+    "links": []
+  },
+  {
+    "id": "tikly",
+    "name": "Tikly",
+    "description": "Clip videos for campaigns and earn based on the views your clips receive.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://drive.google.com/file/d/bc1qn7vc5w2njc29rrnjr9xxkva89u4fsse8495ccl/view",
+    "websiteUrl": "https://tikly-ten.vercel.app",
+    "repositoryUrl": "https://github.com/Boluson-sei/tikly",
+    "logo": "/logos/184.webp",
+    "logoSource": "https://tikly-ten.vercel.app/",
+    "watch": null,
+    "links": [
+      {
+        "label": "Original link · unavailable",
+        "url": "https://drive.google.com/file/d/bc1qn7vc5w2njc29rrnjr9xxkva89u4fsse8495ccl/view"
+      }
+    ],
+    "note": "The original Drive link returned a 404 error.",
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "tipjar-reads",
+    "name": "TipJar Reads",
+    "description": "Explore paying for a single article through a Fiber channel.",
+    "category": "Media and Creator Economy",
+    "demoUrl": null,
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": null,
+    "links": [],
+    "note": "No demo link in the roundup."
+  },
+  {
+    "id": "tsunagu",
+    "name": "Tsunagu",
+    "description": "Take tips, sell products and charge for file access from one creator page.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://youtu.be/JaTzPh3D4kc",
+    "websiteUrl": "https://mytsunagu.online",
+    "repositoryUrl": "https://github.com/Pratiikpy/tsunagu",
+    "logo": "/logos/186.webp",
+    "logoSource": "https://raw.githubusercontent.com/Pratiikpy/tsunagu/db44aa661e025b3f813fe5bb6f7d4d35ee359d7b/apps/web/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/JaTzPh3D4kc",
+      "id": "JaTzPh3D4kc"
+    },
+    "links": [
+      {
+        "label": "Project on X",
+        "url": "https://x.com/usetsunagu"
+      },
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/usetsunagu/status/2134983160811372732"
+      }
+    ]
+  },
+  {
+    "id": "worldshuffle",
+    "name": "WorldShuffle",
+    "description": "Switch between live hosts and pay for each viewing experience separately.",
+    "category": "Media and Creator Economy",
+    "demoUrl": "https://worldshuffle-live.netlify.app/clips/demo.mp4",
+    "websiteUrl": "https://worldshuffle-live.netlify.app/",
+    "repositoryUrl": null,
+    "logo": "/logos/187.webp",
+    "logoSource": "https://worldshuffle-live.netlify.app/favicon.svg",
+    "watch": {
+      "kind": "file",
+      "platform": "Project",
+      "url": "https://worldshuffle-live.netlify.app/clips/demo.mp4"
+    },
+    "links": [],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "cartly",
+    "name": "Cartly",
+    "description": "Sell software and digital goods through shareable payment links.",
+    "category": "Merchant Payments and POS",
+    "demoUrl": "https://x.com/iamyoungjohnn/status/2133989344692080993",
+    "websiteUrl": "https://cartly.incepture.dev",
+    "repositoryUrl": "https://github.com/deyoungjohn/cartly",
+    "logo": "/logos/188.webp",
+    "logoSource": "https://raw.githubusercontent.com/deyoungjohn/cartly/f45d06395ddc8ef96e9aee9cea050226fd92b88e/src/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "X",
+      "url": "https://x.com/iamyoungjohnn/status/2133989344692080993",
+      "id": "2133989344692080993"
+    },
+    "links": []
+  },
+  {
+    "id": "clink-merchant-pos",
+    "name": "Clink (Merchant POS)",
+    "description": "Turn a smartphone into a point of sale for in-person payments.",
+    "category": "Merchant Payments and POS",
+    "demoUrl": "https://youtu.be/7B1JExqVPUo",
+    "websiteUrl": "https://useclink.xyz",
+    "repositoryUrl": null,
+    "logo": "/logos/189.webp",
+    "logoSource": "https://useclink.xyz/assets/favicon-CEkbEylV.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/7B1JExqVPUo",
+      "id": "7B1JExqVPUo"
+    },
+    "links": [
+      {
+        "label": "Interactive demo",
+        "url": "https://useclink.xyz/demo"
+      }
+    ]
+  },
+  {
+    "id": "cupshift",
+    "name": "Cupshift",
+    "description": "Buy someone a coffee and track redemption and delivery using Fiber receipts.",
+    "category": "Merchant Payments and POS",
+    "demoUrl": "https://soho7895-blip.github.io/cupshift/media/cupshift.mp4",
+    "websiteUrl": "https://soho7895-blip.github.io/cupshift/",
+    "repositoryUrl": "https://github.com/soho7895-blip/cupshift",
+    "logo": "/logos/190.webp",
+    "logoSource": "https://soho7895-blip.github.io/cupshift/cup.svg",
+    "watch": {
+      "kind": "file",
+      "platform": "Project",
+      "url": "https://soho7895-blip.github.io/cupshift/media/cupshift.mp4"
+    },
+    "links": []
+  },
+  {
+    "id": "droppay",
+    "name": "DropPay",
+    "description": "Sell digital resources and unlock downloads after payment.",
+    "category": "Merchant Payments and POS",
+    "demoUrl": null,
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/Jumcee/droppay-zura",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "X",
+      "url": "https://x.com/futhmah456/status/2134678023882658079",
+      "id": "2134678023882658079"
+    },
+    "links": [],
+    "note": "Additional video from the developer. No demo link in the roundup."
+  },
+  {
+    "id": "fatropay",
+    "name": "Fatropay",
+    "description": "Let customers buy digital downloads, usage credits and custom work.",
+    "category": "Merchant Payments and POS",
+    "demoUrl": "https://youtu.be/e8Cyp5OkU-s",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/e8Cyp5OkU-s",
+      "id": "e8Cyp5OkU-s"
+    },
+    "links": []
+  },
+  {
+    "id": "fiber-checkout-fiat-to-ckb",
+    "name": "Fiber Checkout (Fiat-to-CKB)",
+    "description": "Explore checkout in local currency with settlement in CKB over Fiber.",
+    "category": "Merchant Payments and POS",
+    "demoUrl": "https://youtube.com/shorts/CMz3sqMQiM4",
+    "websiteUrl": "https://fiber-checkout-delta.vercel.app",
+    "repositoryUrl": "https://github.com/Imdavyking/fiber-checkout",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtube.com/shorts/CMz3sqMQiM4",
+      "id": "CMz3sqMQiM4"
+    },
+    "links": []
+  },
+  {
+    "id": "fiber-checkout-indonesian-cashier",
+    "name": "Fiber Checkout (Indonesian Cashier)",
+    "description": "Indonesian sellers can generate invoices from a preset price list.",
+    "category": "Merchant Payments and POS",
+    "demoUrl": "https://github.com/hadidzn/fiber-checkout-demo/blob/main/fiber-checkout-demo-video.mp4",
+    "websiteUrl": "https://hadidzn.github.io/fiber-checkout-demo/",
+    "repositoryUrl": "https://github.com/hadidzn/fiber-checkout-demo",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "external",
+      "platform": "GitHub",
+      "url": "https://github.com/hadidzn/fiber-checkout-demo/blob/main/fiber-checkout-demo-video.mp4"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/cryptoghost30_/status/2134271737294705112"
+      }
+    ]
+  },
+  {
+    "id": "fiber-paylink",
+    "name": "Fiber PayLink",
+    "description": "Create shareable checkout links for a small business.",
+    "category": "Merchant Payments and POS",
+    "demoUrl": "https://github.com/masboyalexandria/fiber-paylink/blob/main/demo/fiber-paylink-demo.mp4",
+    "websiteUrl": "https://fiber-paylink.vercel.app",
+    "repositoryUrl": "https://github.com/masboyalexandria/fiber-paylink",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "external",
+      "platform": "GitHub",
+      "url": "https://github.com/masboyalexandria/fiber-paylink/blob/main/demo/fiber-paylink-demo.mp4"
+    },
+    "links": []
+  },
+  {
+    "id": "fiberpay-hosted-checkout",
+    "name": "FiberPay (Hosted Checkout)",
+    "description": "Accept payments from Fiber wallets through a hosted checkout.",
+    "category": "Merchant Payments and POS",
+    "demoUrl": "https://raw.githubusercontent.com/Alfonova-Node/fiberpay/master/video/demo_fiberpay.mp4",
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/Alfonova-Node/fiberpay",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "file",
+      "platform": "GitHub",
+      "url": "https://raw.githubusercontent.com/Alfonova-Node/fiberpay/master/video/demo_fiberpay.mp4"
+    },
+    "links": [
+      {
+        "label": "Project site · unavailable",
+        "url": "https://fiberpay.alfonodes.cc.cd"
+      }
+    ]
+  },
+  {
+    "id": "fiberpay-stablecoin-checkout",
+    "name": "FiberPay (Stablecoin Checkout)",
+    "description": "Small merchants can collect stablecoin payments with links and QR codes.",
+    "category": "Merchant Payments and POS",
+    "demoUrl": "https://youtu.be/1tPiTHnuFi4",
+    "websiteUrl": "https://mohamedrabea104.github.io/fiberpay-demo/",
+    "repositoryUrl": "https://github.com/mohamedrabea104/fiberpay-demo",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/1tPiTHnuFi4",
+      "id": "1tPiTHnuFi4"
+    },
+    "links": []
+  },
+  {
+    "id": "fibertill",
+    "name": "FiberTill",
+    "description": "Create Fiber payment links for freelance work and online sales.",
+    "category": "Merchant Payments and POS",
+    "demoUrl": "https://youtu.be/kX6uppH3Qs8",
+    "websiteUrl": "https://mohammad-modares.github.io/fiber-till/",
+    "repositoryUrl": "https://github.com/mohammad-modares/fiber-till",
+    "logo": "/logos/198.webp",
+    "logoSource": "https://mohammad-modares.github.io/fiber-till/",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/kX6uppH3Qs8",
+      "id": "kX6uppH3Qs8"
+    },
+    "links": [],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "market-mode",
+    "name": "Market Mode",
+    "description": "Match merchandise payments to order pickup at an event.",
+    "category": "Merchant Payments and POS",
+    "demoUrl": "https://youtu.be/CXkh-iw-YZA",
+    "websiteUrl": "https://market-mode.dolepee.com/",
+    "repositoryUrl": "https://github.com/dolepee/market-mode",
+    "logo": "/logos/199.webp",
+    "logoSource": "https://raw.githubusercontent.com/dolepee/market-mode/5d620084bbb16caba186eb7bdb60e860cdc452b7/app/web/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/CXkh-iw-YZA",
+      "id": "CXkh-iw-YZA"
+    },
+    "links": [
+      {
+        "label": "Walkthrough",
+        "url": "https://market-mode.dolepee.com/walkthrough/"
+      },
+      {
+        "label": "Sample report",
+        "url": "https://market-mode.dolepee.com/report/"
+      }
+    ]
+  },
+  {
+    "id": "warung-pay-vendor-cashier",
+    "name": "Warung Pay (Vendor Cashier)",
+    "description": "Small vendors can take QR payments at the counter.",
+    "category": "Merchant Payments and POS",
+    "demoUrl": "https://youtu.be/WTQmJIY1Y4o",
+    "websiteUrl": "https://warungpay.duckdns.org",
+    "repositoryUrl": "https://github.com/iBrainiac/warung-pay",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/WTQmJIY1Y4o",
+      "id": "WTQmJIY1Y4o"
+    },
+    "links": []
+  },
+  {
+    "id": "warungpay-qr-checkout-and-sales-ledger",
+    "name": "WarungPay (QR Checkout and Sales Ledger)",
+    "description": "Take payments by QR code and keep a digital record of each sale.",
+    "category": "Merchant Payments and POS",
+    "demoUrl": "https://warungpay.43.228.213.52.sslip.io/warungpay-demo.mp4?utm_source=chatgpt.com",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": null,
+    "links": [
+      {
+        "label": "Original link · timed out",
+        "url": "https://warungpay.43.228.213.52.sslip.io/warungpay-demo.mp4"
+      }
+    ],
+    "note": "The video host did not respond during review."
+  },
+  {
+    "id": "warungpay-shops-and-caf-s",
+    "name": "WarungPay (Shops and Cafés)",
+    "description": "Accept Fiber payments at Indonesian shops and cafés with a QR code.",
+    "category": "Merchant Payments and POS",
+    "demoUrl": "https://www.youtube.com/watch?v=rI7cejJvpL8",
+    "websiteUrl": "https://warungpay-demo.netlify.app/",
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=rI7cejJvpL8",
+      "id": "rI7cejJvpL8"
+    },
+    "links": []
+  },
+  {
+    "id": "adglance",
+    "name": "AdGlance",
+    "description": "Test adverts with real viewers and pay them for their feedback.",
+    "category": "SaaS and Business Tools",
+    "demoUrl": "https://adglance.netlify.app/#demo",
+    "websiteUrl": "https://adglance.netlify.app/",
+    "repositoryUrl": "https://github.com/Crackdevs/AdGlance",
+    "logo": "/logos/203.webp",
+    "logoSource": "https://raw.githubusercontent.com/Crackdevs/AdGlance/11fafdfa6aef20c21ae42241f04c74c1fde1ee5c/web/mark.svg",
+    "watch": {
+      "kind": "external",
+      "platform": "Project",
+      "url": "https://adglance.netlify.app/#demo"
+    },
+    "links": [],
+    "logoStyle": "onLight"
+  },
+  {
+    "id": "applybond",
+    "name": "ApplyBond",
+    "description": "Explore refundable job application deposits as a way to limit automated spam.",
+    "category": "SaaS and Business Tools",
+    "demoUrl": "https://drive.google.com/file/d/1DCBs3OijIC3rLfno7maGPibDCO_2bbo5/view",
+    "websiteUrl": "https://applybond.vercel.app",
+    "repositoryUrl": "https://github.com/EmmanuelAyanleye/applybond",
+    "logo": "/logos/204.webp",
+    "logoSource": "https://raw.githubusercontent.com/EmmanuelAyanleye/applybond/ea5cc520554b1fd73eeca0042ec52602f9e80571/web/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1DCBs3OijIC3rLfno7maGPibDCO_2bbo5/view",
+      "id": "1DCBs3OijIC3rLfno7maGPibDCO_2bbo5"
+    },
+    "links": []
+  },
+  {
+    "id": "cetakdulu",
+    "name": "CetakDulu",
+    "description": "Upload and pay for campus printing before picking up your documents.",
+    "category": "SaaS and Business Tools",
+    "demoUrl": "https://youtu.be/LFNHTOE3qL0",
+    "websiteUrl": "https://agitdut.github.io/cetakdulu/",
+    "repositoryUrl": "https://github.com/agitdut/cetakdulu",
+    "logo": "/logos/205.webp",
+    "logoSource": "https://agitdut.github.io/cetakdulu/",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/LFNHTOE3qL0",
+      "id": "LFNHTOE3qL0"
+    },
+    "links": []
+  },
+  {
+    "id": "fiberbounty",
+    "name": "FiberBounty",
+    "description": "Connect with independent testers and reward accepted bug reports.",
+    "category": "SaaS and Business Tools",
+    "demoUrl": "https://drive.google.com/drive/folders/1Ei9EARAz6OK7e9AQ9lJAnAxewWEaFS1L?utm_source=chatgpt.com",
+    "websiteUrl": "https://fiberbounty.vercel.app",
+    "repositoryUrl": "https://github.com/jedi-dtechmaker/fiberBounty",
+    "logo": "/logos/206.webp",
+    "logoSource": "https://raw.githubusercontent.com/jedi-dtechmaker/fiberBounty/17ff53e1054ffea398ccb19f2bee37f252c31e68/public/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1d78Ft-rRWP-nu6ONLfrus3nNoc2ViMg3/view",
+      "id": "1d78Ft-rRWP-nu6ONLfrus3nNoc2ViMg3"
+    },
+    "links": [
+      {
+        "label": "Demo folder",
+        "url": "https://drive.google.com/drive/folders/1Ei9EARAz6OK7e9AQ9lJAnAxewWEaFS1L"
+      },
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/jedi_Dtechmaker/status/2134958776646021592"
+      }
+    ]
+  },
+  {
+    "id": "fidela",
+    "name": "Fidela",
+    "description": "Use refundable deposits to discourage low-quality bug bounty submissions.",
+    "category": "SaaS and Business Tools",
+    "demoUrl": "https://youtu.be/wiZfqPjkV9o",
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/SamuelDharshi/Fidela",
+    "logo": "/logos/207.webp",
+    "logoSource": "https://raw.githubusercontent.com/SamuelDharshi/Fidela/693db5fc4d56c3eb629d731c209a9b4ea33709f3/src/app/icon.png",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/wiZfqPjkV9o",
+      "id": "wiZfqPjkV9o"
+    },
+    "links": [
+      {
+        "label": "Project site · unavailable",
+        "url": "https://irrevocable-darell-martyrly.ngrok-free.dev/"
+      }
+    ]
+  },
+  {
+    "id": "fotolista",
+    "name": "FotoLista",
+    "description": "Preview product photos for free and pay to export high-resolution files.",
+    "category": "SaaS and Business Tools",
+    "demoUrl": "https://github.com/Mc3yohan/fotolista-fiber/releases/download/v2.0.0/fotolista_fiber_demo_v3_1080p.mp4",
+    "websiteUrl": "https://fotolista-fiber.onrender.com",
+    "repositoryUrl": "https://github.com/Mc3yohan/fotolista-fiber",
+    "logo": "/logos/208.webp",
+    "logoSource": "https://fotolista-fiber.onrender.com/favicon.ico",
+    "watch": {
+      "kind": "file",
+      "platform": "GitHub",
+      "url": "https://github.com/Mc3yohan/fotolista-fiber/releases/download/v2.0.0/fotolista_fiber_demo_v3_1080p.mp4"
+    },
+    "links": []
+  },
+  {
+    "id": "frictionless",
+    "name": "Frictionless",
+    "description": "Pay first-time users to test a product and flag where they get stuck.",
+    "category": "SaaS and Business Tools",
+    "demoUrl": "https://youtu.be/_k2YRTJRnnY",
+    "websiteUrl": "https://frictionless.chrismg.dev/",
+    "repositoryUrl": "https://github.com/officialcmg/frictionless",
+    "logo": "/logos/209.webp",
+    "logoSource": "https://frictionless.chrismg.dev/",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/_k2YRTJRnnY",
+      "id": "_k2YRTJRnnY"
+    },
+    "links": [],
+    "logoStyle": "onLight"
+  },
+  {
+    "id": "gonaki",
+    "name": "Gonaki",
+    "description": "Farmers can buy a satellite assessment of their fields one scan at a time.",
+    "category": "SaaS and Business Tools",
+    "demoUrl": "https://drive.google.com/file/d/1Lg3v0MnJFiWQxa1tveI9a_ABKpremK43/view",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1Lg3v0MnJFiWQxa1tveI9a_ABKpremK43/view",
+      "id": "1Lg3v0MnJFiWQxa1tveI9a_ABKpremK43"
+    },
+    "links": []
+  },
+  {
+    "id": "layerpass",
+    "name": "LayerPass",
+    "description": "Reserve, pay for and access shared equipment at a makerspace.",
+    "category": "SaaS and Business Tools",
+    "demoUrl": "https://stordkled.github.io/layerpass/watch.html",
+    "websiteUrl": "https://stordkled.github.io/layerpass/",
+    "repositoryUrl": "https://github.com/stordkled/layerpass",
+    "logo": "/logos/211.webp",
+    "logoSource": "https://stordkled.github.io/layerpass/",
+    "watch": {
+      "kind": "external",
+      "platform": "Project",
+      "url": "https://stordkled.github.io/layerpass/watch.html"
+    },
+    "links": [],
+    "logoStyle": "onLight"
+  },
+  {
+    "id": "mergemint",
+    "name": "MergeMint",
+    "description": "Attach a funded bounty directly to a GitHub issue.",
+    "category": "SaaS and Business Tools",
+    "demoUrl": "https://youtu.be/Vd9CBR-wtqA",
+    "websiteUrl": "https://merge-mint.vercel.app",
+    "repositoryUrl": "https://github.com/Prithiv04/MergeMint",
+    "logo": "/logos/212.webp",
+    "logoSource": "https://merge-mint.vercel.app",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/Vd9CBR-wtqA",
+      "id": "Vd9CBR-wtqA"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/prddparker/status/2132406480854987138"
+      }
+    ]
+  },
+  {
+    "id": "proba",
+    "name": "Proba",
+    "description": "Reward people for completing verified steps while testing an app.",
+    "category": "SaaS and Business Tools",
+    "demoUrl": "https://youtu.be/u2zxTSj4gsg",
+    "websiteUrl": "https://proba.fyi",
+    "repositoryUrl": "https://github.com/EmadQureshiKhi/Proba",
+    "logo": "/logos/213.webp",
+    "logoSource": "https://raw.githubusercontent.com/EmadQureshiKhi/Proba/4e58b8c2f86743354f5f414b534c1acf0aaafdfb/apps/web/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/u2zxTSj4gsg",
+      "id": "u2zxTSj4gsg"
+    },
+    "links": [
+      {
+        "label": "Project on X",
+        "url": "https://x.com/TryProba"
+      },
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/TryProba/status/2133916625434730504"
+      },
+      {
+        "label": "Nervos Talk discussion",
+        "url": "https://talk.nervos.org/t/proba-get-paid-to-test-apps-or-get-real-testers-for-yours-live-on-ckb-mainnet-ckb/11510"
+      },
+      {
+        "label": "Testnet",
+        "url": "https://testnet.proba.fyi"
+      },
+      {
+        "label": "Directory",
+        "url": "https://ckbdapps.com/en/projects/proba"
+      },
+      {
+        "label": "Interactive demo",
+        "url": "https://demo.proba.fyi"
+      }
+    ]
+  },
+  {
+    "id": "proofdesk",
+    "name": "Proofdesk",
+    "description": "Verify a bug report with a proof before paying to reveal its details.",
+    "category": "SaaS and Business Tools",
+    "demoUrl": "https://youtu.be/gKThXzJ9c4o",
+    "websiteUrl": null,
+    "repositoryUrl": "https://github.com/Ridwannurudeen/proofdesk",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/gKThXzJ9c4o",
+      "id": "gKThXzJ9c4o"
+    },
+    "links": [
+      {
+        "label": "Project site · unavailable",
+        "url": "https://proofdesk.gudman.xyz/"
+      }
+    ]
+  },
+  {
+    "id": "proofsla",
+    "name": "ProofSLA",
+    "description": "Back API and AI service guarantees with payments and conditional rebates.",
+    "category": "SaaS and Business Tools",
+    "demoUrl": "https://youtu.be/hM9chWfckFQ",
+    "websiteUrl": "https://proofsla-chi.vercel.app",
+    "repositoryUrl": "https://github.com/n1shanthb/proofsla",
+    "logo": "/logos/215.webp",
+    "logoSource": "https://raw.githubusercontent.com/n1shanthb/proofsla/f4b3e4ff4e270181d13e657b986d02afa186f38f/apps/web/public/brand/logo.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/hM9chWfckFQ",
+      "id": "hM9chWfckFQ"
+    },
+    "links": []
+  },
+  {
+    "id": "showup-shop-appointments",
+    "name": "ShowUp (Shop Appointments)",
+    "description": "Small shops can request refundable deposits to reduce missed appointments.",
+    "category": "SaaS and Business Tools",
+    "demoUrl": "https://youtu.be/0ohMj9VX4kw",
+    "websiteUrl": "https://showup-fiber.netlify.app/",
+    "repositoryUrl": "https://github.com/ChangYingdi/showup-fiber",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/0ohMj9VX4kw",
+      "id": "0ohMj9VX4kw"
+    },
+    "links": []
+  },
+  {
+    "id": "sitecalc-pay",
+    "name": "SiteCalc Pay",
+    "description": "Generate construction estimates and pay for each report individually.",
+    "category": "SaaS and Business Tools",
+    "demoUrl": "https://youtu.be/R2wDbgou6Ew",
+    "websiteUrl": "https://sitecalc-pay.onrender.com",
+    "repositoryUrl": "https://github.com/Skylord1222A/sitecalc-pay",
+    "logo": "/logos/217.webp",
+    "logoSource": "https://raw.githubusercontent.com/Skylord1222A/sitecalc-pay/7cda0864241a7250895d872efc2150f5ca5d0d9c/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/R2wDbgou6Ew",
+      "id": "R2wDbgou6Ew"
+    },
+    "links": []
+  },
+  {
+    "id": "two-cents",
+    "name": "Two Cents",
+    "description": "Get feedback from first-time users and reward approved submissions.",
+    "category": "SaaS and Business Tools",
+    "demoUrl": "https://youtu.be/_uHGvHOJaQg",
+    "websiteUrl": "https://two-cents.duckdns.org/",
+    "repositoryUrl": "https://github.com/Sanchay117/two-cents",
+    "logo": "/logos/218.webp",
+    "logoSource": "https://raw.githubusercontent.com/Sanchay117/two-cents/956957254ed17cb87b7ac0b5ed25dccc391d24fe/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/_uHGvHOJaQg",
+      "id": "_uHGvHOJaQg"
+    },
+    "links": []
+  },
+  {
+    "id": "fareflow",
+    "name": "FareFlow",
+    "description": "Explore payments between passengers, drivers and fuel stations in Nigeria.",
+    "category": "Travel and Mobility",
+    "demoUrl": "https://vimeo.com/user267077820/fareflow?share=copy",
+    "websiteUrl": "https://fareflow-two.vercel.app",
+    "repositoryUrl": "https://github.com/Victor-Okenwa/fareflow",
+    "logo": "/logos/219.webp",
+    "logoSource": "https://raw.githubusercontent.com/Victor-Okenwa/fareflow/57b82f496ca17369b423c8571846c35aa1075fd8/public/assets/brand/logo.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "Vimeo",
+      "url": "https://vimeo.com/user267077820/fareflow?share=copy",
+      "id": "1256441820"
+    },
+    "links": []
+  },
+  {
+    "id": "karcis",
+    "name": "KARCIS",
+    "description": "Split a single street parking fee between recipients in Indonesian cities.",
+    "category": "Travel and Mobility",
+    "demoUrl": "https://youtu.be/tCHCenGZP5Y",
+    "websiteUrl": "https://karcis.prashantthakur.dev",
+    "repositoryUrl": "https://github.com/Prashant-thakur77/karcis",
+    "logo": "/logos/220.webp",
+    "logoSource": "https://raw.githubusercontent.com/Prashant-thakur77/karcis/4bae15e4b2f24aa9e0de909cd6da75667208b3a7/apps/web/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/tCHCenGZP5Y",
+      "id": "tCHCenGZP5Y"
+    },
+    "links": []
+  },
+  {
+    "id": "tarmachold",
+    "name": "TarmacHold",
+    "description": "Airlines can set refreshment allowances for passengers during flight delays.",
+    "category": "Travel and Mobility",
+    "demoUrl": "https://www.youtube.com/watch?v=kAq_Bt-UMHg",
+    "websiteUrl": "https://hackathon.creativegrace.tech/tarmachold/",
+    "repositoryUrl": "https://github.com/DrDanielGrace/tarmachold",
+    "logo": "/logos/221.webp",
+    "logoSource": "https://raw.githubusercontent.com/DrDanielGrace/tarmachold/c4cc7d7f0c0cd301938b09bce660f359ce76d188/public-live/apple-touch-icon.png",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=kAq_Bt-UMHg",
+      "id": "kAq_Bt-UMHg"
+    },
+    "links": [
+      {
+        "label": "Café view",
+        "url": "https://hackathon.creativegrace.tech/tarmachold/?view=cafe"
+      }
+    ]
+  },
+  {
+    "id": "transit",
+    "name": "Transit",
+    "description": "Hold a courier’s fee in advance and release it when the parcel is received.",
+    "category": "Travel and Mobility",
+    "demoUrl": "https://drive.google.com/drive/folders/1OyATpILArtAvu4fJIKK8hVlgwffYilET?utm_source=chatgpt.com",
+    "websiteUrl": null,
+    "repositoryUrl": null,
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1HD5V-6o6afNMO24DH6OJsnX8VwOgM0UA/view",
+      "id": "1HD5V-6o6afNMO24DH6OJsnX8VwOgM0UA"
+    },
+    "links": [
+      {
+        "label": "Demo folder",
+        "url": "https://drive.google.com/drive/folders/1OyATpILArtAvu4fJIKK8hVlgwffYilET"
+      }
+    ]
+  },
+  {
+    "id": "chargetap",
+    "name": "ChargeTap",
+    "description": "Charge your phone at a public station and pay by the minute.",
+    "category": "Utilities and Connectivity",
+    "demoUrl": "https://drive.google.com/file/d/1jZcpZCYBCm3orJDX8L2FuK7DhbNK5XS4/view",
+    "websiteUrl": "https://chargetap.vercel.app",
+    "repositoryUrl": "https://github.com/LucentLabss/chargetap",
+    "logo": "/logos/223.webp",
+    "logoSource": "https://raw.githubusercontent.com/LucentLabss/chargetap/6d77c23e99396ce672baa03158da4cb0d5e4911d/charging-simulator/public/icons/icon-192.png",
+    "watch": {
+      "kind": "embed",
+      "platform": "Google Drive",
+      "url": "https://drive.google.com/file/d/1jZcpZCYBCm3orJDX8L2FuK7DhbNK5XS4/view",
+      "id": "1jZcpZCYBCm3orJDX8L2FuK7DhbNK5XS4"
+    },
+    "links": []
+  },
+  {
+    "id": "compound-light",
+    "name": "Compound Light",
+    "description": "Split the cost of a shared generator based on each household’s usage.",
+    "category": "Utilities and Connectivity",
+    "demoUrl": "https://youtu.be/sT2e7eap9KY",
+    "websiteUrl": "https://compound-light.onrender.com",
+    "repositoryUrl": "https://github.com/Godson-droid/compound-light",
+    "logo": "/logos/224.webp",
+    "logoSource": "https://compound-light.onrender.com/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/sT2e7eap9KY",
+      "id": "sT2e7eap9KY"
+    },
+    "links": []
+  },
+  {
+    "id": "fibup",
+    "name": "Fibup",
+    "description": "Buy prepaid airtime, data bundles, electricity tokens and other digital goods.",
+    "category": "Utilities and Connectivity",
+    "demoUrl": "https://youtu.be/_yj4TL2T3vU",
+    "websiteUrl": "https://fibup.backr.site",
+    "repositoryUrl": "https://github.com/chukwuma619/fibup",
+    "logo": "/logos/225.webp",
+    "logoSource": "https://fibup.backr.site",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/_yj4TL2T3vU",
+      "id": "_yj4TL2T3vU"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/ebubedev/status/2133206866742161439"
+      }
+    ]
+  },
+  {
+    "id": "karto",
+    "name": "Karto",
+    "description": "Use CKB to top up airtime and pay utility bills in a browser.",
+    "category": "Utilities and Connectivity",
+    "demoUrl": "https://youtu.be/HGgsEJ0WfWo",
+    "websiteUrl": "https://karto.timidan.xyz",
+    "repositoryUrl": "https://github.com/Timidan/karto",
+    "logo": "/logos/226.webp",
+    "logoSource": "https://raw.githubusercontent.com/Timidan/karto/ee10fe45ac3417806a20c1f56bdadcc4f4e5ee16/frontend/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/HGgsEJ0WfWo",
+      "id": "HGgsEJ0WfWo"
+    },
+    "links": []
+  },
+  {
+    "id": "kioskpulse",
+    "name": "KioskPulse",
+    "description": "Solar kiosks can bill customers for the time spent charging a phone.",
+    "category": "Utilities and Connectivity",
+    "demoUrl": "https://youtu.be/5J7UjzKR9YA",
+    "websiteUrl": "https://kioskpulse.vercel.app",
+    "repositoryUrl": "https://github.com/Tolex081/kioskpulse",
+    "logo": "/logos/227.webp",
+    "logoSource": "https://raw.githubusercontent.com/Tolex081/kioskpulse/441eb6c9215981966dd3a62ad08bac36f5493bc5/apps/web/public/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/5J7UjzKR9YA",
+      "id": "5J7UjzKR9YA"
+    },
+    "links": []
+  },
+  {
+    "id": "lightkey",
+    "name": "LightKey",
+    "description": "Retail agents buy unlock codes for pay-as-you-go solar equipment.",
+    "category": "Utilities and Connectivity",
+    "demoUrl": "https://youtu.be/FZa2TVreYUc",
+    "websiteUrl": "https://lightkey-production.up.railway.app",
+    "repositoryUrl": "https://github.com/martinvibes/lightkey",
+    "logo": "/logos/228.webp",
+    "logoSource": "https://raw.githubusercontent.com/martinvibes/lightkey/ae4ce8572655c67b64aa23f018397f194958bd47/app/src/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/FZa2TVreYUc",
+      "id": "FZa2TVreYUc"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/martin_tech21/status/2134928617654411313"
+      },
+      {
+        "label": "Documentation",
+        "url": "https://lightkey-production.up.railway.app/docs"
+      }
+    ]
+  },
+  {
+    "id": "perbyte",
+    "name": "PerByte",
+    "description": "Households share spare internet bandwidth and earn a payment per megabyte.",
+    "category": "Utilities and Connectivity",
+    "demoUrl": "https://youtu.be/TF2HQ_bbHcA",
+    "websiteUrl": "https://52-65-209-103.sslip.io",
+    "repositoryUrl": "https://github.com/jatinvats123/PerByte",
+    "logo": "/logos/229.webp",
+    "logoSource": "https://raw.githubusercontent.com/jatinvats123/PerByte/3149e36f43d671c29f9d3115d18c9b1c415ff032/apps/web/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/TF2HQ_bbHcU",
+      "id": "TF2HQ_bbHcU"
+    },
+    "links": [
+      {
+        "label": "Original link · unavailable",
+        "url": "https://youtu.be/TF2HQ_bbHcA"
+      }
+    ],
+    "note": "The original video was unavailable. This demo comes from the project README."
+  },
+  {
+    "id": "recehnet",
+    "name": "RecehNet",
+    "description": "Small businesses in Indonesia can sell Wi-Fi access by the minute.",
+    "category": "Utilities and Connectivity",
+    "demoUrl": "https://youtu.be/72dDkxSWbbE",
+    "websiteUrl": "https://recehnet.vercel.app",
+    "repositoryUrl": "https://github.com/ferdizi/recehnet-real",
+    "logo": null,
+    "logoSource": null,
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/72dDkxSWbbE",
+      "id": "72dDkxSWbbE"
+    },
+    "links": [
+      {
+        "label": "Testnet",
+        "url": "https://recehnet-real.vercel.app/?role=merchant"
+      }
+    ]
+  },
+  {
+    "id": "wattify",
+    "name": "Wattify",
+    "description": "Explore small, recurring electricity payments tied to household usage in Nigeria.",
+    "category": "Utilities and Connectivity",
+    "demoUrl": "https://youtu.be/xD9HCOc-kfc",
+    "websiteUrl": "https://wattify.up.railway.app",
+    "repositoryUrl": "https://github.com/NueloSE/wattify",
+    "logo": "/logos/231.webp",
+    "logoSource": "https://raw.githubusercontent.com/NueloSE/wattify/c62b92a4af20ced127d0ec6b4f360b562b49b6d2/apps/web/src/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/xD9HCOc-kfc",
+      "id": "xD9HCOc-kfc"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/isNuelo/status/2134644893033419079"
+      }
+    ]
+  },
+  {
+    "id": "etra",
+    "name": "etra",
+    "description": "Pay friends or merchants using their username.",
+    "category": "Wallets and Personal Finance",
+    "demoUrl": "https://youtu.be/zNBYA50JLLY",
+    "websiteUrl": "https://kugo-fiber.vercel.app",
+    "repositoryUrl": "https://github.com/bamiebot-maker/etra",
+    "logo": "/logos/232.webp",
+    "logoSource": "https://raw.githubusercontent.com/bamiebot-maker/etra/263ff0a2cd821fef5b1a87de90a9f1ade70ec06c/public/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/zNBYA50JLLY",
+      "id": "zNBYA50JLLY"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/Keot_jem/status/2136078996777377844"
+      }
+    ]
+  },
+  {
+    "id": "flickpay",
+    "name": "FlickPay",
+    "description": "Create a disposable payment card with a spending limit for a person or AI agent.",
+    "category": "Wallets and Personal Finance",
+    "demoUrl": "https://www.loom.com/share/7e3ef859b4914527b6a4f576b551fe2e",
+    "websiteUrl": "https://flickpay.vercel.app",
+    "repositoryUrl": "https://github.com/med4ka/flickpay",
+    "logo": "/logos/233.webp",
+    "logoSource": "https://flickpay.vercel.app/",
+    "watch": {
+      "kind": "embed",
+      "platform": "Loom",
+      "url": "https://www.loom.com/share/7e3ef859b4914527b6a4f576b551fe2e",
+      "id": "7e3ef859b4914527b6a4f576b551fe2e"
+    },
+    "links": [],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "kivo",
+    "name": "Kivo",
+    "description": "Set household spending rules and allowances in a family wallet with passkeys.",
+    "category": "Wallets and Personal Finance",
+    "demoUrl": "https://youtu.be/XiDAkUbciTQ",
+    "websiteUrl": "https://kivo-ashen.vercel.app",
+    "repositoryUrl": "https://github.com/kaelah971/kivo",
+    "logo": "/logos/234.webp",
+    "logoSource": "https://raw.githubusercontent.com/kaelah971/kivo/378bd2722e925144c1588a300559998938a11026/src/app/icon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/XiDAkUbciTQ",
+      "id": "XiDAkUbciTQ"
+    },
+    "links": []
+  },
+  {
+    "id": "oppalix",
+    "name": "Oppalix",
+    "description": "Explore trading digital assets directly through Fiber payment channels.",
+    "category": "Wallets and Personal Finance",
+    "demoUrl": "https://youtu.be/N71U5o8t-KQ",
+    "websiteUrl": "https://oppalix.felabs.dev",
+    "repositoryUrl": "https://github.com/Felabs1/Oppalix",
+    "logo": "/logos/235.webp",
+    "logoSource": "https://oppalix.felabs.dev/",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/N71U5o8t-KQ",
+      "id": "N71U5o8t-KQ"
+    },
+    "links": [
+      {
+        "label": "Nervos Talk discussion",
+        "url": "https://talk.nervos.org/t/try-oppalix-swap-ckb-and-cwbtc-on-fiber-testnet/11470"
+      }
+    ],
+    "logoStyle": "onLight"
+  },
+  {
+    "id": "pila",
+    "name": "Pila",
+    "description": "Manage multiple assets in a wallet that handles nodes, channels and keys.",
+    "category": "Wallets and Personal Finance",
+    "demoUrl": "https://youtu.be/fi_bUfgQ0Fs",
+    "websiteUrl": "https://pila.cash",
+    "repositoryUrl": "https://github.com/mira4sol/pila",
+    "logo": "/logos/236.webp",
+    "logoSource": "https://raw.githubusercontent.com/mira4sol/pila/22cf88f0ac416059dd458f9c8ff5a57f5ec67513/client/public/icon-512x512.png",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/fi_bUfgQ0Fs",
+      "id": "fi_bUfgQ0Fs"
+    },
+    "links": []
+  },
+  {
+    "id": "restante",
+    "name": "Restante",
+    "description": "Send a payment to someone offline so they can claim it when they reconnect.",
+    "category": "Wallets and Personal Finance",
+    "demoUrl": "https://youtu.be/D7X_CQMNHpQ",
+    "websiteUrl": "https://restante-nu.vercel.app",
+    "repositoryUrl": "https://github.com/0xkinno/restante",
+    "logo": "/logos/237.webp",
+    "logoSource": "https://raw.githubusercontent.com/0xkinno/restante/c2db9dd13f6a6e595cf41870597ebe28519d1aa6/apps/web/public/brand/mark.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/D7X_CQMNHpQ",
+      "id": "D7X_CQMNHpQ"
+    },
+    "links": [],
+    "logoStyle": "onLight"
+  },
+  {
+    "id": "swiftlet",
+    "name": "Swiftlet",
+    "description": "Send small payments to your community from an AI chat wallet.",
+    "category": "Wallets and Personal Finance",
+    "demoUrl": "https://youtu.be/bVH73y9o3b4",
+    "websiteUrl": "https://swiftlet.vercel.app",
+    "repositoryUrl": "https://github.com/rikokurnia/swiftlet",
+    "logo": "/logos/238.webp",
+    "logoSource": "https://raw.githubusercontent.com/rikokurnia/swiftlet/9558ded7b28bda582e806a0430358e7a30b33d16/public/Swiftlet/brand/swiftlet.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/bVH73y9o3b4",
+      "id": "bVH73y9o3b4"
+    },
+    "links": [
+      {
+        "label": "Project post on X",
+        "url": "https://x.com/rkokrnia1/status/2134212830165684632"
+      },
+      {
+        "label": "Nervos Talk discussion",
+        "url": "https://talk.nervos.org/t/swiftlet-send-ckb-by-chat-even-when-the-recipient-is-offline/11509"
+      },
+      {
+        "label": "Guide",
+        "url": "https://swiftlet.vercel.app/guide"
+      }
+    ],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "tap",
+    "name": "Tap",
+    "description": "Turn irregular lump sums into a regular personal allowance.",
+    "category": "Wallets and Personal Finance",
+    "demoUrl": "https://tortipascal5000.wistia.com/s/asyq3f21sx2n8kz",
+    "websiteUrl": "https://app.thetaprotocol.xyz",
+    "repositoryUrl": "https://github.com/Birdmannn/tap",
+    "logo": "/logos/239.webp",
+    "logoSource": "https://raw.githubusercontent.com/Birdmannn/tap/757cd5d53002098cb4d17effdb2195c9c699f78c/public/favicon.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "Wistia",
+      "url": "https://tortipascal5000.wistia.com/s/asyq3f21sx2n8kz",
+      "id": "dfqhvthokp"
+    },
+    "links": [],
+    "logoStyle": "onDark"
+  },
+  {
+    "id": "zitere",
+    "name": "Zitere",
+    "description": "Try a dollar wallet for Nigeria with payments on the Fiber testnet.",
+    "category": "Wallets and Personal Finance",
+    "demoUrl": "https://youtu.be/ifSHbFrljHQ",
+    "websiteUrl": "https://mztacee.github.io/Zitere/",
+    "repositoryUrl": "https://github.com/mztaCee/Zitere",
+    "logo": "/logos/240.webp",
+    "logoSource": "https://raw.githubusercontent.com/mztaCee/Zitere/8fe1558420bc8778f324b928cd76f302472d924c/docs/brand/zitere-mark.svg",
+    "watch": {
+      "kind": "embed",
+      "platform": "YouTube",
+      "url": "https://youtu.be/ifSHbFrljHQ",
+      "id": "ifSHbFrljHQ"
+    },
+    "links": [],
+    "logoStyle": "onDark"
+  }
+]

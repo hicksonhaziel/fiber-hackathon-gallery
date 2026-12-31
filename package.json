@@ -1,0 +1,26 @@
+{
+  "name": "fiber-hackathon-gallery",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Searchable community gallery of Fiber Network hackathon projects",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && node --test && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test",
+    "audit:roundup": "node scripts/audit-roundup.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^6.0.2",
+    "motion": "^15.0.4"
+  },
+  "devDependencies": {
+    "cheerio": "^1.2.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
