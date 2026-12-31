@@ -9,17 +9,21 @@
     "build": "tsc --noEmit && node --test && vite build",
     "preview": "vite preview --host 127.0.0.1",
     "test": "node --test",
+    "test:browser": "node scripts/browser-check.mjs",
     "audit:roundup": "node scripts/audit-roundup.mjs"
   },
   "engines": {
-    "node": ">=22.13"
+    "node": ">=22.18"
   },
   "dependencies": {
     "@fontsource-variable/geist": "^6.0.2",
+    "@vimeo/player": "^2.30.4",
     "motion": "^15.0.4"
   },
   "devDependencies": {
+    "axe-core": "^4.14.1",
     "cheerio": "^1.2.0",
+    "playwright-core": "^1.66.1",
     "typescript": "^7.1.2",
     "vite": "^8.4.6"
   }

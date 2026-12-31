@@ -1,0 +1,75 @@
+# Fiber Hackathon Gallery — listing report
+
+Checked on December 31, 2026 against the [first post of the Nervos Talk roundup](https://talk.nervos.org/t/show-me-the-use-case-fiber-network-product-hackathon-roundup/11600).
+
+The overview says **239 submissions**. Counting each project entry under the 20 category headings gives **240 listings**. The gallery keeps all 240, including projects with the same base name. Row numbers below refer to source order. The website shuffles the cards each time it loads.
+
+[Browse the gallery](https://fiber-hackathon-gallery.vercel.app/) · [Download the project data](https://fiber-hackathon-gallery.vercel.app/projects.json) · [Review the source log](./sources.json) · [Original flyer](https://fiber-hackathon-gallery.vercel.app/art/fiber-hackathon-poster.jpeg)
+
+## Counts by category
+
+| Category | Listings | With source link | Without source link |
+| --- | ---: | ---: | ---: |
+| AI and Agents | 16 | 16 | 0 |
+| Business Finance and Payroll | 13 | 13 | 0 |
+| Community and Fundraising | 5 | 5 | 0 |
+| Compute and Developer Services | 4 | 3 | 1 |
+| Cross-border Payments | 12 | 12 | 0 |
+| Education and Expert Services | 15 | 14 | 1 |
+| Escrow and Secure Transactions | 27 | 27 | 0 |
+| Events and Ticketing | 13 | 13 | 0 |
+| Gaming and Entertainment | 11 | 11 | 0 |
+| Group Payments and Savings | 15 | 14 | 1 |
+| Health and Fitness | 2 | 2 | 0 |
+| Infrastructure and Governance | 5 | 4 | 1 |
+| Insurance and Lending | 7 | 7 | 0 |
+| Marketplaces and Commerce | 10 | 10 | 0 |
+| Media and Creator Economy | 32 | 31 | 1 |
+| Merchant Payments and POS | 15 | 14 | 1 |
+| SaaS and Business Tools | 16 | 16 | 0 |
+| Travel and Mobility | 4 | 4 | 0 |
+| Utilities and Connectivity | 9 | 9 | 0 |
+| Wallets and Personal Finance | 9 | 9 | 0 |
+| **Total** | **240** | **234** | **6** |
+
+## No link in the original listing
+
+Each of these entries has a null demoUrl. Supplementary resources are kept separate.
+
+| Row | Project | Category | Further information |
+| ---: | --- | --- | --- |
+| 35 | [Fiber Sandbox](https://fiber-hackathon-gallery.vercel.app/?project=fiber-sandbox) | Compute and Developer Services | No confirmed resource found. |
+| 58 | [MinuteSettle](https://fiber-hackathon-gallery.vercel.app/?project=minutesettle) | Education and Expert Services | No confirmed resource found. |
+| 122 | [DiCoBa](https://fiber-hackathon-gallery.vercel.app/?project=dicoba) | Group Payments and Savings | [Builder’s introduction on Nervos Talk](https://talk.nervos.org/t/introducing-dicoba-bringing-millions-of-community-bank-savers-onto-nervos-ckb-and-the-fiber-network/11605) |
+| 134 | [FiberGate (API Payments)](https://fiber-hackathon-gallery.vercel.app/?project=fibergate-api-payments) | Infrastructure and Governance | No confirmed resource found. |
+| 185 | [TipJar Reads](https://fiber-hackathon-gallery.vercel.app/?project=tipjar-reads) | Media and Creator Economy | No confirmed resource found. |
+| 191 | [DropPay](https://fiber-hackathon-gallery.vercel.app/?project=droppay) | Merchant Payments and POS | The same name appears at ZuraHack. The gallery labels the connection as unconfirmed. |
+
+## Link and logo coverage
+
+- **188** projects use click-to-load official players. These include 149 YouTube, 24 Google Drive, 6 X, 5 Vimeo, 3 Loom and 1 Wistia. A link to the original platform is available from the project details before loading a player and beside the open player.
+- **39** projects open on their original hosts. These include 21 video files, 17 demo pages and one folder. Direct files may download depending on the host.
+- **13** projects have no confirmed standalone demo to play. Six have no link in the post, three link to a product or code, two have inaccessible links and two have a potential mismatch.
+- **190** listings have a Visit site link. **192** have a project repository. Other links include walkthroughs, developer posts, video channels and guides.
+- **166** project marks came from project websites or repositories. The other **74** cards use initials. The logoSource field records each mark’s origin.
+
+## Exceptions worth reviewing
+
+| Project | Finding | Gallery behavior |
+| --- | --- | --- |
+| Myelin, Akeenahflow | The original links point to product pages. | Visit site opens the product. |
+| FiberTipJar | The roundup links to a repository. | GitHub opens the repository. |
+| Agie | The roundup links to the product. [Agie’s repository](https://github.com/moa-mel/agie) also links to a [confirmed hackathon video](https://youtu.be/KYdNuCRtZEI). | Both links are available. |
+| Neto | The original video shows Kedge. | The details flag the mismatch and include [Neto’s interactive demo](https://neto-murex.vercel.app/try). |
+| Tetes | The video title conflicts with the roundup description. | The original YouTube link is marked unconfirmed in the details. |
+| Tikly | The Drive file returned HTTP 404. | Site and repository links remain available. |
+| WarungPay (QR Checkout and Sales Ledger) | The video server timed out on repeat checks. | The original address is available with a warning. |
+| PerByte | The original YouTube URL was unavailable. The [project README](https://github.com/jatinvats123/PerByte) lists a [working video](https://youtu.be/TF2HQ_bbHcU). | The official player uses the README video. The original URL stays in the dataset. |
+| Synelavo | The submitted folder did not expose an individual public video. | Open folder goes to Drive. |
+| SealPay, FiberBounty, Transit | Each submission linked to a Drive folder containing an identifiable demo. | A Drive preview opens the file. The folder stays in the details. |
+| SilkRail | A video file was found in the submitted GitHub folder. | The original folder and video are linked separately. |
+| Knot, Kinloop, FiberPay (Hosted Checkout), Fidela, Proofdesk | The project sites timed out or returned HTTP 404 or 502. | The details flag the original addresses as unavailable. |
+
+Vimeo supplied official embed metadata for five videos. Browser testing encountered a connection verification challenge. The gallery keeps the provider link visible and offers guidance if the player fails to initialize. Any provider can restrict access, require sign-in or remove a video after review.
+
+The source credits are [the roundup on Nervos Talk](https://talk.nervos.org/t/show-me-the-use-case-fiber-network-product-hackathon-roundup/11600) and [@uledjend’s ecosystem map](https://x.com/uledjend/status/2137995148277448839). [Send a correction on Telegram](https://t.me/devhickson).

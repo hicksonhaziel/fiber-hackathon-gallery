@@ -28,14 +28,18 @@ export function shuffled<T>(source: T[], random = Math.random): T[] {
 }
 
 export function normalized(value: string) {
-  return value.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'')
+  return value
+    .normalize('NFKD')
+    .toLowerCase()
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '')
 }
 
 export function initials(name: string): string {
   const short = name.split(' (')[0].replace(/([a-z])([A-Z])/g, '$1 $2')
   const parts = short.match(/[a-z0-9]+/gi) || []
   if (parts.length > 1) return (parts[0]!.charAt(0) + parts[1]!.charAt(0)).toUpperCase()
-  return short.toUpperCase().slice(0,2)
+  return short.toUpperCase().slice(0, 2)
 }
 
 export const categoryColors = new Map<string, string>([
@@ -66,11 +70,17 @@ export function playerUrl(watch: Watch): string | null {
   const id = watch.id
   if (!/^[\w-]+$/.test(id)) return null
   switch (watch.platform) {
-    case 'YouTube': return 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1&rel=0'
-    case 'Google Drive': return 'https://drive.google.com/file/d/' + id + '/preview'
-    case 'Vimeo': return 'https://player.vimeo.com/video/' + id + '?autoplay=1&dnt=1'
-    case 'Loom': return 'https://www.loom.com/embed/' + id + '?autoplay=1'
-    case 'Wistia': return 'https://fast.wistia.net/embed/iframe/' + id + '?autoPlay=true'
-    case 'X': return null
+    case 'YouTube':
+      return 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1&rel=0'
+    case 'Google Drive':
+      return 'https://drive.google.com/file/d/' + id + '/preview'
+    case 'Vimeo':
+      return 'https://player.vimeo.com/video/' + id + '?autoplay=1&dnt=1'
+    case 'Loom':
+      return 'https://www.loom.com/embed/' + id + '?autoplay=1'
+    case 'Wistia':
+      return 'https://fast.wistia.net/embed/iframe/' + id + '?autoPlay=true'
+    case 'X':
+      return null
   }
 }

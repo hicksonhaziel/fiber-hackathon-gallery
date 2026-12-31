@@ -15,7 +15,12 @@
       "url": "https://vimeo.com/1256622855",
       "id": "1256622855"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on Vimeo",
+        "url": "https://vimeo.com/kelvinpraise"
+      }
+    ]
   },
   {
     "id": "araknet",
@@ -52,7 +57,12 @@
       "url": "https://youtu.be/VwjwP5MhQT4",
       "id": "VwjwP5MhQT4"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@content000ground"
+      }
+    ]
   },
   {
     "id": "fiber-agent-auction",
@@ -70,7 +80,12 @@
       "url": "https://vimeo.com/1256613101",
       "id": "1256613101"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on Vimeo",
+        "url": "https://vimeo.com/user264566311"
+      }
+    ]
   },
   {
     "id": "infinity-memories",
@@ -88,7 +103,12 @@
       "url": "https://youtu.be/98XAYW-XHNQ",
       "id": "98XAYW-XHNQ"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@kunomics"
+      }
+    ]
   },
   {
     "id": "kobo",
@@ -124,7 +144,12 @@
       "url": "https://youtu.be/LyjdcjXfSIU",
       "id": "LyjdcjXfSIU"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@stephenolll-u3r"
+      }
+    ]
   },
   {
     "id": "meterline",
@@ -142,7 +167,12 @@
       "url": "https://youtu.be/YAHBDs8Zqb0",
       "id": "YAHBDs8Zqb0"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Null0Admin"
+      }
+    ]
   },
   {
     "id": "mucelent",
@@ -196,7 +226,12 @@
       "url": "https://youtu.be/Ts4haqWn0uw",
       "id": "Ts4haqWn0uw"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@khangorithm"
+      }
+    ]
   },
   {
     "id": "pexora",
@@ -214,7 +249,12 @@
       "url": "https://x.com/justonedave_1/status/2133898242467184973",
       "id": "2133898242467184973"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Video author on X",
+        "url": "https://x.com/justonedave_1"
+      }
+    ]
   },
   {
     "id": "retrytoll",
@@ -236,6 +276,10 @@
       {
         "label": "Project post on X",
         "url": "https://x.com/Deeen_Codes/status/2132492634706837609"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Deeen_Codes"
       }
     ]
   },
@@ -259,6 +303,10 @@
       {
         "label": "GitHub organisation",
         "url": "https://github.com/tradecell"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@tradecellorg"
       }
     ]
   },
@@ -278,7 +326,12 @@
       "url": "https://vimeo.com/1242378881",
       "id": "1242378881"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on Vimeo",
+        "url": "https://vimeo.com/user226371117"
+      }
+    ]
   },
   {
     "id": "xorv",
@@ -321,6 +374,10 @@
       {
         "label": "Payment evidence",
         "url": "https://use-cair.vercel.app/proof"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@TopMember-build"
       }
     ]
   },
@@ -340,7 +397,12 @@
       "url": "https://youtu.be/FU-BYeTDxGI",
       "id": "FU-BYeTDxGI"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@saint-m9o"
+      }
+    ]
   },
   {
     "id": "consign",
@@ -358,7 +420,12 @@
       "url": "https://youtu.be/27DiVCzaiVI",
       "id": "27DiVCzaiVI"
     },
-    "links": [],
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@IbnWeb3"
+      }
+    ],
     "logoStyle": "onLight"
   },
   {
@@ -377,7 +444,12 @@
       "url": "https://youtu.be/jkcZMqQ19es",
       "id": "jkcZMqQ19es"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@0xgenzero"
+      }
+    ]
   },
   {
     "id": "kirimreceipt",
@@ -395,7 +467,12 @@
       "url": "https://youtu.be/WzOYu7WdEeA",
       "id": "WzOYu7WdEeA"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@karis1667"
+      }
+    ]
   },
   {
     "id": "netclear",
@@ -413,7 +490,12 @@
       "url": "https://youtu.be/NkRtOl-792E",
       "id": "NkRtOl-792E"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@great_sage0"
+      }
+    ]
   },
   {
     "id": "oru",
@@ -466,7 +548,12 @@
       "url": "https://youtu.be/paL11hESNlc",
       "id": "paL11hESNlc"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Imprintxd"
+      }
+    ]
   },
   {
     "id": "raba",
@@ -484,7 +571,12 @@
       "url": "https://youtu.be/WUTx-2KbvWQ",
       "id": "WUTx-2KbvWQ"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@1Superfly"
+      }
+    ]
   },
   {
     "id": "styca",
@@ -502,7 +594,12 @@
       "url": "https://youtu.be/Hb_mePNvPSM",
       "id": "Hb_mePNvPSM"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@levithefirstYT"
+      }
+    ]
   },
   {
     "id": "tally",
@@ -550,6 +647,10 @@
       {
         "label": "Payment evidence",
         "url": "https://tillshare-two.vercel.app/proof"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@akoladefemi7583"
       }
     ],
     "logoStyle": "onDark"
@@ -587,7 +688,12 @@
       "url": "https://youtu.be/8RIV-246li8",
       "id": "8RIV-246li8"
     },
-    "links": [],
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@aduakorful1302"
+      }
+    ],
     "logoStyle": "onLight"
   },
   {
@@ -606,7 +712,12 @@
       "url": "https://www.youtube.com/watch?v=MzAuHDSk7jc",
       "id": "MzAuHDSk7jc"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@loctrantv"
+      }
+    ]
   },
   {
     "id": "modpool",
@@ -624,7 +735,12 @@
       "url": "https://youtu.be/BXEwh7cB5d8",
       "id": "BXEwh7cB5d8"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@jorgobardho1523"
+      }
+    ]
   },
   {
     "id": "packet",
@@ -654,6 +770,10 @@
       {
         "label": "How it works",
         "url": "https://packetfi.indiasouthcentral.cloudapp.azure.com/how"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Quotientia-"
       }
     ],
     "logoStyle": "onLight"
@@ -688,7 +808,12 @@
       "url": "https://youtu.be/r7aiyROjI2M",
       "id": "r7aiyROjI2M"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@just_unwinned"
+      }
+    ]
   },
   {
     "id": "meterkey",
@@ -723,7 +848,12 @@
       "url": "https://youtu.be/58pm9VA6ghA",
       "id": "58pm9VA6ghA"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@sahilbhalerao1658"
+      }
+    ]
   },
   {
     "id": "akeenahflow",
@@ -755,7 +885,12 @@
       "url": "https://youtu.be/VHgcEIuVDP0",
       "id": "VHgcEIuVDP0"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@NARAYANAND27CSB"
+      }
+    ]
   },
   {
     "id": "fiberpay-freelancer-remittances",
@@ -833,7 +968,12 @@
       "url": "https://youtube.com/shorts/v9zcH91hi4c",
       "id": "v9zcH91hi4c"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@apihpih96"
+      }
+    ]
   },
   {
     "id": "kirimpuls",
@@ -873,6 +1013,10 @@
       {
         "label": "Review guide",
         "url": "https://github.com/LSUDOKO/landed-fiber/blob/main/JUDGES.md"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@LSUDOKO"
       }
     ]
   },
@@ -935,6 +1079,10 @@
       {
         "label": "Project post on X",
         "url": "https://x.com/SaldaPay/status/2134979443995086903"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@mrnetwork001"
       }
     ]
   },
@@ -993,7 +1141,12 @@
       "url": "https://youtu.be/8GvklZpgl1U",
       "id": "8GvklZpgl1U"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@olamidesuleiman7423"
+      }
+    ]
   },
   {
     "id": "dakika",
@@ -1015,6 +1168,10 @@
       {
         "label": "Live tutoring demo",
         "url": "https://dakika.codewitheugene.top/demo/live"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@eugenegabriel6203"
       }
     ]
   },
@@ -1056,7 +1213,12 @@
       "url": "https://youtu.be/n4iB-uC3Wck",
       "id": "n4iB-uC3Wck"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@sergy931"
+      }
+    ]
   },
   {
     "id": "lessonlatch",
@@ -1075,7 +1237,7 @@
       "id": "15frLn5cMwSjV0ilNJckYzRKkgNQgQ7Wx"
     },
     "links": [],
-    "logoStyle": "onDark"
+    "logoStyle": "onLight"
   },
   {
     "id": "minutemeet",
@@ -1093,7 +1255,12 @@
       "url": "https://youtu.be/eSTVmc7l4pk",
       "id": "eSTVmc7l4pk"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@BankyBemma"
+      }
+    ]
   },
   {
     "id": "minutesettle",
@@ -1125,7 +1292,12 @@
       "url": "https://youtu.be/n0B5GnFjqkc",
       "id": "n0B5GnFjqkc"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@NEEDPAIR"
+      }
+    ]
   },
   {
     "id": "pulsedesk-quiet-ledger",
@@ -1143,7 +1315,12 @@
       "url": "https://youtu.be/_CvFdjhtriA",
       "id": "_CvFdjhtriA"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@NEEDPAIR"
+      }
+    ]
   },
   {
     "id": "sesh",
@@ -1161,7 +1338,12 @@
       "url": "https://youtu.be/Eap_2o5U2I8",
       "id": "Eap_2o5U2I8"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@fadly_aidil"
+      }
+    ]
   },
   {
     "id": "synelavo",
@@ -1202,7 +1384,12 @@
       "url": "https://youtu.be/t-pi4ilVb2s",
       "id": "t-pi4ilVb2s"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@alafedoyinsola4184"
+      }
+    ]
   },
   {
     "id": "tick",
@@ -1220,7 +1407,12 @@
       "url": "https://youtu.be/7AYYMX0WOTU",
       "id": "7AYYMX0WOTU"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Skymiller26"
+      }
+    ]
   },
   {
     "id": "twillby",
@@ -1246,6 +1438,10 @@
       {
         "label": "Payment evidence",
         "url": "https://twillby.getmatterkeep.com/?evidence"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@timothyorichi7053"
       }
     ]
   },
@@ -1265,7 +1461,12 @@
       "url": "https://vimeo.com/1256619991?fl=pl&fe=sh",
       "id": "1256619991"
     },
-    "links": [],
+    "links": [
+      {
+        "label": "Uploader on Vimeo",
+        "url": "https://vimeo.com/user259831885"
+      }
+    ],
     "logoStyle": "onDark"
   },
   {
@@ -1284,7 +1485,12 @@
       "url": "https://www.youtube.com/watch?v=8gwG_YVLB_M",
       "id": "8gwG_YVLB_M"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@FillaAmeri"
+      }
+    ]
   },
   {
     "id": "bondstream",
@@ -1306,6 +1512,10 @@
       {
         "label": "Payment evidence",
         "url": "https://bondstream-fiber.netlify.app/proof"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@TestedByAura"
       }
     ]
   },
@@ -1325,7 +1535,12 @@
       "url": "https://youtu.be/5_vSMubCDo8",
       "id": "5_vSMubCDo8"
     },
-    "links": [],
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Nofaceh"
+      }
+    ],
     "logoStyle": "onLight"
   },
   {
@@ -1348,6 +1563,10 @@
       {
         "label": "Project post on X",
         "url": "https://x.com/Ceo_TheWebDev/status/2134255011299254367"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@SDTandT"
       }
     ]
   },
@@ -1384,7 +1603,12 @@
       "url": "https://youtu.be/pzP71PtnXZI",
       "id": "pzP71PtnXZI"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@exceltalks2339"
+      }
+    ]
   },
   {
     "id": "handed",
@@ -1402,7 +1626,12 @@
       "url": "https://youtu.be/-QW7L0oJYps",
       "id": "-QW7L0oJYps"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@DouglasMichael-p6h"
+      }
+    ]
   },
   {
     "id": "handoff-in-person-rental",
@@ -1446,6 +1675,10 @@
       {
         "label": "Builder on X",
         "url": "https://x.com/_joelad"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Haleemade"
       }
     ],
     "logoStyle": "onLight"
@@ -1470,6 +1703,10 @@
       {
         "label": "Source code",
         "url": "https://handover-fiber.netlify.app/source/"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@zkasuran"
       }
     ]
   },
@@ -1501,6 +1738,10 @@
       {
         "label": "Screenshots on Drive",
         "url": "https://drive.google.com/drive/folders/16v8m00ruXTOD6mdg0AGcae1rlVK4VprU"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@lords001"
       }
     ]
   },
@@ -1538,7 +1779,12 @@
       "url": "https://youtu.be/BE3c2leF_Qw",
       "id": "BE3c2leF_Qw"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@margarinx2000"
+      }
+    ]
   },
   {
     "id": "kagidrop",
@@ -1556,7 +1802,12 @@
       "url": "https://youtu.be/j9bpLmKGljk",
       "id": "j9bpLmKGljk"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@LeaguesOfPolitics"
+      }
+    ]
   },
   {
     "id": "latch",
@@ -1574,7 +1825,12 @@
       "url": "https://youtu.be/fKJCXLFy9wg",
       "id": "fKJCXLFy9wg"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@emmyanzx"
+      }
+    ]
   },
   {
     "id": "lateback",
@@ -1592,7 +1848,12 @@
       "url": "https://youtu.be/lulo77VFB9E",
       "id": "lulo77VFB9E"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@LAKSHMIKANTHS27CSB"
+      }
+    ]
   },
   {
     "id": "neto",
@@ -1604,14 +1865,19 @@
     "repositoryUrl": "https://github.com/JUICEWRLD998/Neto",
     "logo": "/logos/83.webp",
     "logoSource": "https://raw.githubusercontent.com/JUICEWRLD998/Neto/68df1f85193cdfe84d5a2cc1f2ebadb662f09b2e/client/public/favicon.svg",
-    "watch": {
-      "kind": "embed",
-      "platform": "YouTube",
-      "url": "https://youtu.be/wOx4pDDoxrI",
-      "id": "wOx4pDDoxrI"
-    },
-    "links": [],
-    "logoStyle": "onLight"
+    "watch": null,
+    "links": [
+      {
+        "label": "Original YouTube link · unconfirmed",
+        "url": "https://youtu.be/wOx4pDDoxrI"
+      },
+      {
+        "label": "Try the interactive demo",
+        "url": "https://neto-murex.vercel.app/try"
+      }
+    ],
+    "logoStyle": "onLight",
+    "note": "The roundup video shows Kedge, a different product. The interactive demo below comes from Neto’s repository."
   },
   {
     "id": "ontime",
@@ -1633,6 +1899,10 @@
       {
         "label": "Interactive demo",
         "url": "https://ontime-tickets.vercel.app/both"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Heisbei_"
       }
     ]
   },
@@ -1669,7 +1939,12 @@
       "url": "https://youtu.be/0ZTDh4Xu69I",
       "id": "0ZTDh4Xu69I"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@SaheedToheeb"
+      }
+    ]
   },
   {
     "id": "payduo",
@@ -1695,6 +1970,10 @@
       {
         "label": "Project post on X",
         "url": "https://x.com/payduoHq/status/2133878491359653957"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@tunmisealabi9363"
       }
     ]
   },
@@ -1741,6 +2020,10 @@
       {
         "label": "Project Telegram group",
         "url": "https://t.me/+FpFa74ubID4xNzg0"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Solution_o12"
       }
     ]
   },
@@ -1777,7 +2060,12 @@
       "url": "https://youtu.be/Q6Sn0HcBVjs",
       "id": "Q6Sn0HcBVjs"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@BeachX-s5x5n"
+      }
+    ]
   },
   {
     "id": "vouch-tradespeople",
@@ -1795,7 +2083,12 @@
       "url": "https://youtu.be/pgirw5jQRiQ",
       "id": "pgirw5jQRiQ"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@ajwatchesutube"
+      }
+    ]
   },
   {
     "id": "doro",
@@ -1830,7 +2123,12 @@
       "url": "https://www.youtube.com/watch?v=of-HfMR3eDQ",
       "id": "of-HfMR3eDQ"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@dreddweb3"
+      }
+    ]
   },
   {
     "id": "hasp",
@@ -1856,6 +2154,10 @@
       {
         "label": "How it works",
         "url": "https://www.hasp.lol/trust"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@HicksonHaziel"
       }
     ],
     "logoStyle": "onDark"
@@ -1880,6 +2182,10 @@
       {
         "label": "Payment evidence",
         "url": "https://kofa-tickets.vercel.app/proof"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@jimohkolawole-g7w"
       }
     ]
   },
@@ -1899,7 +2205,12 @@
       "url": "https://youtu.be/Pn4e9qA_zUc",
       "id": "Pn4e9qA_zUc"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@onchainaiguy"
+      }
+    ]
   },
   {
     "id": "reune",
@@ -1921,6 +2232,10 @@
       {
         "label": "Nervos Talk discussion",
         "url": "https://talk.nervos.org/t/introducing-reune-community-first-event-ticketing-powered-by-ckb-and-fiber-network/11584"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@habeeblaimusa4466"
       }
     ],
     "logoStyle": "onDark"
@@ -1941,7 +2256,12 @@
       "url": "https://youtu.be/yK11Haouwts",
       "id": "yK11Haouwts"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Jennycruzy"
+      }
+    ]
   },
   {
     "id": "showup-workshop-deposits",
@@ -1959,7 +2279,12 @@
       "url": "https://youtu.be/jkd3JKXdEl0",
       "id": "jkd3JKXdEl0"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@northbeam-labs"
+      }
+    ]
   },
   {
     "id": "stubb",
@@ -1981,6 +2306,10 @@
       {
         "label": "Project post on X",
         "url": "https://x.com/Toluinweb3/status/2135341465744101638"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Crimecoldfront"
       }
     ]
   },
@@ -2000,7 +2329,12 @@
       "url": "https://youtu.be/s2Yf5Rtr27w",
       "id": "s2Yf5Rtr27w"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@dopewilly_nad"
+      }
+    ]
   },
   {
     "id": "turnup",
@@ -2018,7 +2352,12 @@
       "url": "https://youtu.be/CxOCib5Q7GE",
       "id": "CxOCib5Q7GE"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@alnicewilliams1506"
+      }
+    ]
   },
   {
     "id": "vowd",
@@ -2060,6 +2399,10 @@
       {
         "label": "Mainnet",
         "url": "https://mainnet.vowd.online"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@ArhamKhancodes"
       }
     ]
   },
@@ -2079,7 +2422,12 @@
       "url": "https://youtu.be/pWINUBdhTuU",
       "id": "pWINUBdhTuU"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@nghiadang391"
+      }
+    ]
   },
   {
     "id": "aperture",
@@ -2114,7 +2462,12 @@
       "url": "https://youtu.be/_AsYeDwAeqQ",
       "id": "_AsYeDwAeqQ"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Toppfif"
+      }
+    ]
   },
   {
     "id": "beatme",
@@ -2159,7 +2512,12 @@
       "url": "https://youtu.be/hPD0EwOKKwo",
       "id": "hPD0EwOKKwo"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@OlamiyeEmmanuel"
+      }
+    ]
   },
   {
     "id": "dualdive",
@@ -2177,7 +2535,12 @@
       "url": "https://youtu.be/5IpMY-uSsAc",
       "id": "5IpMY-uSsAc"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@vibhavsharma953"
+      }
+    ]
   },
   {
     "id": "embers",
@@ -2231,7 +2594,12 @@
       "url": "https://youtu.be/lTR4MWDQsSY",
       "id": "lTR4MWDQsSY"
     },
-    "links": [],
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@woydarko"
+      }
+    ],
     "logoStyle": "onDark"
   },
   {
@@ -2270,6 +2638,10 @@
       {
         "label": "Review guide",
         "url": "https://github.com/Aliyaan-Nasir/Ownd/blob/main/docs/review.md"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@AliyaanNasirKhi"
       }
     ]
   },
@@ -2307,7 +2679,12 @@
       "url": "https://youtu.be/FD5n62u2EZY",
       "id": "FD5n62u2EZY"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@lords001"
+      }
+    ]
   },
   {
     "id": "ajo-over-fiber",
@@ -2325,7 +2702,12 @@
       "url": "https://youtu.be/F24AkdBLTyE",
       "id": "F24AkdBLTyE"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@kareemadesola6522"
+      }
+    ]
   },
   {
     "id": "aldgate",
@@ -2347,6 +2729,10 @@
       {
         "label": "Project post on X",
         "url": "https://x.com/RaphElevator/status/2134214517554856049"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@uzoechiraphael13"
       }
     ]
   },
@@ -2437,7 +2823,12 @@
       "url": "https://youtu.be/fL52tMf0_54",
       "id": "fL52tMf0_54"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@linoxbt"
+      }
+    ]
   },
   {
     "id": "ikvara",
@@ -2455,7 +2846,12 @@
       "url": "https://youtu.be/Ip7zhw5ngBw",
       "id": "Ip7zhw5ngBw"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@septianpanjaya"
+      }
+    ]
   },
   {
     "id": "kinfund",
@@ -2473,7 +2869,12 @@
       "url": "https://youtu.be/aj9T-f7pM8Q",
       "id": "aj9T-f7pM8Q"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@feelrich6247"
+      }
+    ]
   },
   {
     "id": "knot",
@@ -2495,6 +2896,10 @@
       {
         "label": "Project site · unavailable",
         "url": "https://knotcircles.xyz"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@opulentzeez"
       }
     ]
   },
@@ -2514,7 +2919,12 @@
       "url": "https://youtu.be/ThYdFuB3WrE",
       "id": "ThYdFuB3WrE"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@fadojudavid69"
+      }
+    ]
   },
   {
     "id": "patungan",
@@ -2565,6 +2975,10 @@
       {
         "label": "Live booking",
         "url": "https://live.usequorate.xyz/live"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@EnochIdowu-y8e"
       }
     ]
   },
@@ -2584,7 +2998,12 @@
       "url": "https://youtu.be/E707aAXOdD0",
       "id": "E707aAXOdD0"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@ayoublesfer4487"
+      }
+    ]
   },
   {
     "id": "togeda",
@@ -2602,7 +3021,12 @@
       "url": "https://youtu.be/eqG-5kflrbU",
       "id": "eqG-5kflrbU"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@bakkyagboola6606"
+      }
+    ]
   },
   {
     "id": "navicare",
@@ -2620,7 +3044,12 @@
       "url": "https://youtu.be/cGPmRtFVLtM",
       "id": "cGPmRtFVLtM"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@obinnaokoro8117"
+      }
+    ]
   },
   {
     "id": "walk",
@@ -2650,6 +3079,10 @@
       {
         "label": "Web app",
         "url": "https://walk-fitness.pages.dev/"
+      },
+      {
+        "label": "Video author on X",
+        "url": "https://x.com/uledjend"
       }
     ]
   },
@@ -2683,7 +3116,12 @@
       "url": "https://youtu.be/EVT-SKhh7sA",
       "id": "EVT-SKhh7sA"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@ahmedtouihri9411"
+      }
+    ]
   },
   {
     "id": "fiberstream-pay",
@@ -2709,6 +3147,10 @@
       {
         "label": "Earlier walkthrough",
         "url": "https://youtu.be/67jLYbQUqZs"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@tamngo-b1s"
       }
     ]
   },
@@ -2754,7 +3196,12 @@
       "url": "https://youtu.be/4jUzXva7zuw",
       "id": "4jUzXva7zuw"
     },
-    "links": [],
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@RohitAmalRaj"
+      }
+    ],
     "logoStyle": "onDark"
   },
   {
@@ -2785,6 +3232,10 @@
       {
         "label": "Relayer on GitHub",
         "url": "https://github.com/moa-mel/agie-relayer"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@technical-breakdown"
       }
     ],
     "note": "The roundup links to the app. The video comes from the project README."
@@ -2809,6 +3260,10 @@
       {
         "label": "Project site · unavailable",
         "url": "https://kinloop-zeta.vercel.app"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@jimlestonOsoi"
       }
     ]
   },
@@ -2840,6 +3295,10 @@
       {
         "label": "Nervos Talk discussion",
         "url": "https://talk.nervos.org/t/payung-rain-cover-for-jakarta-delivery-riders-locked-in-a-fiber-hold-invoice-before-they-pay/11586"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@mohamedwael4257"
       }
     ]
   },
@@ -2877,7 +3336,12 @@
       "url": "https://youtu.be/wU5aKEe50PE",
       "id": "wU5aKEe50PE"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@allisforfun"
+      }
+    ]
   },
   {
     "id": "rovlo",
@@ -2918,7 +3382,12 @@
       "url": "https://youtu.be/lLAMOUTYlds",
       "id": "lLAMOUTYlds"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Marisdigitals11"
+      }
+    ]
   },
   {
     "id": "bidlock",
@@ -2936,7 +3405,12 @@
       "url": "https://youtu.be/7pqHei9U6Cw",
       "id": "7pqHei9U6Cw"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@BidLockFiber"
+      }
+    ]
   },
   {
     "id": "gigearn",
@@ -2954,7 +3428,12 @@
       "url": "https://youtu.be/-AzI3BbVeNA",
       "id": "-AzI3BbVeNA"
     },
-    "links": [],
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@web3techy"
+      }
+    ],
     "logoStyle": "onDark"
   },
   {
@@ -2990,7 +3469,12 @@
       "url": "https://youtu.be/X9XpT92uQmU",
       "id": "X9XpT92uQmU"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Fex-my7si"
+      }
+    ]
   },
   {
     "id": "printpermit",
@@ -3008,7 +3492,7 @@
       "url": "https://printpermit-production.up.railway.app/demo/"
     },
     "links": [],
-    "logoStyle": "onDark"
+    "logoStyle": "onLight"
   },
   {
     "id": "reworth",
@@ -3044,7 +3528,12 @@
       "url": "https://youtu.be/Nx_svDVjVWo",
       "id": "Nx_svDVjVWo"
     },
-    "links": [],
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@aiman_malib"
+      }
+    ],
     "logoStyle": "onDark"
   },
   {
@@ -3084,6 +3573,10 @@
       {
         "label": "Project post on X",
         "url": "https://x.com/texlabsorg/status/2133553142398881908"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@tex-labs"
       }
     ]
   },
@@ -3143,6 +3636,10 @@
       {
         "label": "Builder on X",
         "url": "https://x.com/VladimirRadev07"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@vladimirradev7230"
       }
     ]
   },
@@ -3166,6 +3663,10 @@
       {
         "label": "Documentation",
         "url": "https://bibdrop.vercel.app/docs"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@JUBAYIR69"
       }
     ]
   },
@@ -3185,7 +3686,12 @@
       "url": "https://youtu.be/JUNOks5GZQQ",
       "id": "JUNOks5GZQQ"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@aghaziedavid9189"
+      }
+    ]
   },
   {
     "id": "clutchpot",
@@ -3203,7 +3709,12 @@
       "url": "https://youtu.be/bWK477gfVCc",
       "id": "bWK477gfVCc"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@samwinner_"
+      }
+    ]
   },
   {
     "id": "crowdcue",
@@ -3233,6 +3744,10 @@
       {
         "label": "Alternate stage",
         "url": "https://stage-production-c713218c.up.railway.app"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Joemy"
       }
     ]
   },
@@ -3252,7 +3767,12 @@
       "url": "https://youtu.be/1G9ysiumeA4",
       "id": "1G9ysiumeA4"
     },
-    "links": [],
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@olaphlol"
+      }
+    ],
     "logoStyle": "onDark"
   },
   {
@@ -3271,7 +3791,12 @@
       "url": "https://youtu.be/8HeyydI8-qg",
       "id": "8HeyydI8-qg"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Pizzy_lee"
+      }
+    ]
   },
   {
     "id": "fanfold",
@@ -3346,6 +3871,10 @@
       {
         "label": "Builder on Telegram",
         "url": "https://t.me/tianlitao"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@erictian482"
       }
     ]
   },
@@ -3383,6 +3912,10 @@
       {
         "label": "Documentation",
         "url": "https://grevitapp.com/docs"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@esteexbt"
       }
     ]
   },
@@ -3406,6 +3939,10 @@
       {
         "label": "Live arena",
         "url": "https://groundling-live.vercel.app/live/arena"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Rayyer"
       }
     ],
     "logoStyle": "onDark"
@@ -3430,6 +3967,10 @@
       {
         "label": "Walkthrough",
         "url": "https://held-walkthrough.vercel.app"
+      },
+      {
+        "label": "Video author on X",
+        "url": "https://x.com/CRYPTFRANI"
       }
     ]
   },
@@ -3472,7 +4013,12 @@
       "url": "https://youtu.be/LJc7o_tYgN4",
       "id": "LJc7o_tYgN4"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@OmRishishwar-n7q"
+      }
+    ]
   },
   {
     "id": "payperread-pay-per-article-access",
@@ -3543,7 +4089,12 @@
       "url": "https://x.com/Riska527990/status/2131648618910392560",
       "id": "2131648618910392560"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Video author on X",
+        "url": "https://x.com/Riska527990"
+      }
+    ]
   },
   {
     "id": "sabi-tips",
@@ -3561,7 +4112,12 @@
       "url": "https://youtu.be/fz-aSCdUfDY",
       "id": "fz-aSCdUfDY"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Mestarkris"
+      }
+    ]
   },
   {
     "id": "sawerfiber-creator-tips",
@@ -3579,7 +4135,12 @@
       "url": "https://youtu.be/VZRBTQV8Ww0",
       "id": "VZRBTQV8Ww0"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@sandixhunter"
+      }
+    ]
   },
   {
     "id": "sawerfiber-non-custodial-streaming-tips",
@@ -3597,7 +4158,12 @@
       "url": "https://youtu.be/nI-Rbkh-2RE",
       "id": "nI-Rbkh-2RE"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@iisdolken1351"
+      }
+    ]
   },
   {
     "id": "sawerku",
@@ -3615,7 +4181,12 @@
       "url": "https://youtu.be/J7bnchcCF40",
       "id": "J7bnchcCF40"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@ibcCerita"
+      }
+    ]
   },
   {
     "id": "slotstream",
@@ -3645,13 +4216,14 @@
     "repositoryUrl": null,
     "logo": null,
     "logoSource": null,
-    "watch": {
-      "kind": "embed",
-      "platform": "YouTube",
-      "url": "https://youtu.be/Q1-0zOo9o_8",
-      "id": "Q1-0zOo9o_8"
-    },
-    "links": []
+    "watch": null,
+    "links": [
+      {
+        "label": "Original YouTube link · unconfirmed",
+        "url": "https://youtu.be/Q1-0zOo9o_8"
+      }
+    ],
+    "note": "The linked video’s title does not match the project described in the roundup. No Tetes demo could be confirmed."
   },
   {
     "id": "tikly",
@@ -3711,6 +4283,10 @@
       {
         "label": "Project post on X",
         "url": "https://x.com/usetsunagu/status/2134983160811372732"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@0xprtk"
       }
     ]
   },
@@ -3748,7 +4324,12 @@
       "url": "https://x.com/iamyoungjohnn/status/2133989344692080993",
       "id": "2133989344692080993"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Video author on X",
+        "url": "https://x.com/iamyoungjohnn"
+      }
+    ]
   },
   {
     "id": "clink-merchant-pos",
@@ -3770,6 +4351,10 @@
       {
         "label": "Interactive demo",
         "url": "https://useclink.xyz/demo"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@truthixify"
       }
     ]
   },
@@ -3829,7 +4414,12 @@
       "url": "https://youtu.be/e8Cyp5OkU-s",
       "id": "e8Cyp5OkU-s"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Fatropay"
+      }
+    ]
   },
   {
     "id": "fiber-checkout-fiat-to-ckb",
@@ -3851,6 +4441,10 @@
       {
         "label": "Second video on YouTube",
         "url": "https://youtube.com/shorts/L-Fjwh61h3A"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@yungdynamic53"
       }
     ]
   },
@@ -3931,7 +4525,12 @@
       "url": "https://youtu.be/1tPiTHnuFi4",
       "id": "1tPiTHnuFi4"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@CryptoTiTansBuilds"
+      }
+    ]
   },
   {
     "id": "fibertill",
@@ -3949,7 +4548,12 @@
       "url": "https://youtu.be/kX6uppH3Qs8",
       "id": "kX6uppH3Qs8"
     },
-    "links": [],
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@nightprance"
+      }
+    ],
     "logoStyle": "onDark"
   },
   {
@@ -3976,6 +4580,10 @@
       {
         "label": "Sample report",
         "url": "https://market-mode.dolepee.com/report/"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@dolepee"
       }
     ]
   },
@@ -3995,7 +4603,12 @@
       "url": "https://youtu.be/WTQmJIY1Y4o",
       "id": "WTQmJIY1Y4o"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@hazardfrank2236"
+      }
+    ]
   },
   {
     "id": "warungpay-qr-checkout-and-sales-ledger",
@@ -4032,7 +4645,12 @@
       "url": "https://www.youtube.com/watch?v=rI7cejJvpL8",
       "id": "rI7cejJvpL8"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@KlipAing"
+      }
+    ]
   },
   {
     "id": "adglance",
@@ -4086,7 +4704,12 @@
       "url": "https://youtu.be/LFNHTOE3qL0",
       "id": "LFNHTOE3qL0"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@AGITDUT06"
+      }
+    ]
   },
   {
     "id": "fiberbounty",
@@ -4135,6 +4758,10 @@
       {
         "label": "Project site · unavailable",
         "url": "https://irrevocable-darell-martyrly.ngrok-free.dev/"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@samueldharshi"
       }
     ]
   },
@@ -4171,7 +4798,12 @@
       "url": "https://youtu.be/_k2YRTJRnnY",
       "id": "_k2YRTJRnnY"
     },
-    "links": [],
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@chrisgachau8399"
+      }
+    ],
     "logoStyle": "onLight"
   },
   {
@@ -4230,6 +4862,10 @@
       {
         "label": "Project post on X",
         "url": "https://x.com/prddparker/status/2132406480854987138"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@prithiv1354"
       }
     ]
   },
@@ -4273,6 +4909,10 @@
       {
         "label": "Interactive demo",
         "url": "https://demo.proba.fyi"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@emadqureshi4470"
       }
     ]
   },
@@ -4296,6 +4936,10 @@
       {
         "label": "Project site · unavailable",
         "url": "https://proofdesk.gudman.xyz/"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@RidwanNurudeen-z6v"
       }
     ]
   },
@@ -4315,7 +4959,12 @@
       "url": "https://youtu.be/hM9chWfckFQ",
       "id": "hM9chWfckFQ"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@memesworld4434"
+      }
+    ]
   },
   {
     "id": "showup-shop-appointments",
@@ -4333,7 +4982,12 @@
       "url": "https://youtu.be/0ohMj9VX4kw",
       "id": "0ohMj9VX4kw"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@YingdiChang"
+      }
+    ]
   },
   {
     "id": "sitecalc-pay",
@@ -4351,7 +5005,12 @@
       "url": "https://youtu.be/R2wDbgou6Ew",
       "id": "R2wDbgou6Ew"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@adeniyiadebayo8660"
+      }
+    ]
   },
   {
     "id": "two-cents",
@@ -4369,7 +5028,13 @@
       "url": "https://youtu.be/_uHGvHOJaQg",
       "id": "_uHGvHOJaQg"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@JohnDoe-z7s-u9b"
+      }
+    ],
+    "logoStyle": "onLight"
   },
   {
     "id": "fareflow",
@@ -4387,7 +5052,12 @@
       "url": "https://vimeo.com/user267077820/fareflow?share=copy",
       "id": "1256441820"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on Vimeo",
+        "url": "https://vimeo.com/user267077820"
+      }
+    ]
   },
   {
     "id": "karcis",
@@ -4405,7 +5075,12 @@
       "url": "https://youtu.be/tCHCenGZP5Y",
       "id": "tCHCenGZP5Y"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@PrashantThakur-ov7mg"
+      }
+    ]
   },
   {
     "id": "tarmachold",
@@ -4427,6 +5102,10 @@
       {
         "label": "Café view",
         "url": "https://hackathon.creativegrace.tech/tarmachold/?view=cafe"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@drdanielgrace"
       }
     ]
   },
@@ -4487,7 +5166,12 @@
       "url": "https://youtu.be/sT2e7eap9KY",
       "id": "sT2e7eap9KY"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Van2ta"
+      }
+    ]
   },
   {
     "id": "fibup",
@@ -4509,6 +5193,10 @@
       {
         "label": "Project post on X",
         "url": "https://x.com/ebubedev/status/2133206866742161439"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@ebubedev"
       }
     ]
   },
@@ -4528,7 +5216,12 @@
       "url": "https://youtu.be/HGgsEJ0WfWo",
       "id": "HGgsEJ0WfWo"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@timileyindaniel3427"
+      }
+    ]
   },
   {
     "id": "kioskpulse",
@@ -4546,7 +5239,12 @@
       "url": "https://youtu.be/5J7UjzKR9YA",
       "id": "5J7UjzKR9YA"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@oyetoludan346"
+      }
+    ]
   },
   {
     "id": "lightkey",
@@ -4572,6 +5270,10 @@
       {
         "label": "Documentation",
         "url": "https://lightkey-production.up.railway.app/docs"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@vestor-dev"
       }
     ]
   },
@@ -4595,6 +5297,10 @@
       {
         "label": "Original link · unavailable",
         "url": "https://youtu.be/TF2HQ_bbHcA"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@jatinvats4813"
       }
     ],
     "note": "The original video was unavailable. This demo comes from the project README."
@@ -4619,6 +5325,10 @@
       {
         "label": "Testnet",
         "url": "https://recehnet-real.vercel.app/?role=merchant"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@alphazmdx"
       }
     ]
   },
@@ -4642,6 +5352,10 @@
       {
         "label": "Project post on X",
         "url": "https://x.com/isNuelo/status/2134644893033419079"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@emmanuelakalo7009"
       }
     ]
   },
@@ -4665,6 +5379,10 @@
       {
         "label": "Project post on X",
         "url": "https://x.com/Keot_jem/status/2136078996777377844"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@EkongJemimah"
       }
     ]
   },
@@ -4703,7 +5421,12 @@
       "url": "https://youtu.be/XiDAkUbciTQ",
       "id": "XiDAkUbciTQ"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@Kaelah-r2b"
+      }
+    ]
   },
   {
     "id": "oppalix",
@@ -4725,6 +5448,10 @@
       {
         "label": "Nervos Talk discussion",
         "url": "https://talk.nervos.org/t/try-oppalix-swap-ckb-and-cwbtc-on-fiber-testnet/11470"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@felixawere"
       }
     ],
     "logoStyle": "onLight"
@@ -4745,7 +5472,12 @@
       "url": "https://youtu.be/fi_bUfgQ0Fs",
       "id": "fi_bUfgQ0Fs"
     },
-    "links": []
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@mira4sol"
+      }
+    ]
   },
   {
     "id": "restante",
@@ -4763,7 +5495,12 @@
       "url": "https://youtu.be/D7X_CQMNHpQ",
       "id": "D7X_CQMNHpQ"
     },
-    "links": [],
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@kinnoski"
+      }
+    ],
     "logoStyle": "onLight"
   },
   {
@@ -4794,6 +5531,10 @@
       {
         "label": "Guide",
         "url": "https://swiftlet.vercel.app/guide"
+      },
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@rikokurnia3812"
       }
     ],
     "logoStyle": "onDark"
@@ -4833,7 +5574,12 @@
       "url": "https://youtu.be/ifSHbFrljHQ",
       "id": "ifSHbFrljHQ"
     },
-    "links": [],
+    "links": [
+      {
+        "label": "Uploader on YouTube",
+        "url": "https://www.youtube.com/@dicethedev"
+      }
+    ],
     "logoStyle": "onDark"
   }
 ]
