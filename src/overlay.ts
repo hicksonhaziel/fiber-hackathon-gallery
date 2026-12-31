@@ -33,6 +33,9 @@ function showPoster() {
     'poster',
     '<h2 id="dialog-title">Event poster</h2>',
     '<img class="poster" width="1920" height="1081" src="/art/fiber-hackathon-poster.jpeg" alt="Show Me the Use Case! Fiber Network Product Hackathon. December 4–18, 2026. $20k prize pool.">' +
+      '<p class="poster-credit">Posted by neon.bit on Nervos Talk. Poster and adapted previews · ' +
+      '<a href="https://creativecommons.org/licenses/by-nc-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 3.0</a>' +
+      '<br>Previews are resized and cropped, with softer edges and reduced brightness.</p>' +
       '<div class="player-actions"><a href="/art/fiber-hackathon-poster.jpeg" download="fiber-hackathon-poster.jpeg" class="action visit">' +
       icon('image') +
       'Download poster</a>' +

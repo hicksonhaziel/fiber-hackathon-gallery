@@ -63,9 +63,15 @@ Keep original URLs intact even if an alternative is available. Add supplementary
 
 ## How it works
 
-Vite, TypeScript, CSS and Motion power the UI. The Geist font is served locally. The header and favicon use [Fiber’s official mark](https://www.fiber.world/logo/favicon.svg). The interface icons are original. Individual project marks and the event flyer belong to their creators. Responsive copies of the supplied flyer sit behind the hero with CSS edge fades and reduced brightness. The original JPEG opens on request. The default view renders 24 cards with lazy images and provides both Show more projects and Show all.
+Vite, TypeScript, CSS and Motion power the UI. The Geist font is served locally. The header uses the gallery name in text and shortens it to “Fiber Gallery” on small screens. The site has no custom favicon. The interface icons are original. Project marks belong to their creators. The default view renders 24 cards with lazy images and provides both Show more projects and Show all.
 
 YouTube uses its privacy-enhanced player. Drive, Vimeo, Loom and Wistia use provider iframe URLs. X uses the official post widget. Vimeo’s SDK and the X widget load only on demand. Closing the dialog removes the player. The default theme is light. Explicit theme and layout preferences are saved in local browser storage.
+
+## Poster credit
+
+The supplied JPEG matches the “Show Me the Use Case” poster published by neon.bit in the [event announcement](https://talk.nervos.org/t/show-me-the-use-case-fiber-network-product-hackathon-announcement/11371). The gallery provides the original on request and uses resized and cropped versions with softened edges and reduced brightness in its previews.
+
+[Nervos Talk’s contribution terms](https://talk.nervos.org/tos) specify [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). The gallery shares its adaptations of the poster under the same terms. This notice covers the poster artwork. Third-party trademarks remain with their respective owners.
 
 ## Deploy
 
