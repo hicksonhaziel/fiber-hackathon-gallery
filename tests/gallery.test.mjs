@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync, readdirSync } from 'node:fs'
 import { test } from 'node:test'
-import { categoryColors, initials, normalized, playerUrl, shuffled } from '../src/model.ts'
+import { categoryColors, initials, normalized, playerUrl, searchProjects, shuffled } from '../src/model.ts'
 
 const json = (name) => JSON.parse(readFileSync(new URL('../' + name, import.meta.url), 'utf8'))
 const data = json('public/projects.json')
@@ -137,4 +137,32 @@ test('The same shuffle can put any project first without mutating source order',
     data.map((p) => p.id),
   )
   assert.deepEqual(shuffled([]), [])
+})
+
+test('Search handles separated words, title variants, initials and short tokens', () => {
+  const ids = (query) => searchProjects(data, query).map((p) => p.id)
+  assert.deepEqual(ids('pULSE desk'), ['pulsedesk', 'pulsedesk-quiet-ledger'])
+  assert.deepEqual(ids('FIBERGATE'), ['fibergate-api-payments', 'fibergate-paid-links'])
+  assert.deepEqual(ids('Clink!'), ['clink-quiz-game', 'clink-merchant-pos'])
+  assert.deepEqual(ids('  sawer-Fiber '), [
+    'sawerfiber-creator-tips',
+    'sawerfiber-non-custodial-streaming-tips',
+  ])
+  assert.deepEqual(ids('Hasp'), ['hasp'])
+  assert.ok(ids('ai').includes('kobo'))
+  for (const [query, category] of [
+    ['saas', 'SaaS and Business Tools'],
+    ['pos', 'Merchant Payments and POS'],
+    ['ai', 'AI and Agents'],
+  ]) {
+    const results = ids(query)
+    for (const p of data.filter((p) => p.category === category)) assert.ok(results.includes(p.id), p.name)
+  }
+  assert.ok(!ids('pos').includes('showup-workshop-deposits'))
+  assert.deepEqual(
+    searchProjects([{ ...data[0], name: 'Airtime', category: 'Mobile', description: 'A prepaid SIM' }], 'ai'),
+    [],
+  )
+  assert.equal(ids('   ').length, 240)
+  assert.deepEqual(ids('impossible nonexistent term'), [])
 })

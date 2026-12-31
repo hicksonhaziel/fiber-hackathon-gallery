@@ -84,3 +84,57 @@ export function playerUrl(watch: Watch): string | null {
       return null
   }
 }
+
+// Match short words on token boundaries so that "AI" doesn't find "paid".
+// Preserve source order within relevance groups, including namesakes.
+export function searchWords(value: string) {
+  return value
+    .replace(/([a-z])([A-Z])(?=[a-z])/g, '$1 $2')
+    .normalize('NFKD')
+    .toLowerCase()
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[’']/g, '')
+    .split(/[^a-z0-9]+/)
+    .filter(Boolean)
+}
+export function searchProjects(order: Project[], raw: string): Project[] {
+  const q = normalized(raw)
+  if (!q) return raw.trim() ? [] : order
+  const parts = searchWords(raw.toLowerCase())
+  const words = parts.filter((w) => w !== 'and' || parts.length === 1)
+  const groups: Project[][] = [[], [], [], []]
+  for (const p of order) {
+    const name = normalized(p.name)
+    const base = normalized(p.name.split(' (')[0])
+    if (q === name || q === base) {
+      groups[0].push(p)
+      continue
+    }
+    const tokens = searchWords(p.name)
+    const sections = [
+      ...tokens,
+      name,
+      ...searchWords(p.category),
+      ...searchWords(p.description),
+      ...searchWords(p.description.toLowerCase()),
+    ]
+    const match = (term: string, word: string) =>
+      ['ai', 'pos'].includes(term)
+        ? word === term
+        : term.length <= 2
+          ? word.startsWith(term)
+          : word.includes(term)
+    if ((!['ai', 'pos'].includes(q) && name.startsWith(q)) || tokens.includes(q)) {
+      groups[1].push(p)
+      continue
+    }
+    if (q.length > 2 && ((q !== 'pos' && name.includes(q)) || normalized(p.category) === q)) {
+      groups[2].push(p)
+      continue
+    }
+    if (words.length && words.every((term) => sections.some((word) => match(term, word)))) {
+      groups[words.every((term) => tokens.some((word) => match(term, word))) ? 2 : 3].push(p)
+    }
+  }
+  return groups.flat()
+}

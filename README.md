@@ -9,7 +9,7 @@ A one-page community gallery of projects from the December 2026 Fiber Network Pr
 ## Browse
 
 - Search by name, description or category. Press `/` to focus search. Press Escape to dismiss a filter or dialog.
-- Select a category in the menu or tap its name on any card. Switch between a grid and list, change the theme, or shuffle the filtered results.
+- Find a category by typing in the filter menu or tap its name on any card. Counts update as you search. Remove a selected category to keep the query or choose Clear all to start over. Switch between a grid and list, change the theme, or shuffle the filtered results.
 - Open a project’s name or three-dot button for resources and a shareable link. Shared links open the details without starting a player.
 - Choose Watch demo to load the official player when available. Provider links open the source directly. Unembeddable demos open on the original host.
 - View or download the event poster from the header or footer. On narrow screens use the footer.
@@ -46,7 +46,7 @@ The browser check uses installed Chrome, serves the built static site, and saves
 
 ## Update a listing
 
-The public data array follows [the Nervos Talk roundup](https://talk.nervos.org/t/show-me-the-use-case-fiber-network-product-hackathon-roundup/11600) in document order. The browser shuffles a copy with Fisher–Yates on every visit and preserves the order while filtering. No card has a special position.
+The public data array follows [the Nervos Talk roundup](https://talk.nervos.org/t/show-me-the-use-case-fiber-network-product-hackathon-roundup/11600) in document order. The browser shuffles a copy with Fisher–Yates on every visit and retains that order within each search relevance group. No card has a special position.
 
 | Field | Meaning |
 | --- | --- |
@@ -63,9 +63,9 @@ Keep original URLs intact even if an alternative is available. Add supplementary
 
 ## How it works
 
-Vite, TypeScript, CSS and Motion power the UI. The Geist font is served locally. The gallery mark, fiber artwork and interface icons are original. Individual project marks and the event flyer belong to their creators. The flyer opens on request. The default view renders 24 cards with lazy images and provides both Show more projects and Show all.
+Vite, TypeScript, CSS and Motion power the UI. The Geist font is served locally. The header and favicon use [Fiber’s official mark](https://www.fiber.world/logo/favicon.svg). The interface icons are original. Individual project marks and the event flyer belong to their creators. Responsive copies of the supplied flyer sit behind the hero with CSS edge fades and reduced brightness. The original JPEG opens on request. The default view renders 24 cards with lazy images and provides both Show more projects and Show all.
 
-YouTube uses its privacy-enhanced player. Drive, Vimeo, Loom and Wistia use provider iframe URLs. X uses the official post widget. Vimeo’s SDK and the X widget load only on demand. Closing the dialog removes the player. Theme and layout preferences are saved in local browser storage.
+YouTube uses its privacy-enhanced player. Drive, Vimeo, Loom and Wistia use provider iframe URLs. X uses the official post widget. Vimeo’s SDK and the X widget load only on demand. Closing the dialog removes the player. The default theme is light. Explicit theme and layout preferences are saved in local browser storage.
 
 ## Deploy
 

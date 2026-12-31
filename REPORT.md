@@ -50,8 +50,13 @@ Each of these entries has a null demoUrl. Supplementary resources are kept separ
 - **188** projects use click-to-load official players. These include 149 YouTube, 24 Google Drive, 6 X, 5 Vimeo, 3 Loom and 1 Wistia. A link to the original platform is available from the project details before loading a player and beside the open player.
 - **39** projects open on their original hosts. These include 21 video files, 17 demo pages and one folder. Direct files may download depending on the host.
 - **13** projects have no confirmed standalone demo to play. Six have no link in the post, three link to a product or code, two have inaccessible links and two have a potential mismatch.
-- **190** listings have a Visit site link. **192** have a project repository. Other links include walkthroughs, developer posts, video channels and guides.
-- **166** project marks came from project websites or repositories. The other **74** cards use initials. The logoSource field records each mark’s origin.
+- **191** listings have a Visit site link. **192** have a project repository. Other links include walkthroughs, developer posts, video channels and guides.
+- **202** listings have a verified logo or wordmark. The other **38** cards use initials. Each logoSource field records its origin.
+- Reviewing the 74 original fallbacks added 36 marks. Eighteen come from submitted demos, 16 from project sites, one from Fatropay’s own video channel and one from the DiCoBa builder’s post. Transit’s demo revealed its [live site](https://transit-web-anj2.onrender.com/) and matching icon. Some demo marks have lower resolution than the original website assets.
+
+### Follow-up on X
+
+The public X results, indexed posts and event posts reviewed for the six unlinked projects did not yield a confirmed hackathon demo. Signed-in X search was unavailable. The [DropPay post](https://x.com/futhmah456/status/2134678023882658079) credits ZuraHack. The gallery keeps that link as a separate resource with an unconfirmed connection. FiberGate’s paid-links demo belongs to the other listing.
 
 ## Exceptions worth reviewing
 

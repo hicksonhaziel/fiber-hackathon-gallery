@@ -2,7 +2,7 @@ import { animate } from 'motion/mini'
 import { card, color, text } from './components'
 import { icon, type Icon } from './icons'
 import { isOpen, openDetails, openWatch } from './overlay'
-import { normalized, shuffled, type Project } from './model'
+import { normalized, searchWords, searchProjects, shuffled, type Project } from './model'
 
 const get = <T extends HTMLElement = HTMLElement>(selector: string) => document.querySelector<T>(selector)!
 const root = document.documentElement
@@ -22,7 +22,12 @@ const mobile = () => matchMedia('(max-width: 680px)').matches
 const PAGE = 24
 const byId = new Map<string, Project>()
 const categoriesMap = new Map<string, number>()
-const terms = new Map<Project, string>()
+const pickerSearch = get<HTMLInputElement>('#category-search')
+const clearCategory = get<HTMLButtonElement>('#clear-category')
+const clearAll = get<HTMLButtonElement>('#reset-filters')
+const otherResults = get<HTMLButtonElement>('#show-everywhere')
+let found: Project[] = []
+let customOrder = false
 const startingUrl = new URL(location.href)
 let order: Project[] = []
 let matches: Project[] = []
@@ -124,10 +129,23 @@ function render(mode: 'start' | 'filter' | 'shuffle' | 'more' | 'search') {
   if (!loaded) return
   const append = mode === 'more'
   const from = append ? results.children.length : 0
-  const q = search.value.toLowerCase().trim().split(/\s+/).map(normalized).filter(Boolean)
-  matches = order.filter(
-    (p) => (!category || p.category === category) && q.every((t) => terms.get(p)!.includes(t)),
-  )
+  if (mode === 'filter' || mode === 'search' || mode === 'start') customOrder = false
+  if (mode === 'shuffle') customOrder = true
+  if (!append) {
+    found = searchProjects(order, search.value)
+    if (customOrder) {
+      const group = new Set(found)
+      found = order.filter((p) => group.has(p))
+    }
+    matches = category ? found.filter((p) => p.category === category) : found
+    get('#applied').hidden = !category && !search.value.trim()
+    clearCategory.hidden = !category
+    clearCategory.querySelector('span')!.textContent = category
+    clearCategory.setAttribute('aria-label', 'Remove ' + category + ' filter')
+    otherResults.hidden = !category || !found.length
+    otherResults.textContent = 'Search all categories (' + found.length + ')'
+    buildCategories()
+  }
   const count = matches.length
   const visible = Math.min(limit, count)
   const markup = matches.slice(from, visible).map(card).join('')
@@ -163,11 +181,18 @@ function render(mode: 'start' | 'filter' | 'shuffle' | 'more' | 'search') {
 }
 
 function buildCategories() {
-  const all = [['', order.length], ...Array.from(categoriesMap)] as [string, number][]
+  const counts = new Map<string, number>()
+  for (const p of found) counts.set(p.category, (counts.get(p.category) || 0) + 1)
+  const all: [string, number][] = [
+    ['', found.length],
+    ...Array.from(categoriesMap.keys(), (name): [string, number] => [name, counts.get(name) || 0]),
+  ]
   catList.innerHTML = all
     .map(
       ([name, count]) =>
-        '<button data-category="' +
+        '<button ' +
+        (count === 0 && name !== category && name ? 'disabled ' : '') +
+        'data-category="' +
         text(name) +
         '" data-tone="' +
         color(name) +
@@ -185,8 +210,39 @@ function buildCategories() {
     .join('')
 }
 
+function filterOptions() {
+  const q = normalized(pickerSearch.value)
+  const words = searchWords(pickerSearch.value).filter((w) => w !== 'and')
+  let visible = 0
+  for (const button of catList.querySelectorAll<HTMLButtonElement>('button')) {
+    const name = button.dataset.category || 'All categories'
+    const tokens = searchWords(name)
+    const match =
+      words.length &&
+      words.every((w) => tokens.some((token) => (w.length < 3 ? token.startsWith(w) : token.includes(w))))
+    button.hidden = !!q && !match && !(q.length > 2 && normalized(name).includes(q))
+    if (!button.hidden) visible++
+  }
+  catList.scrollTop = 0
+  get('#no-category').hidden = visible !== 0
+}
+pickerSearch.addEventListener('input', filterOptions)
+function sizeSheet() {
+  const vv = window.visualViewport
+  if (!vv || !mobile()) return
+  categories.style.setProperty('--vheight', Math.round(vv.height - 14) + 'px')
+  categories.style.setProperty(
+    '--voffset',
+    Math.max(0, Math.round(innerHeight - vv.height - vv.offsetTop)) + 'px',
+  )
+}
+window.visualViewport?.addEventListener('resize', sizeSheet)
+window.visualViewport?.addEventListener('scroll', sizeSheet)
 function showCategories() {
   if (!loaded) return
+  pickerSearch.value = ''
+  filterOptions()
+  sizeSheet()
   categories.hidden = false
   shade.hidden = false
   filter.setAttribute('aria-expanded', 'true')
@@ -215,7 +271,6 @@ function selectCategory(name: string, fromCard = false) {
   category = name
   limit = PAGE
   hideCategories(true)
-  buildCategories()
   render('filter')
   if (fromCard)
     get('#controls').scrollIntoView({ behavior: motionOK() ? 'smooth' : 'instant', block: 'start' })
@@ -230,37 +285,63 @@ catList.addEventListener('click', (event) => {
 document.addEventListener('keydown', (e) => {
   if (isOpen()) return
   if (!categories.hidden) {
-    const choices = Array.from(catList.querySelectorAll<HTMLButtonElement>('button'))
+    const choices = Array.from(
+      catList.querySelectorAll<HTMLButtonElement>('button:not([hidden]):not(:disabled)'),
+    )
     const pos = choices.indexOf(document.activeElement as HTMLButtonElement)
     const last = choices.length - 1
     if (e.key === 'Escape') {
       e.preventDefault()
       hideCategories(true)
-    } else if (['ArrowUp', 'ArrowDown', 'Home', 'End'].includes(e.key)) {
+    } else if (e.key === 'Tab') {
+      const focusable: HTMLElement[] = [
+        ...(mobile() ? [get('#category-close')] : []),
+        pickerSearch,
+        ...choices,
+      ]
+      const at = focusable.indexOf(document.activeElement as HTMLElement)
       e.preventDefault()
-      const key = e.key
+      focusable[(at + (e.shiftKey ? -1 : 1) + focusable.length) % focusable.length].focus()
+    } else if (e.key === 'Enter' && document.activeElement === pickerSearch) {
+      e.preventDefault()
+      choices[0]?.click()
+    } else if (
+      choices.length &&
+      (['ArrowUp', 'ArrowDown'].includes(e.key) ||
+        (document.activeElement !== pickerSearch && ['Home', 'End'].includes(e.key)))
+    ) {
+      e.preventDefault()
       const next =
-        key === 'Home'
+        e.key === 'Home'
           ? 0
-          : key === 'End'
+          : e.key === 'End'
             ? last
-            : key === 'ArrowDown'
+            : e.key === 'ArrowDown'
               ? (pos + 1) % choices.length
               : pos < 1
                 ? last
                 : pos - 1
-      choices[next].focus()
-    } else if (e.key === 'Tab') {
-      const close = get<HTMLButtonElement>('#category-close')
-      if (e.shiftKey && (document.activeElement === close || (pos === 0 && !mobile()))) {
-        e.preventDefault()
-        choices[last].focus()
-      } else if (!e.shiftKey && pos === last) {
-        e.preventDefault()
-        ;(mobile() ? close : choices[0]).focus()
-      }
+      choices[next].focus({ preventScroll: true })
+      choices[next].scrollIntoView({ block: 'nearest' })
+    } else if (
+      document.activeElement !== pickerSearch &&
+      e.key.length === 1 &&
+      !e.metaKey &&
+      !e.ctrlKey &&
+      !e.altKey &&
+      e.key !== ' '
+    ) {
+      e.preventDefault()
+      pickerSearch.focus()
+      pickerSearch.value = e.key
+      filterOptions()
     }
     return
+  }
+  if (e.key === 'Escape' && document.activeElement === search) {
+    e.preventDefault()
+    search.value = ''
+    refreshSearch()
   }
   if (e.key === '/' && document.activeElement !== search && !e.ctrlKey && !e.metaKey && !e.altKey) {
     e.preventDefault()
@@ -281,10 +362,20 @@ get('#clear').addEventListener('click', () => {
   refreshSearch()
   search.focus()
 })
-reset.addEventListener('click', () => {
+function clearFilters() {
   search.value = ''
   selectCategory('')
-  search.focus()
+  search.focus({ preventScroll: true })
+}
+clearAll.addEventListener('click', clearFilters)
+reset.addEventListener('click', clearFilters)
+clearCategory.addEventListener('click', () => selectCategory(''))
+otherResults.addEventListener('click', () => selectCategory(''))
+search.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter' && !e.isComposing) {
+    search.blur()
+    get('#controls').scrollIntoView({ block: 'start', behavior: motionOK() ? 'smooth' : 'instant' })
+  }
 })
 shuffle.addEventListener('click', () => {
   if (matches.length < 2) return
@@ -342,15 +433,15 @@ async function start() {
     const data: Project[] = await res.json()
     for (const p of data) {
       byId.set(p.id, p)
-      terms.set(p, [p.name, p.description, p.category].map(normalized).join(' '))
+
       categoriesMap.set(p.category, (categoriesMap.get(p.category) || 0) + 1)
     }
     order = shuffled(data)
-    const cat = startingUrl.searchParams.get('category') || ''
+    const catParam = startingUrl.searchParams.get('category') || ''
+    const cat = Array.from(categoriesMap.keys()).find((c) => normalized(c) === normalized(catParam)) || ''
     if (categoriesMap.has(cat)) category = cat
     if (!search.value) search.value = startingUrl.searchParams.get('q') || ''
     loaded = true
-    buildCategories()
     render('start')
     const p = byId.get(startingUrl.searchParams.get('project') || '')
     if (p) openDetails(p)
